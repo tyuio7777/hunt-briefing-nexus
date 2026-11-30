@@ -1,0 +1,291 @@
+{
+  "jobId": "job-4eef53ebc231d49e232037bd",
+  "sourceHash": "d654b32432f013dfce2f495ece1dab78e646aa2961dcf403f73112aad9a04354",
+  "reviewedExtractionHash": "73a2af2fb3526da79f7cd8f40d346da86dca138382945143212da80c358672d3",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "패치 노트 문맥의 Chapter 3 공동 이벤트이며 다른 회차의 동명 이벤트와 합치지 않았다."
+      },
+      {
+        "key": "e9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 레코드의 2026년 기간과 명칭이 catalog의 2026 회차와 일치한다."
+      },
+      {
+        "key": "e12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026년 Hunt의 외부 투표 후보 추천이며 인게임 보상 행사와 구별된다."
+      },
+      {
+        "key": "e14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 영문 패치 노트 제목과 Chapter 3 범위가 기존 update 개체와 일치한다."
+      },
+      {
+        "key": "e16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "레코드의 2026년 As the Crow Carves 시작 기록으로 해당 Legacy Chronicle을 식별하며 시작일 확정 여부와 개체 식별은 구별한다."
+      },
+      {
+        "key": "e18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "레코드 날짜와 Steam 공지 식별자가 기존 11월 20일 점검 범위와 일치한다."
+      },
+      {
+        "key": "e20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문의 평가 대상은 Lancaster이며 Cleaver 변형과 합치지 않았다."
+      },
+      {
+        "key": "e22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문의 EU 시험 문맥과 125ms 시험 기준이 해당 유럽 시험 개체를 가리킨다."
+      },
+      {
+        "key": "e24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3 레코드가 Fair Play Follow Up을 명시한다. Task Force 조직 자체와 합치지 않는다."
+      },
+      {
+        "key": "e26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문은 공개 변경 기록 서비스 SteamDB를 지칭한다."
+      },
+      {
+        "key": "e28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 해당 연관설 제목이 있으며 11월 30일 브리핑의 미확인 주제로 한정한다."
+      },
+      {
+        "key": "e30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 4 해금 시점 추정이라는 원문 제목을 미확정 주제로 보존하며 완료 사건으로 만들지 않는다."
+      },
+      {
+        "key": "e32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문에 공동 진행 추적을 시각화하는 Bayou Ledger가 명시된다."
+      },
+      {
+        "key": "e34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "영상 제목·제작자·브리핑 범위가 명시되어 있고 다른 솔로 영상과 합치지 않는다."
+      },
+      {
+        "key": "e36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fort Carmick을 플레이 무대로 설명하여 장소 분류를 뒷받침한다."
+      },
+      {
+        "key": "e37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "REXNOR 영상의 고유 제목이 기존 영상 항목과 일치한다. 제목을 게임 수익 효과의 증거로 사용하지 않는다."
+      },
+      {
+        "key": "e39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Toxic Pancake의 명시된 영상 제목을 해당 브리핑 소개 범위로 식별한다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "누적치와 분모가 원문에 일치하며 커뮤니티 관측값으로 귀속했다. 이후의 현재 집계로 확대하지 않았다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "350,000,000-322,978,936=27,021,064이며 약 92.3%와 일치한다. 전체 5억점 목표 및 실제 해금과 구별했다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 5단계 구조와 Stage 2·4·5 보상을 명시한다. 보상 배치와 달성일을 구별했다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "레코드에 2026-11-26과 두 보상량이 명시되고 tentative이다. 미확정·과거 기록 표시가 적절하다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "레코드에 2026-11-21과 Stage 2 Lancaster 해금이 명시되며 공식 완료 공지 부재와 unconfirmed가 유지된다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 레코드에 개시일 2026-11-17이 명시되어 있다. 서버 개시 시각을 추가하지 않고 브리핑에 귀속했다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑은 당시 Cleaver 미해금을 명시한다. historical로 제한해 지금도 미해금이라는 주장으로 바꾸지 않았다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026-09-08과 2026-12-08이 원문에 직접 기재되어 있고 날짜 단위 종료를 유지했다. 독립 사실 확인으로 표시하지 않았다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 end_at의 +09:00 시각을 그대로 보존했다. 후보 추천의 종료 시각이며 임의 시작일이나 보상 지급일을 추가하지 않았다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3 적용일 2026-11-03과 기능 목록이 레코드에 명시된다. Lancaster·Cleaver 실제 해금일로 오인하지 않는다."
+      },
+      {
+        "key": "a17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026-11-03이 tentative 커뮤니티 시작 기록임을 유지한다. 공식 개시 확인이나 정확한 시각을 덧붙이지 않았다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "11월 20일 점검 레코드가 데이터센터 긴급 작업과 지역 변경·패킷 손실을 명시한다. 브리핑에 귀속된 과거 사건이다."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문의 긍정·부정 평가를 둘 다 보존하며 개인 체감을 공식 수치나 전체 여론으로 일반화하지 않는다."
+      },
+      {
+        "key": "a23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "125ms와 변경 가능한 시험값이라는 설명이 직접 일치한다. EU 시험을 전 지역 영구 기준으로 확대하지 않는다."
+      },
+      {
+        "key": "a25",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "인용은 Fair Play Task Force 후속 공지의 보상 운영을 언급하지만 이를 Fair Play Follow Up 기능에 직접 귀속하는 동일성 근거가 불충분하다. 조직의 후속 공지와 특정 기능을 구별하여 보류한다."
+      },
+      {
+        "key": "a27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "11월 29일 02:12 UTC를 문자 그대로 보존하고 절대 연도나 실제 패치 배포를 추정하지 않았다."
+      },
+      {
+        "key": "a29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "공식 설명이 없다는 원문과 일치하며 unconfirmed를 유지한다. 변경 기록과 패치 간 인과관계를 만들지 않았다."
+      },
+      {
+        "key": "a31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기여량·집계 지연·목표 조정 가능성 때문에 완료 날짜를 확정하지 않는다는 원문의 의미와 일치한다."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayou Ledger 수치를 공식 발표가 아닌 참고용으로 구분하는 설명이 직접 일치한다."
+      },
+      {
+        "key": "a35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "해당 영상 제목 바로 다음 소개가 Fort Carmick 솔로 플레이를 설명한다. 브리핑의 소개로 귀속되며 영상 독립 검증을 주장하지 않는다."
+      },
+      {
+        "key": "a38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "REXNOR 영상 소개가 Hunt Dollars 수익 운용과 경기 판단을 명시한다. 수익 효과를 확정하지 않는다."
+      },
+      {
+        "key": "a40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Toxic Pancake 영상 소개가 Lancaster 실전 체감과 개인 평가임을 명시한다. 제목을 의료 효과로 해석하지 않는다."
+      },
+      {
+        "key": "r11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Reap을 Blood Testament 안의 공동 목표라고 직접 설명하므로 part_of 관계가 명시적으로 뒷받침된다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
