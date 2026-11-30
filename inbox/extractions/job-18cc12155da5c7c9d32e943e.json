@@ -1,0 +1,151 @@
+{
+  "jobId": "job-18cc12155da5c7c9d32e943e",
+  "sourceHash": "0f61d1441ddc5be931bd8f0dca8333aae414e98c4d4de4171b9a32619114ccc9",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "이쯤에서 적어보는 내 로드아웃",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=57951&page=1",
+        "entityId": "entity-8c1f2052f155bb88e7f9f26c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "[팁/정보] 이쯤에서 적어보는 내 로드아웃"
+          }
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "프론티어 소음기",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "DCInside 57951의 소음기 무기 명칭 · 공식 명칭 동일성 미확인",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "밴달",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "DCInside 57951의 무기 명칭 · 정확한 변형 미확인",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a4",
+        "subject": "e1",
+        "aspect": "주관적 로드아웃 선택",
+        "value": "프론티어 소음기와 밴달",
+        "statement": "글쓴이는 프론티어 소음기를 주로 쓰고 탄약 확보와 레버링 공유를 위해 밴달을 함께 들었다고 설명한다. 성능을 독립 검증한 정보는 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "e2",
+        "aspect": "게시글 내 사용 목적",
+        "value": "주무기 운용",
+        "statement": "게시글은 프론티어 소음기를 해당 로드아웃의 주 사용 무기로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "e3",
+        "aspect": "게시글 내 사용 목적",
+        "value": "탄약 확보·레버링 공유",
+        "statement": "게시글은 밴달을 탄약 확보와 레버링 공유 목적으로 선택했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "e1",
+        "aspect": "주관적 로드아웃 운용",
+        "value": "스팍스와 르멧",
+        "statement": "글쓴이는 스팍스로 중거리를, 르멧으로 엄폐 뒤 사격과 근접 샷건 사격을 담당한다고 설명한다. 개인 운용 사례로 보존한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "스팍스로 중거리 커버하고 피 감으려고 숨으면 르멧으로 월샷 때리고\n근접으로 붙었다고 하면 르멧 샷건 쓰는 편임"
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "e1",
+        "aspect": "회복 도구 선호",
+        "value": "작은 주사 여러 개",
+        "statement": "글쓴이는 빠른 회복 후 재교전을 위해 큰 주사 하나보다 작은 주사 여러 개를 선호한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-5c42ff287bced333a91a2eba",
+            "quote": "그리고 나는 빠르게 피 채우고 다시 붙어서 교전하는 편이라 큰 주사 하나 보다는 작은 주사로 여러 개 챙기는 편"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

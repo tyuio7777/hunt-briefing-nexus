@@ -1,0 +1,2323 @@
+{
+  "jobId": "job-389d5a9da3e5aabafe6ab072",
+  "sourceHash": "fc45f3c4de849f66014626adb78eb06ac5b99421526c4689199d0659d84999e2",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "The Harvest Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Harvest Bundle - 1875"
+          }
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "The Headsman",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Headsman - 1500"
+          }
+        ]
+      },
+      {
+        "key": "e5",
+        "label": "Scapula Romero 77 Hatchet Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Scapula Romero 77 Hatchet Skin",
+        "entityId": "entity-f7a7fa48cf62f96987390f09",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Scapula Romero 77 Hatchet Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "e7",
+        "label": "The Marwood Rival 78 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · The Marwood Rival 78 Skin",
+        "entityId": "entity-528e8d120a431ab530e5ce85",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Marwood Rival 78 Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "e9",
+        "label": "The Executioner Combat Axe Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · The Executioner Combat Axe Skin",
+        "entityId": "entity-14174f685358189834198450",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Executioner Combat Axe Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "e11",
+        "label": "Skull Effigy Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Skull Effigy Weapon Charm",
+        "entityId": "entity-cce7637846e6f4c81f6d5969",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Skull Effigy Weapon Charm - 350"
+          }
+        ]
+      },
+      {
+        "key": "e13",
+        "label": "All Hallow's Eve Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-ee12d32eb93b070466e93dea",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "All Hallow's Eve Bundle - 2000"
+          }
+        ]
+      },
+      {
+        "key": "e15",
+        "label": "Mama Maye",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Mama Maye - 1200"
+          }
+        ]
+      },
+      {
+        "key": "e17",
+        "label": "Backbone Vetterli 71 Bayonet Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Backbone Vetterli 71 Bayonet Skin",
+        "entityId": "entity-2c5a53e7942345c44f746b8e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Backbone Vetterli 71 Bayonet Skin - 800"
+          }
+        ]
+      },
+      {
+        "key": "e19",
+        "label": "Skeleton Key Heavy Knife Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Skeleton Key Heavy Knife Skin",
+        "entityId": "entity-7f5a3e6d145f781c02ac5985",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Skeleton Key Heavy Knife Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "e21",
+        "label": "Boneshard Pax Claw Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Boneshard Pax Claw Skin",
+        "entityId": "entity-b2548128f836fc2f3140c315",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Boneshard Pax Claw Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "e23",
+        "label": "Closed Casket Mosin Obrez Mace Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Closed Casket Mosin Obrez Mace Skin",
+        "entityId": "entity-a0334b64b7f68360915cacef",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Closed Casket Mosin Obrez Mace Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "e25",
+        "label": "Bloody Red's Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-a51b323200d78c11a0a8a97d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red's Bundle - 1870"
+          }
+        ]
+      },
+      {
+        "key": "e27",
+        "label": "Bloody Red: Hood",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Hood - 1000"
+          }
+        ]
+      },
+      {
+        "key": "e29",
+        "label": "Bloody Red: Wolf",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Wolf - 1000"
+          }
+        ]
+      },
+      {
+        "key": "e31",
+        "label": "Wolfsbane Lebel 1886 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Wolfsbane Lebel 1886 Skin",
+        "entityId": "entity-cef2827ac8bc5e4cb4192e20",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane Lebel 1886 Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e33",
+        "label": "Wolfsbane: Aperture Lebel 1886 Aperture Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Wolfsbane: Aperture Lebel 1886 Aperture Skin",
+        "entityId": "entity-826fdfbd5faea61937a27e64",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Aperture Lebel 1886 Aperture Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e35",
+        "label": "Wolfsbane: Marksman Lebel 1886 Marksman Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Wolfsbane: Marksman Lebel 1886 Marksman Skin",
+        "entityId": "entity-9f0a6f725973938b59d10a7f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Marksman Lebel 1886 Marksman Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e37",
+        "label": "Wolfsbane: Talon Lebel 1886 Talon Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Wolfsbane: Talon Lebel 1886 Talon Skin",
+        "entityId": "entity-66b3cefa608a19f69da7b854",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Talon Lebel 1886 Talon Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e39",
+        "label": "Cowboy Beetles Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-89991639f711057e5c121537",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Cowboy Beetles Bundle - 600"
+          }
+        ]
+      },
+      {
+        "key": "e41",
+        "label": "Stalker Cowboy Beetle Stalker Beetle Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Stalker Cowboy Beetle Stalker Beetle Skin",
+        "entityId": "entity-3867017ff5935f4c5d943973",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stalker Cowboy Beetle Stalker Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e43",
+        "label": "Fire Cowboy Beetle Fire Beetle Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Fire Cowboy Beetle Fire Beetle Skin",
+        "entityId": "entity-fa2ff4eba39da849b860da3b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Fire Cowboy Beetle Fire Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e45",
+        "label": "Choke Cowboy Beetle Choke Beetle Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Choke Cowboy Beetle Choke Beetle Skin",
+        "entityId": "entity-a68e0f79307a64bda7d12c82",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Choke Cowboy Beetle Choke Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e47",
+        "label": "In the Name of the Father Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-875e642b8a2152b7c3e674f7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "In the Name of the Father Bundle - 1920"
+          }
+        ]
+      },
+      {
+        "key": "e49",
+        "label": "Sister Tabitha",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-a25b30c928f11fb20595d85b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Sister Tabitha - 1500"
+          }
+        ]
+      },
+      {
+        "key": "e51",
+        "label": "Divine Submission Railroad Hammer Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Divine Submission Railroad Hammer Skin",
+        "entityId": "entity-4cecf956710fe9e7db404cb1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Divine Submission Railroad Hammer Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "e53",
+        "label": "Forsaken Contrition Slate Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Forsaken Contrition Slate Skin",
+        "entityId": "entity-848619716149205179501aba",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Forsaken Contrition Slate Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "e55",
+        "label": "Forsaken Contrition: Riposte Slate Riposte Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Forsaken Contrition: Riposte Slate Riposte Skin",
+        "entityId": "entity-9fcfb7533e6a77001adf47e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Forsaken Contrition: Riposte Slate Riposte Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "e57",
+        "label": "On Hell's Wings Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-770952e18b6c10b7a2748481",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "On Hell's Wings Bundle - 1900"
+          }
+        ]
+      },
+      {
+        "key": "e59",
+        "label": "Midnight's Shadow",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Midnight's Shadow - 1000"
+          }
+        ]
+      },
+      {
+        "key": "e61",
+        "label": "To the Flame Auto-5 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · To the Flame Auto-5 Skin",
+        "entityId": "entity-4c226aa79d008c9313e09148",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "To the Flame Auto-5 Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e63",
+        "label": "To the Flame: Shorty Auto-4 Shorty Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · To the Flame: Shorty Auto-4 Shorty Skin",
+        "entityId": "entity-ad65c5da7d0b304b4bec0f04",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "To the Flame: Shorty Auto-4 Shorty Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e65",
+        "label": "Grim Nectar 1890 Cavalry Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Grim Nectar 1890 Cavalry Skin",
+        "entityId": "entity-77ffc3407856984a20831583",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Grim Nectar 1890 Cavalry Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "e67",
+        "label": "The Underwing LeMat Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · The Underwing LeMat Skin",
+        "entityId": "entity-87c9880e1d0cc042b01a0cd4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Underwing LeMat Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e69",
+        "label": "The Underwing: Haymaker Haymaker Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · The Underwing: Haymaker Haymaker Skin",
+        "entityId": "entity-8f4a07c51235e45850cb3845",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Underwing: Haymaker Haymaker Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e71",
+        "label": "Nightfall Hand Crossbow Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Nightfall Hand Crossbow Skin",
+        "entityId": "entity-01008a7f49953d981c39b3cc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Nightfall Hand Crossbow Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e73",
+        "label": "The Hanged Man Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-928cbcd50f16f539b3d9acdb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Hanged Man Bundle - 1440"
+          }
+        ]
+      },
+      {
+        "key": "e75",
+        "label": "The Hanged Man",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Hanged Man - 900"
+          }
+        ]
+      },
+      {
+        "key": "e77",
+        "label": "Short Drop Choke Bombs Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Short Drop Choke Bombs Skin",
+        "entityId": "entity-74e852142bf10af2477fc6a4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Short Drop Choke Bombs Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "e79",
+        "label": "Indecision's End Centennial Shorty Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Indecision's End Centennial Shorty Skin",
+        "entityId": "entity-3a2307848b285c825570ddbb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End Centennial Shorty Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e81",
+        "label": "Indecision's End: Pointman Centennial Pointman Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Indecision's End: Pointman Centennial Pointman Skin",
+        "entityId": "entity-232b265a38d4462a156cd99f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End: Pointman Centennial Pointman Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e83",
+        "label": "Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin",
+        "entityId": "entity-a9de70462f5736d0c6b128e7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e85",
+        "label": "The Righteous Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-a67120710878acb663f1f083",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Righteous Bundle - 2300"
+          }
+        ]
+      },
+      {
+        "key": "e87",
+        "label": "Hex Breaker",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-f61400f995e3c54760d32281",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Hex Breaker - 1000"
+          }
+        ]
+      },
+      {
+        "key": "e89",
+        "label": "The Stormseer Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-839a87e91168b3b58d9ab4fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Stormseer Bundle - 1500"
+          }
+        ]
+      },
+      {
+        "key": "e91",
+        "label": "Stormseer",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stormseer - 800"
+          }
+        ]
+      },
+      {
+        "key": "e93",
+        "label": "Vertebrae Marathon Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Vertebrae Marathon Skin",
+        "entityId": "entity-17cba17ce51a1c22080c3597",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Vertebrae Marathon Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "e95",
+        "label": "Vertebrae: Swift Marathon Swift Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Vertebrae: Swift Marathon Swift Skin",
+        "entityId": "entity-0108cdf34155eb3fc7b2660b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Vertebrae: Swift Marathon Swift Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "e97",
+        "label": "Splintered Jaw Uppercut Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Splintered Jaw Uppercut Skin",
+        "entityId": "entity-c974c6487a8f510fb6e32191",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw Uppercut Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e99",
+        "label": "Splintered Jaw: Precision Uppercut Precision Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Splintered Jaw: Precision Uppercut Precision Skin",
+        "entityId": "entity-72f5955419be8bf00dd2d19c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw: Precision Uppercut Precision Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e101",
+        "label": "Splintered Jaw: Deadeye Uppercut Deadeye Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Splintered Jaw: Deadeye Uppercut Deadeye Skin",
+        "entityId": "entity-546aa206dfd43884058112b0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw: Deadeye Uppercut Deadeye Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e103",
+        "label": "Web of the Empress Bundle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 판매 번들",
+        "entityId": "entity-bedcea6f52b23e7ec153c4f2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Web of the Empress Bundle - 2100"
+          }
+        ]
+      },
+      {
+        "key": "e105",
+        "label": "The Empress",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Empress - 1000"
+          }
+        ]
+      },
+      {
+        "key": "e107",
+        "label": "Argent Widow Conversion Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Argent Widow Conversion Skin",
+        "entityId": "entity-6b804837d913961a58f0e49e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Argent Widow Conversion Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e109",
+        "label": "Argent Widow: Chain Pistol Conversion Chain Pistol Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Argent Widow: Chain Pistol Conversion Chain Pistol Skin",
+        "entityId": "entity-13cbad3c88ccfe89e686b83d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Argent Widow: Chain Pistol Conversion Chain Pistol Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e111",
+        "label": "Envenom Vetterli 71 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom Vetterli 71 Skin",
+        "entityId": "entity-56f76a5c702858629771f1c4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom Vetterli 71 Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e113",
+        "label": "Envenom: Bayonet Vetterli 71 Bayonet Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom: Bayonet Vetterli 71 Bayonet Skin",
+        "entityId": "entity-3723cecc80bcb153ae4bea92",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Bayonet Vetterli 71 Bayonet Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e115",
+        "label": "Envenom: Deadeye Vetterli 71 Deadeye Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom: Deadeye Vetterli 71 Deadeye Skin",
+        "entityId": "entity-584ca73562e8b2ed9faabd85",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Deadeye Vetterli 71 Deadeye Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e117",
+        "label": "Envenom: Silencer Vetterli 71 Silencer Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom: Silencer Vetterli 71 Silencer Skin",
+        "entityId": "entity-875c8b292eec657f8bc4a7fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Silencer Vetterli 71 Silencer Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e119",
+        "label": "Envenom: Marksman Vetterli 71 Marksman Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom: Marksman Vetterli 71 Marksman Skin",
+        "entityId": "entity-3ebffc284792f5a29d261346",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Marksman Vetterli 71 Marksman Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e121",
+        "label": "Envenom: Cyclone Vetterli 71 Cyclone Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Envenom: Cyclone Vetterli 71 Cyclone Skin",
+        "entityId": "entity-63b5160d7d1691334b8bf9de",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Cyclone Vetterli 71 Cyclone Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "e123",
+        "label": "Burning Web Dynamite Stick Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Burning Web Dynamite Stick Skin",
+        "entityId": "entity-db865f61d3d88e508fca9cdc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Burning Web Dynamite Stick Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e125",
+        "label": "Waxed Burning Web Waxed Dynamite Stick Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Waxed Burning Web Waxed Dynamite Stick Skin",
+        "entityId": "entity-6bb015082366ff0432c2014e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Waxed Burning Web Waxed Dynamite Stick Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e127",
+        "label": "Black Silk Mosin-Nagant Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Black Silk Mosin-Nagant Skin",
+        "entityId": "entity-4ecc7abb576db87254c69b03",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk Mosin-Nagant Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e129",
+        "label": "Black Silk: Bayonet Mosin-Nagant Bayonet Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Black Silk: Bayonet Mosin-Nagant Bayonet Skin",
+        "entityId": "entity-5bf2d516df7efa76f0ac0501",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Bayonet Mosin-Nagant Bayonet Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e131",
+        "label": "Black Silk: Sniper Mosin-Nagant Sniper Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Black Silk: Sniper Mosin-Nagant Sniper Skin",
+        "entityId": "entity-edb25fdda54be79db98ed150",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Sniper Mosin-Nagant Sniper Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e133",
+        "label": "Black Silk: Avtomat Mosin-Nagant Avtomat Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Black Silk: Avtomat Mosin-Nagant Avtomat Skin",
+        "entityId": "entity-a07b1b9500b199a95555fe0a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Avtomat Mosin-Nagant Avtomat Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "e135",
+        "label": "Blood Garnet",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 상점 항목 · Blood Garnet",
+        "entityId": "entity-9650509216516391a83b1db3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Garnet - 595"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1875",
+        "statement": "위키의 Blood Testament 판매 목록은 The Harvest Bundle의 가격을 1875으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Harvest Bundle - 1875"
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e3",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1500",
+        "statement": "위키의 Blood Testament 판매 목록은 The Headsman의 가격을 1500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Headsman - 1500"
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "e5",
+        "aspect": "위키 상점 표기 가격",
+        "value": "700",
+        "statement": "위키의 Blood Testament 판매 목록은 Scapula Romero 77 Hatchet Skin의 가격을 700으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Scapula Romero 77 Hatchet Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "e7",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 The Marwood Rival 78 Skin의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Marwood Rival 78 Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "a10",
+        "subject": "e9",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 The Executioner Combat Axe Skin의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Executioner Combat Axe Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "a12",
+        "subject": "e11",
+        "aspect": "위키 상점 표기 가격",
+        "value": "350",
+        "statement": "위키의 Blood Testament 판매 목록은 Skull Effigy Weapon Charm의 가격을 350으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Skull Effigy Weapon Charm - 350"
+          }
+        ]
+      },
+      {
+        "key": "a14",
+        "subject": "e13",
+        "aspect": "위키 상점 표기 가격",
+        "value": "2000",
+        "statement": "위키의 Blood Testament 판매 목록은 All Hallow's Eve Bundle의 가격을 2000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "All Hallow's Eve Bundle - 2000"
+          }
+        ]
+      },
+      {
+        "key": "a16",
+        "subject": "e15",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1200",
+        "statement": "위키의 Blood Testament 판매 목록은 Mama Maye의 가격을 1200으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Mama Maye - 1200"
+          }
+        ]
+      },
+      {
+        "key": "a18",
+        "subject": "e17",
+        "aspect": "위키 상점 표기 가격",
+        "value": "800",
+        "statement": "위키의 Blood Testament 판매 목록은 Backbone Vetterli 71 Bayonet Skin의 가격을 800으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Backbone Vetterli 71 Bayonet Skin - 800"
+          }
+        ]
+      },
+      {
+        "key": "a20",
+        "subject": "e19",
+        "aspect": "위키 상점 표기 가격",
+        "value": "700",
+        "statement": "위키의 Blood Testament 판매 목록은 Skeleton Key Heavy Knife Skin의 가격을 700으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Skeleton Key Heavy Knife Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "a22",
+        "subject": "e21",
+        "aspect": "위키 상점 표기 가격",
+        "value": "700",
+        "statement": "위키의 Blood Testament 판매 목록은 Boneshard Pax Claw Skin의 가격을 700으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Boneshard Pax Claw Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "a24",
+        "subject": "e23",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 Closed Casket Mosin Obrez Mace Skin의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Closed Casket Mosin Obrez Mace Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "a26",
+        "subject": "e25",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1870",
+        "statement": "위키의 Blood Testament 판매 목록은 Bloody Red's Bundle의 가격을 1870으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red's Bundle - 1870"
+          }
+        ]
+      },
+      {
+        "key": "a28",
+        "subject": "e27",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1000",
+        "statement": "위키의 Blood Testament 판매 목록은 Bloody Red: Hood의 가격을 1000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Hood - 1000"
+          }
+        ]
+      },
+      {
+        "key": "a30",
+        "subject": "e29",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1000",
+        "statement": "위키의 Blood Testament 판매 목록은 Bloody Red: Wolf의 가격을 1000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Wolf - 1000"
+          }
+        ]
+      },
+      {
+        "key": "a32",
+        "subject": "e31",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Wolfsbane Lebel 1886 Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane Lebel 1886 Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a34",
+        "subject": "e33",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Wolfsbane: Aperture Lebel 1886 Aperture Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Aperture Lebel 1886 Aperture Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a36",
+        "subject": "e35",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Wolfsbane: Marksman Lebel 1886 Marksman Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Marksman Lebel 1886 Marksman Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a38",
+        "subject": "e37",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Wolfsbane: Talon Lebel 1886 Talon Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Wolfsbane: Talon Lebel 1886 Talon Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a40",
+        "subject": "e39",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 Cowboy Beetles Bundle의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Cowboy Beetles Bundle - 600"
+          }
+        ]
+      },
+      {
+        "key": "a42",
+        "subject": "e41",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Stalker Cowboy Beetle Stalker Beetle Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stalker Cowboy Beetle Stalker Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a44",
+        "subject": "e43",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Fire Cowboy Beetle Fire Beetle Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Fire Cowboy Beetle Fire Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a46",
+        "subject": "e45",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Choke Cowboy Beetle Choke Beetle Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Choke Cowboy Beetle Choke Beetle Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a48",
+        "subject": "e47",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1920",
+        "statement": "위키의 Blood Testament 판매 목록은 In the Name of the Father Bundle의 가격을 1920으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "In the Name of the Father Bundle - 1920"
+          }
+        ]
+      },
+      {
+        "key": "a50",
+        "subject": "e49",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1500",
+        "statement": "위키의 Blood Testament 판매 목록은 Sister Tabitha의 가격을 1500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Sister Tabitha - 1500"
+          }
+        ]
+      },
+      {
+        "key": "a52",
+        "subject": "e51",
+        "aspect": "위키 상점 표기 가격",
+        "value": "700",
+        "statement": "위키의 Blood Testament 판매 목록은 Divine Submission Railroad Hammer Skin의 가격을 700으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Divine Submission Railroad Hammer Skin - 700"
+          }
+        ]
+      },
+      {
+        "key": "a54",
+        "subject": "e53",
+        "aspect": "위키 상점 표기 가격",
+        "value": "500",
+        "statement": "위키의 Blood Testament 판매 목록은 Forsaken Contrition Slate Skin의 가격을 500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Forsaken Contrition Slate Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "a56",
+        "subject": "e55",
+        "aspect": "위키 상점 표기 가격",
+        "value": "500",
+        "statement": "위키의 Blood Testament 판매 목록은 Forsaken Contrition: Riposte Slate Riposte Skin의 가격을 500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Forsaken Contrition: Riposte Slate Riposte Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "a58",
+        "subject": "e57",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1900",
+        "statement": "위키의 Blood Testament 판매 목록은 On Hell's Wings Bundle의 가격을 1900으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "On Hell's Wings Bundle - 1900"
+          }
+        ]
+      },
+      {
+        "key": "a60",
+        "subject": "e59",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1000",
+        "statement": "위키의 Blood Testament 판매 목록은 Midnight's Shadow의 가격을 1000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Midnight's Shadow - 1000"
+          }
+        ]
+      },
+      {
+        "key": "a62",
+        "subject": "e61",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 To the Flame Auto-5 Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "To the Flame Auto-5 Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a64",
+        "subject": "e63",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 To the Flame: Shorty Auto-4 Shorty Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "To the Flame: Shorty Auto-4 Shorty Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a66",
+        "subject": "e65",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 Grim Nectar 1890 Cavalry Skin의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Grim Nectar 1890 Cavalry Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "a68",
+        "subject": "e67",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 The Underwing LeMat Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Underwing LeMat Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a70",
+        "subject": "e69",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 The Underwing: Haymaker Haymaker Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Underwing: Haymaker Haymaker Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a72",
+        "subject": "e71",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Nightfall Hand Crossbow Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Nightfall Hand Crossbow Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a74",
+        "subject": "e73",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1440",
+        "statement": "위키의 Blood Testament 판매 목록은 The Hanged Man Bundle의 가격을 1440으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Hanged Man Bundle - 1440"
+          }
+        ]
+      },
+      {
+        "key": "a76",
+        "subject": "e75",
+        "aspect": "위키 상점 표기 가격",
+        "value": "900",
+        "statement": "위키의 Blood Testament 판매 목록은 The Hanged Man의 가격을 900으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Hanged Man - 900"
+          }
+        ]
+      },
+      {
+        "key": "a78",
+        "subject": "e77",
+        "aspect": "위키 상점 표기 가격",
+        "value": "600",
+        "statement": "위키의 Blood Testament 판매 목록은 Short Drop Choke Bombs Skin의 가격을 600으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Short Drop Choke Bombs Skin - 600"
+          }
+        ]
+      },
+      {
+        "key": "a80",
+        "subject": "e79",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Indecision's End Centennial Shorty Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End Centennial Shorty Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a82",
+        "subject": "e81",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Indecision's End: Pointman Centennial Pointman Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End: Pointman Centennial Pointman Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a84",
+        "subject": "e83",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a86",
+        "subject": "e85",
+        "aspect": "위키 상점 표기 가격",
+        "value": "2300",
+        "statement": "위키의 Blood Testament 판매 목록은 The Righteous Bundle의 가격을 2300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Righteous Bundle - 2300"
+          }
+        ]
+      },
+      {
+        "key": "a88",
+        "subject": "e87",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1000",
+        "statement": "위키의 Blood Testament 판매 목록은 Hex Breaker의 가격을 1000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Hex Breaker - 1000"
+          }
+        ]
+      },
+      {
+        "key": "a90",
+        "subject": "e89",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1500",
+        "statement": "위키의 Blood Testament 판매 목록은 The Stormseer Bundle의 가격을 1500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Stormseer Bundle - 1500"
+          }
+        ]
+      },
+      {
+        "key": "a92",
+        "subject": "e91",
+        "aspect": "위키 상점 표기 가격",
+        "value": "800",
+        "statement": "위키의 Blood Testament 판매 목록은 Stormseer의 가격을 800으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stormseer - 800"
+          }
+        ]
+      },
+      {
+        "key": "a94",
+        "subject": "e93",
+        "aspect": "위키 상점 표기 가격",
+        "value": "500",
+        "statement": "위키의 Blood Testament 판매 목록은 Vertebrae Marathon Skin의 가격을 500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Vertebrae Marathon Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "a96",
+        "subject": "e95",
+        "aspect": "위키 상점 표기 가격",
+        "value": "500",
+        "statement": "위키의 Blood Testament 판매 목록은 Vertebrae: Swift Marathon Swift Skin의 가격을 500으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Vertebrae: Swift Marathon Swift Skin - 500"
+          }
+        ]
+      },
+      {
+        "key": "a98",
+        "subject": "e97",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Splintered Jaw Uppercut Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw Uppercut Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a100",
+        "subject": "e99",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Splintered Jaw: Precision Uppercut Precision Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw: Precision Uppercut Precision Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a102",
+        "subject": "e101",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Splintered Jaw: Deadeye Uppercut Deadeye Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Splintered Jaw: Deadeye Uppercut Deadeye Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a104",
+        "subject": "e103",
+        "aspect": "위키 상점 표기 가격",
+        "value": "2100",
+        "statement": "위키의 Blood Testament 판매 목록은 Web of the Empress Bundle의 가격을 2100으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Web of the Empress Bundle - 2100"
+          }
+        ]
+      },
+      {
+        "key": "a106",
+        "subject": "e105",
+        "aspect": "위키 상점 표기 가격",
+        "value": "1000",
+        "statement": "위키의 Blood Testament 판매 목록은 The Empress의 가격을 1000으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Empress - 1000"
+          }
+        ]
+      },
+      {
+        "key": "a108",
+        "subject": "e107",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Argent Widow Conversion Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Argent Widow Conversion Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a110",
+        "subject": "e109",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Argent Widow: Chain Pistol Conversion Chain Pistol Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Argent Widow: Chain Pistol Conversion Chain Pistol Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a112",
+        "subject": "e111",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom Vetterli 71 Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom Vetterli 71 Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a114",
+        "subject": "e113",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom: Bayonet Vetterli 71 Bayonet Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Bayonet Vetterli 71 Bayonet Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a116",
+        "subject": "e115",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom: Deadeye Vetterli 71 Deadeye Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Deadeye Vetterli 71 Deadeye Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a118",
+        "subject": "e117",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom: Silencer Vetterli 71 Silencer Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Silencer Vetterli 71 Silencer Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a120",
+        "subject": "e119",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom: Marksman Vetterli 71 Marksman Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Marksman Vetterli 71 Marksman Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a122",
+        "subject": "e121",
+        "aspect": "위키 상점 표기 가격",
+        "value": "300",
+        "statement": "위키의 Blood Testament 판매 목록은 Envenom: Cyclone Vetterli 71 Cyclone Skin의 가격을 300으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Envenom: Cyclone Vetterli 71 Cyclone Skin - 300"
+          }
+        ]
+      },
+      {
+        "key": "a124",
+        "subject": "e123",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Burning Web Dynamite Stick Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Burning Web Dynamite Stick Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a126",
+        "subject": "e125",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Waxed Burning Web Waxed Dynamite Stick Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Waxed Burning Web Waxed Dynamite Stick Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a128",
+        "subject": "e127",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Black Silk Mosin-Nagant Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk Mosin-Nagant Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a130",
+        "subject": "e129",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Black Silk: Bayonet Mosin-Nagant Bayonet Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Bayonet Mosin-Nagant Bayonet Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a132",
+        "subject": "e131",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Black Silk: Sniper Mosin-Nagant Sniper Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Sniper Mosin-Nagant Sniper Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a134",
+        "subject": "e133",
+        "aspect": "위키 상점 표기 가격",
+        "value": "400",
+        "statement": "위키의 Blood Testament 판매 목록은 Black Silk: Avtomat Mosin-Nagant Avtomat Skin의 가격을 400으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Black Silk: Avtomat Mosin-Nagant Avtomat Skin - 400"
+          }
+        ]
+      },
+      {
+        "key": "a136",
+        "subject": "e135",
+        "aspect": "위키 상점 표기 가격",
+        "value": "595",
+        "statement": "위키의 Blood Testament 판매 목록은 Blood Garnet의 가격을 595으로 표시한다. 추출 본문에서 통화 기호가 확인되지 않아 통화 종류를 추정하지 않으며 현재 판매가로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Garnet - 595"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

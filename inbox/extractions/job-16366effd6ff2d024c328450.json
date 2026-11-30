@@ -1,0 +1,102 @@
+{
+  "jobId": "job-16366effd6ff2d024c328450",
+  "sourceHash": "1ae1d05f19ef8f7cc3ebd5fd583508f01a37962235ed02f7053938a78163a0bb",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "랭커스터 좋은데?",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside huntshowdown 게시물 58094",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c0a46a15b00125113d58a7b6",
+            "quote": "[잡담] 랭커스터 좋은데?"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "랭커스터 체감 평가",
+        "value": "뉴아미·스핏파이어와 비교",
+        "statement": "글쓴이는 랭커스터의 장단점을 뉴아미와 스핏파이어를 합친 느낌이라고 평가한다. 공식 명칭 대응이나 수치 비교는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c0a46a15b00125113d58a7b6",
+            "quote": "뉴아미랑 스핏파이어 장단점 딱 합쳐진 느낌으로 나온듯"
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "e1",
+        "aspect": "랭커스터 장점에 관한 의견",
+        "value": "피해·연사·조준 평가",
+        "statement": "글쓴이는 중거리 두 발 처치, 스핏파이어보다 빠른 연사, 조준하기 좋은 가늠좌를 장점으로 평가한다. 실제 성능 수치로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c0a46a15b00125113d58a7b6",
+            "quote": "장점:웬만한 중거리안에서 투탭나면 바로 죽는 데미지\n스핏파이어보다 꽤 빠른 연사력\n쏘기좋은 가늠좌"
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e1",
+        "aspect": "랭커스터 단점에 관한 의견",
+        "value": "탄 버림·4발 용량",
+        "statement": "글쓴이는 탄을 버리는 점과 4발 용량을 단점으로 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c0a46a15b00125113d58a7b6",
+            "quote": "대신에 이만큼 메리트준만큼 탄버리기, 4발짜리 단점준듯"
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "e1",
+        "aspect": "주관적 조합 평가",
+        "value": "센테리얼과의 조합",
+        "statement": "글쓴이는 랭커스터가 쓸 만하며 센테리얼과 궁합이 좋다고 평가한다. 객관적 우위나 요구 관계는 만들지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c0a46a15b00125113d58a7b6",
+            "quote": "개인적으로는 충분히 쓸만한듯. 특히 센테리얼하고 궁합이 ㄱㅊ은듯"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

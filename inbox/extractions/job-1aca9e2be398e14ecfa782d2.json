@@ -1,0 +1,4487 @@
+{
+  "jobId": "job-1aca9e2be398e14ecfa782d2",
+  "sourceHash": "fc45f3c4de849f66014626adb78eb06ac5b99421526c4689199d0659d84999e2",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "Blood Testament",
+        "kind": "event",
+        "group": "events",
+        "scope": "wiki.gg 23번째 공식 이벤트 · 본문 연도 미상",
+        "entityId": "entity-7b2d6caeffba9fcd09fa8571",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Testament ran from September 8th to December 8th as the twenty-third official Event of Hunt: Showdown 1896."
+          }
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Burgess",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-f2dd86e34cc18d360abb0b3e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Weapon: Burgess"
+          }
+        ]
+      },
+      {
+        "key": "e6",
+        "label": "Blood Moon",
+        "kind": "system",
+        "group": "events",
+        "scope": "",
+        "entityId": "topic-b44ca75574633c0fd172fcd5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Moon Time of Day"
+          }
+        ]
+      },
+      {
+        "key": "e9",
+        "label": "Siphon",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-b8cf9eccda31d3c1dc28292f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Traits: Siphon and Chupacabra"
+          }
+        ]
+      },
+      {
+        "key": "e12",
+        "label": "Chupacabra",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-91002cc9b1f4e62d3c173c58",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Traits: Siphon and Chupacabra"
+          }
+        ]
+      },
+      {
+        "key": "e15",
+        "label": "Bloodskin",
+        "kind": "monster",
+        "group": "world",
+        "scope": "",
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Boss Target: Bloodskin (via the Make Them Bleed community challenge)"
+          }
+        ]
+      },
+      {
+        "key": "e18",
+        "label": "Inferno",
+        "kind": "system",
+        "group": "events",
+        "scope": "",
+        "entityId": "topic-79b1a3795041f402c7b0a55a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Return of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle"
+          }
+        ]
+      },
+      {
+        "key": "e20",
+        "label": "Firefighter Supply",
+        "kind": "location",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-bb822651732df428ded93a53",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Return of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle"
+          }
+        ]
+      },
+      {
+        "key": "e22",
+        "label": "Flame Rifle",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-4229599e78857fa17885c33f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Return of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle"
+          }
+        ]
+      },
+      {
+        "key": "e24",
+        "label": "Bileweaver",
+        "kind": "monster",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-27e84c3af7841441460be7ab",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Return of the Bileweavers"
+          }
+        ]
+      },
+      {
+        "key": "e26",
+        "label": "Bloodweaver",
+        "kind": "monster",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-b9cc09b564e8c682fb1cacd4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Monster variation: Bloodweavers (only during the Blood Moon Time of Day)"
+          }
+        ]
+      },
+      {
+        "key": "e28",
+        "label": "Atlas",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-9dee1c0ed39ef4e2686f974b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Tarot Cards: The Atlas and The Temperance"
+          }
+        ]
+      },
+      {
+        "key": "e30",
+        "label": "Temperance",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-dba646c42f79ae40a017c452",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Tarot Cards: The Atlas and The Temperance"
+          }
+        ]
+      },
+      {
+        "key": "e32",
+        "label": "Long Derringer",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "topic-e41740306d7a2e1cee4304cc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Tool: Long Derringer"
+          }
+        ]
+      },
+      {
+        "key": "e35",
+        "label": "Lancaster",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-ac12b7068e655d05a03763bc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Weapon: Lancaster"
+          }
+        ]
+      },
+      {
+        "key": "e37",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-167fe5289206b9dcd9d34020",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "New Variant: Lancaster Cleaver"
+          }
+        ]
+      },
+      {
+        "key": "e39",
+        "label": "Event Points",
+        "kind": "system",
+        "group": "events",
+        "scope": "wiki.gg 23번째 공식 이벤트 · 본문 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Event Points\nEvent points were gained in several ways:\nKilling Hellhounds - 1 EP\nKilling Hives and Armoreds - 2 EP\nKilling Immolators and Firebreathers - 3 EP\nKilling Meatheads and Brutes - 5 EP\nRevealing Hidden Extractions and Locations - 3 EP\nInvestigating Clues or Rifts - 8 EP\nLooting Hunter Corpses - 10 EP\nKilling a Target, or Activating the Wellspring - 20 EP\nExtracting with a Bounty or becoming the Soul Survivor - 30 EP\nComplete Challenges - 750-1500 EP\nEach Daily Milestone of Dark Tribute - 75 EP"
+          }
+        ]
+      },
+      {
+        "key": "e52",
+        "label": "Dark Tribute",
+        "kind": "system",
+        "group": "events",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Event Points could also be gained from each milestone of Dark Tribute. Reaching the 2000, 4000, 5500, and 8000 milestones granted 75 EP each daily. In addition, each Dark Tribute milestone granted a Tarot Card as normal."
+          }
+        ]
+      },
+      {
+        "key": "e54",
+        "label": "Pledge Marks",
+        "kind": "system",
+        "group": "events",
+        "scope": "Blood Testament 위키 설명",
+        "entityId": "entity-4479b1f46f4369b91662351f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Pledge Marks\nPledge Marks act as a currency to break Pledge Seals and purchase Event Traits. Hunters could hold onto a maximum of six Pledge Marks, and could receive an unlimited amount in a mission. As in previous events, Pledge Marks were able to be stolen from Hunter corpses upon looting them. Each time a Pledge Mark was gained, it was also rewarded across the team - except in the case of looting Pledge Marks from Hunters. There were four sources of Pledge Marks:\nReaching the Event Point Thresholds - Gaining 25 EP would reward 1 each time (meaning 50 EP, 75 EP, etc. also grants 1 )\nBanishing a Target in Bounty Clash - 2\nBecoming the Soul Survivor – The surviving Hunter would receive 3\nLooting a Pledge Mark Envelope - 1-3\nStealing Pledge Marks - Looting a Hunter would steal all of the Hunter's accumulated Pledge Marks , retaining some only if the looting Hunter hit their maximum of 6 before looting them all."
+          }
+        ]
+      },
+      {
+        "key": "e61",
+        "label": "Blood Wells",
+        "kind": "system",
+        "group": "events",
+        "scope": "",
+        "entityId": "entity-be635e77b2cf44aba2f216d1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Wells spawned once in each compound, and could be interacted with (costing a small amount of health) to gain the Siphon trait. Doing so would frenzy nearby AI, similar to the effect of the Intense Blood Moon."
+          }
+        ]
+      },
+      {
+        "key": "e68",
+        "label": "Ambrose Hazen: Righteous",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Ambrose Hazen: Righteous"
+          }
+        ]
+      },
+      {
+        "key": "e70",
+        "label": "Angel of Death",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Angel of Death"
+          }
+        ]
+      },
+      {
+        "key": "e72",
+        "label": "Bloody Red: Hood",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Hood"
+          }
+        ]
+      },
+      {
+        "key": "e74",
+        "label": "Bloody Red: Wolf",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Bloody Red: Wolf"
+          }
+        ]
+      },
+      {
+        "key": "e76",
+        "label": "Corvid: Bile",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-f8dee4111cca6f1548f64abd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Corvid: Bile"
+          }
+        ]
+      },
+      {
+        "key": "e78",
+        "label": "Corvid: Brood",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-d03006ceddb6b1ac30ea9cd0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Corvid: Brood"
+          }
+        ]
+      },
+      {
+        "key": "e80",
+        "label": "Cousin Jed",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-84776bc56a9d42aa932e77c5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Cousin Jed"
+          }
+        ]
+      },
+      {
+        "key": "e82",
+        "label": "Dame of the Dead",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Dame of the Dead"
+          }
+        ]
+      },
+      {
+        "key": "e84",
+        "label": "Death Mask",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Death Mask"
+          }
+        ]
+      },
+      {
+        "key": "e86",
+        "label": "Ghost Face",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Ghost Face"
+          }
+        ]
+      },
+      {
+        "key": "e88",
+        "label": "Hail Mary",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Hail Mary"
+          }
+        ]
+      },
+      {
+        "key": "e90",
+        "label": "Hell’s Profiteer",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-6ed0ac6c84ec69c29e09706f",
+        "aliases": [
+          "Hell's Profiteer"
+        ],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Hell's Profiteer"
+          }
+        ]
+      },
+      {
+        "key": "e92",
+        "label": "Hex Breaker",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-f61400f995e3c54760d32281",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Hex Breaker"
+          }
+        ]
+      },
+      {
+        "key": "e94",
+        "label": "Laura Gottschalk: Righteous",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Laura Gottschalk: Righteous"
+          }
+        ]
+      },
+      {
+        "key": "e96",
+        "label": "Lilith",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-a2e4705b3afd1838976d2ad5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Lilith\nLynch"
+          }
+        ]
+      },
+      {
+        "key": "e98",
+        "label": "Lynch",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-56e6671e4d50034fcb8a78b8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Lynch\nMama Maye"
+          }
+        ]
+      },
+      {
+        "key": "e100",
+        "label": "Mama Maye",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Mama Maye"
+          }
+        ]
+      },
+      {
+        "key": "e102",
+        "label": "Midnight's Shadow",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Midnight's Shadow"
+          }
+        ]
+      },
+      {
+        "key": "e104",
+        "label": "Pappy Redneck",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Pappy Redneck"
+          }
+        ]
+      },
+      {
+        "key": "e106",
+        "label": "Prudence Stallworth: Righteous",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Prudence Stallworth: Righteous"
+          }
+        ]
+      },
+      {
+        "key": "e108",
+        "label": "Redneck",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Redneck\nRoaming Sage"
+          }
+        ]
+      },
+      {
+        "key": "e110",
+        "label": "Roaming Sage",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-ade997518b27168fc8247e5d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Roaming Sage"
+          }
+        ]
+      },
+      {
+        "key": "e112",
+        "label": "Sister Tabitha",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-a25b30c928f11fb20595d85b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Sister Tabitha"
+          }
+        ]
+      },
+      {
+        "key": "e114",
+        "label": "The Dark Friar",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Dark Friar"
+          }
+        ]
+      },
+      {
+        "key": "e116",
+        "label": "The Headsman",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Headsman"
+          }
+        ]
+      },
+      {
+        "key": "e118",
+        "label": "The Night Acolyte",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Night Acolyte"
+          }
+        ]
+      },
+      {
+        "key": "e120",
+        "label": "The Night Seer",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Night Seer"
+          }
+        ]
+      },
+      {
+        "key": "e122",
+        "label": "The Penitent",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-796864578b25b7b90a81f30b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Penitent"
+          }
+        ]
+      },
+      {
+        "key": "e124",
+        "label": "The Protegee",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-1e3b50e699b479c44d163c30",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Protegee"
+          }
+        ]
+      },
+      {
+        "key": "e126",
+        "label": "The Reaper",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Reaper"
+          }
+        ]
+      },
+      {
+        "key": "e128",
+        "label": "The Redneck's Daughter",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Redneck's Daughter"
+          }
+        ]
+      },
+      {
+        "key": "e130",
+        "label": "The Reverend",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Reverend"
+          }
+        ]
+      },
+      {
+        "key": "e132",
+        "label": "The Scarecrow",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Scarecrow"
+          }
+        ]
+      },
+      {
+        "key": "e134",
+        "label": "The Witch Hunter",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "The Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "e136",
+        "label": "Battle Pass",
+        "kind": "system",
+        "group": "events",
+        "scope": "wiki.gg 23번째 공식 이벤트 · 본문 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Battle Pass - 1000\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nThe Dark Friar\nPremium Battle Pass - 2400\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nImmediately gives 15 levels of progression at a discount\nThe Dark Friar\nPlayers could upgrade to the Premium Battle Pass after buying the normal one up until level 43 of the Battlepass, and they could buy event levels at a cost of 200 per level. All but the final Overspill Bonus Level could be bought."
+          }
+        ]
+      },
+      {
+        "key": "e140",
+        "label": "Death's Head First Aid Kit Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Death's Head First Aid Kit Skin",
+        "entityId": "entity-5879160af45c13542f454804",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "1000 EP\nDeath's Head First Aid Kit Skin"
+          }
+        ]
+      },
+      {
+        "key": "e142",
+        "label": "Blood Moon Rising (Tier 1) Player Profile Badge",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Blood Moon Rising (Tier 1) Player Profile Badge",
+        "entityId": "entity-42047b5d71d2cac70a635a78",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "2000 EP\nBlood Moon Rising (Tier 1) Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "e144",
+        "label": "Rise Up First Aid Kit Equipment Animation",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Rise Up First Aid Kit Equipment Animation",
+        "entityId": "entity-2a38cc94b28a995dd2183ba4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "3000 EP\nRise Up First Aid Kit Equipment Animation"
+          }
+        ]
+      },
+      {
+        "key": "e146",
+        "label": "Proboscis Pax Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Proboscis Pax Skin",
+        "entityId": "entity-7e9676788882a38424d63ea1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "4000 EP\nProboscis Pax Skin"
+          }
+        ]
+      },
+      {
+        "key": "e148",
+        "label": "Unholy Prayer Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Unholy Prayer Weapon Charm",
+        "entityId": "entity-e5777f6d4233996ed401d784",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "5000 EP\nUnholy Prayer Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "e150",
+        "label": "The Dark Friar Player Profile Frame",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · The Dark Friar Player Profile Frame",
+        "entityId": "entity-fc235d4c4176a51a649d2adf",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "7000 EP\nThe Dark Friar Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "e152",
+        "label": "Old Testament Centennial Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Old Testament Centennial Skin",
+        "entityId": "entity-2885b7025eb7cd85ad663497",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "8000 EP\nOld Testament Centennial Skin"
+          }
+        ]
+      },
+      {
+        "key": "e154",
+        "label": "Winged Penance Rival 78 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Winged Penance Rival 78 Skin",
+        "entityId": "entity-ea22048c47d09a41fcad71f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "9000 EP\nWinged Penance Rival 78 Skin"
+          }
+        ]
+      },
+      {
+        "key": "e156",
+        "label": "Malignant Future Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Malignant Future Weapon Charm",
+        "entityId": "entity-ba62b93d07bef5236bc26d6f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "10,000 EP\nMalignant Future Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "e158",
+        "label": "Old Testament: Trauma Centennial Trauma Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Old Testament: Trauma Centennial Trauma Skin",
+        "entityId": "entity-2f2cef934245e459a8e00a5a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "11,000 EP\nOld Testament: Trauma Centennial Trauma Skin"
+          }
+        ]
+      },
+      {
+        "key": "e160",
+        "label": "The Dark Friar Player Profile Avatar",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · The Dark Friar Player Profile Avatar",
+        "entityId": "entity-7badfacddfe438fa4d581742",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "12,000 EP\nThe Dark Friar Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "e162",
+        "label": "Winged Penance: Trauma Rival 78 Trauma Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Winged Penance: Trauma Rival 78 Trauma Skin",
+        "entityId": "entity-b1b60c018dad9ca4d8c00c6c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "14,000 EP\nWinged Penance: Trauma Rival 78 Trauma Skin"
+          }
+        ]
+      },
+      {
+        "key": "e164",
+        "label": "Burgess Weapon Unlock",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Burgess Weapon Unlock",
+        "entityId": "entity-bf3f5796e60545ba068d58f1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "15,000 EP\nBurgess Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "e166",
+        "label": "Hell's Jaw Sticky Bomb Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Hell's Jaw Sticky Bomb Skin",
+        "entityId": "entity-a105a312a68333f63607b16f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "16,000 EP\nHell's Jaw Sticky Bomb Skin"
+          }
+        ]
+      },
+      {
+        "key": "e168",
+        "label": "Conviction's Soul Player Profile Badge",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Conviction's Soul Player Profile Badge",
+        "entityId": "entity-3f6838bee275427ebee80633",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "17,000 EP\nConviction's Soul Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "e170",
+        "label": "Proboscis: Claw Pax Claw Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Proboscis: Claw Pax Claw Skin",
+        "entityId": "entity-43beb9f3d4b7899654a7da90",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "18,000 EP\nProboscis: Claw Pax Claw Skin"
+          }
+        ]
+      },
+      {
+        "key": "e172",
+        "label": "Dawn Flight Maynard Sniper Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Dawn Flight Maynard Sniper Skin",
+        "entityId": "entity-39d829a5d6c39cbac4ab8f11",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "19,000 EP\nDawn Flight Maynard Sniper Skin"
+          }
+        ]
+      },
+      {
+        "key": "e174",
+        "label": "Proboscis: Trueshot Pax Trueshot Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Proboscis: Trueshot Pax Trueshot Skin",
+        "entityId": "entity-a1775c302c283eb06886e187",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "20,000 EP\nProboscis: Trueshot Pax Trueshot Skin"
+          }
+        ]
+      },
+      {
+        "key": "e176",
+        "label": "Righteous Player Profile Title",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Righteous Player Profile Title",
+        "entityId": "entity-69713bb099515405072f8dba",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "21,000 EP\nRighteous Player Profile Title"
+          }
+        ]
+      },
+      {
+        "key": "e178",
+        "label": "Winged Penance: Shorty Rival 78 Shorty Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Winged Penance: Shorty Rival 78 Shorty Skin",
+        "entityId": "entity-85ba2fb803baa88b2f88e8de",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "22,000 EP\nWinged Penance: Shorty Rival 78 Shorty Skin"
+          }
+        ]
+      },
+      {
+        "key": "e180",
+        "label": "Splintered Dignity Throwing Knives Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Splintered Dignity Throwing Knives Skin",
+        "entityId": "entity-5a1238a30fe14eccebab5658",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "23,000 EP\nSplintered Dignity Throwing Knives Skin"
+          }
+        ]
+      },
+      {
+        "key": "e182",
+        "label": "Burgess Bayonet Weapon Unlock",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Burgess Bayonet Weapon Unlock",
+        "entityId": "entity-bcda917d545fb345499ed31b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "25,000 EP\nBurgess Bayonet Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "e184",
+        "label": "Spine Tooth Katana Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Spine Tooth Katana Skin",
+        "entityId": "entity-708cd3de9605bb376a51a270",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "26,000 EP\nSpine Tooth Katana Skin"
+          }
+        ]
+      },
+      {
+        "key": "e186",
+        "label": "Fidget Blade Throwing Knives Animation",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Fidget Blade Throwing Knives Animation",
+        "entityId": "entity-6fc77dffbb99aca6e2a5ebb7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "27,000 EP\nFidget Blade Throwing Knives Animation"
+          }
+        ]
+      },
+      {
+        "key": "e188",
+        "label": "Rib Cage Crossbow Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Rib Cage Crossbow Skin",
+        "entityId": "entity-1b258b7db85c2a0d2fed18d3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "28,000 EP\nRib Cage Crossbow Skin"
+          }
+        ]
+      },
+      {
+        "key": "e191",
+        "label": "Winged Penance: Mace Rival 78 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Winged Penance: Mace Rival 78 Skin",
+        "entityId": "entity-2d57ec86c513938982c03ab5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "30,000 EP\nWinged Penance: Mace Rival 78 Skin"
+          }
+        ]
+      },
+      {
+        "key": "e193",
+        "label": "Lock and Load Burgess Animation",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Lock and Load Burgess Animation",
+        "entityId": "entity-d383a5bb39c4e079ef636974",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "31,000 EP\nLock and Load Burgess Animation"
+          }
+        ]
+      },
+      {
+        "key": "e195",
+        "label": "Hell's Profiteer Player Profile Frame",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Hell's Profiteer Player Profile Frame",
+        "entityId": "entity-64e818a087fdfa2ef6b8461b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "32,000 EP\nHell's Profiteer Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "e197",
+        "label": "Hunter Gatherer Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Hunter Gatherer Weapon Charm",
+        "entityId": "entity-5af499695001315cbf40579d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "33,000 EP\nHunter Gatherer Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "e199",
+        "label": "Dawn Flight: Silencer Maynard Sniper Silencer Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Dawn Flight: Silencer Maynard Sniper Silencer Skin",
+        "entityId": "entity-07c1f53c3eea108340604bdb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "34,000 EP\nDawn Flight: Silencer Maynard Sniper Silencer Skin"
+          }
+        ]
+      },
+      {
+        "key": "e201",
+        "label": "Burgess Trauma Weapon Unlock",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Burgess Trauma Weapon Unlock",
+        "entityId": "entity-01fbab8ee6e76c3391f974ac",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "35,000 EP\nBurgess Trauma Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "e203",
+        "label": "Hell's Profiteer Player Profile Avatar",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Hell's Profiteer Player Profile Avatar",
+        "entityId": "entity-1c76c160f27db4c20ab8e6a8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "37,000 EP\nHell's Profiteer Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "e205",
+        "label": "Grave Light Fusees Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Grave Light Fusees Skin",
+        "entityId": "entity-b36d42f34ce546ba73ca47c5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "38,000 EP\nGrave Light Fusees Skin"
+          }
+        ]
+      },
+      {
+        "key": "e207",
+        "label": "Macabre Compulsion Auto-5 Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Macabre Compulsion Auto-5 Skin",
+        "entityId": "entity-c6417b1e7e8835bf5995892c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "39,000 EP\nMacabre Compulsion Auto-5 Skin"
+          }
+        ]
+      },
+      {
+        "key": "e209",
+        "label": "Rib Cage Crossbow Deadeye Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Rib Cage Crossbow Deadeye Skin",
+        "entityId": "entity-314705f304ea95956b9183f0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "40,000 EP\nRib Cage Crossbow Deadeye Skin"
+          }
+        ]
+      },
+      {
+        "key": "e211",
+        "label": "A Closer Look Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · A Closer Look Weapon Charm",
+        "entityId": "entity-3f05c39e1d8031fa37f8f5c7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "41,000 EP\nA Closer Look Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "e213",
+        "label": "Bloodthirsty Player Profile Title",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Bloodthirsty Player Profile Title",
+        "entityId": "entity-34a515c84fd5f397d3941a33",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "42,000 EP\nBloodthirsty Player Profile Title"
+          }
+        ]
+      },
+      {
+        "key": "e215",
+        "label": "Sterling Sacrament Derringer Pennyshot Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Sterling Sacrament Derringer Pennyshot Skin",
+        "entityId": "entity-71a755bf03c56f0b562a129a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "43,000 EP\nSterling Sacrament Derringer Pennyshot Skin"
+          }
+        ]
+      },
+      {
+        "key": "e217",
+        "label": "Spin Draw Derringer Animation",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Spin Draw Derringer Animation",
+        "entityId": "entity-57329f674989066ed55e6a56",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "45,000 EP\nSpin Draw Derringer Animation"
+          }
+        ]
+      },
+      {
+        "key": "e219",
+        "label": "Agony's Muse: Weak Vitality Shot (Weak) Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Agony's Muse: Weak Vitality Shot (Weak) Skin",
+        "entityId": "entity-e08c1b2690e9b2dd3a34c18c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "46,000 EP\nAgony's Muse: Weak Vitality Shot (Weak) Skin"
+          }
+        ]
+      },
+      {
+        "key": "e221",
+        "label": "Lynch Player Profile Frame",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Lynch Player Profile Frame",
+        "entityId": "entity-8f4e697427256908ffb8ad26",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "47,000 EP\nLynch Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "e223",
+        "label": "Final Invocation Knife Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Final Invocation Knife Skin",
+        "entityId": "entity-3ffd80419ae7330cc694d6d9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "48,000 EP\nFinal Invocation Knife Skin"
+          }
+        ]
+      },
+      {
+        "key": "e225",
+        "label": "Divine Intervention Officer Carbine Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Divine Intervention Officer Carbine Skin",
+        "entityId": "entity-84a94a380461dd384fe6e045",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "49,000 EP\nDivine Intervention Officer Carbine Skin"
+          }
+        ]
+      },
+      {
+        "key": "e227",
+        "label": "Forsaken Desire Scottfield Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Forsaken Desire Scottfield Skin",
+        "entityId": "entity-35509200f114e35bbbd96ba8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "50,000 EP\nForsaken Desire Scottfield Skin"
+          }
+        ]
+      },
+      {
+        "key": "e229",
+        "label": "Corruption's Cup Player Profile Badge",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Corruption's Cup Player Profile Badge",
+        "entityId": "entity-6df231b4be9d5ec35dcd1f3c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "51,000 EP\nCorruption's Cup Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "e231",
+        "label": "Divine Intervention: Deadeye Officer Carbine Deadeye Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Divine Intervention: Deadeye Officer Carbine Deadeye Skin",
+        "entityId": "entity-ecf31c4195f64afbd38de6ad",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "52,000 EP\nDivine Intervention: Deadeye Officer Carbine Deadeye Skin"
+          }
+        ]
+      },
+      {
+        "key": "e233",
+        "label": "Agony's Muse Vitality Shot Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Agony's Muse Vitality Shot Skin",
+        "entityId": "entity-aaa0af91955457fc5d5e964e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "53,000 EP\nAgony's Muse Vitality Shot Skin"
+          }
+        ]
+      },
+      {
+        "key": "e235",
+        "label": "Lynch Player Profile Avatar",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Lynch Player Profile Avatar",
+        "entityId": "entity-f058a1643e5c11a249ac2f19",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "54,000 EP\nLynch Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "e237",
+        "label": "Purgatory's Ward Cavalry Saber skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Purgatory's Ward Cavalry Saber skin",
+        "entityId": "entity-74db2132bff0f815cb8ad838",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "56,000 EP\nPurgatory's Ward Cavalry Saber skin"
+          }
+        ]
+      },
+      {
+        "key": "e239",
+        "label": "Bloody Covenant Krag Skin",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Bloody Covenant Krag Skin",
+        "entityId": "entity-72a666b9e085d013cfed5c19",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "57,000 EP\nBloody Covenant Krag Skin"
+          }
+        ]
+      },
+      {
+        "key": "e242",
+        "label": "Calyptra Weapon Charm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Testament 위키 보상 · Calyptra Weapon Charm",
+        "entityId": "entity-5d539c2c2c04dd5581772fbb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "73,000 EP\nCalyptra Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "e244",
+        "label": "Make Them Bleed",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament 위키 회차 · 연도 미상",
+        "entityId": "entity-8ff49fece99bb0d67705d232",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Make Them Bleed began alongside the start of the event, tasking players with collectively gathering points via objectives to unlock new features for the event. Unlike previous community events, progress was able to be tracked in real time with a dedicated page in-game."
+          }
+        ]
+      },
+      {
+        "key": "e249",
+        "label": "All Hallows' Cleave",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament 위키 회차 · 연도 미상",
+        "entityId": "entity-b8aa9a35968756d2bc078037",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "All Hallows' Cleave began on October 13th and lasted for 20 days, tasking players with collectively gathering points via objectives to unlock new features for the event. Like with Make Them Bleed before, progress was able to be tracked in real time with a dedicated page in-game. Extra objectives were unlocked upon completing some stages."
+          }
+        ]
+      },
+      {
+        "key": "e254",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament 위키 회차 · 연도 미상",
+        "entityId": "entity-bcd45f22c2a463ae5e81eabb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Reap the Harvest began on November 17th and lasted for 20 days, tasking players with collectively gathering points via objectives to unlock new features for the event. Like with the two previous community events, progress was able to be tracked in real time with a dedicated page in-game. Extra objectives were unlocked upon completing some stages."
+          }
+        ]
+      },
+      {
+        "key": "e259",
+        "label": "Double XP Weekend Contract",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament 위키 회차 · 연도 미상",
+        "entityId": "entity-ad75958a180420d589c7eeb1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Double XP Weekend Contract ran from September 25th to 28th. As the name suggests, Players gained double the amount during this period to progess faster through the Bloodline."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "위키의 행사 기간 설명",
+        "value": "9월 8일~12월 8일 · 연도 미상",
+        "statement": "위키는 Blood Testament를 23번째 공식 이벤트로 소개하고 9월 8일부터 12월 8일까지였다고 설명한다. 본문에 연도가 없어 절대 날짜나 현재 진행 여부를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Testament ran from September 8th to December 8th as the twenty-third official Event of Hunt: Showdown 1896."
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e3",
+        "aspect": "Blood Testament Chapter 1 소개",
+        "value": "새 콘텐츠로 소개",
+        "statement": "위키의 Blood Testament Chapter 1 설명은 Burgess을 새 콘텐츠로 소개한다. 현재 이용 가능성을 판정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "e6",
+        "aspect": "Blood Testament Chapter 1 소개",
+        "value": "새 콘텐츠로 소개",
+        "statement": "위키의 Blood Testament Chapter 1 설명은 Blood Moon을 새 콘텐츠로 소개한다. 현재 이용 가능성을 판정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "a10",
+        "subject": "e9",
+        "aspect": "Blood Testament Chapter 1 소개",
+        "value": "새 콘텐츠로 소개",
+        "statement": "위키의 Blood Testament Chapter 1 설명은 Siphon을 새 콘텐츠로 소개한다. 현재 이용 가능성을 판정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "a13",
+        "subject": "e12",
+        "aspect": "Blood Testament Chapter 1 소개",
+        "value": "새 콘텐츠로 소개",
+        "statement": "위키의 Blood Testament Chapter 1 설명은 Chupacabra을 새 콘텐츠로 소개한다. 현재 이용 가능성을 판정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "a16",
+        "subject": "e15",
+        "aspect": "Blood Testament Chapter 1 소개",
+        "value": "새 콘텐츠로 소개",
+        "statement": "위키의 Blood Testament Chapter 1 설명은 Bloodskin을 새 콘텐츠로 소개한다. 현재 이용 가능성을 판정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "a19",
+        "subject": "e18",
+        "aspect": "위키의 재등장 설명",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 10월 6일 시작된 Chapter 2 변경으로 Inferno 시간대의 복귀를 설명한다. 최초 도입과 구별하며 연도는 정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a21",
+        "subject": "e20",
+        "aspect": "위키의 보급 설명",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 복귀한 Inferno의 Firefighter Supply에 Flame Rifle이 확정 포함된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a23",
+        "subject": "e22",
+        "aspect": "위키의 획득 장소 설명",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 Firefighter Supply가 Flame Rifle을 확정 보유한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a25",
+        "subject": "e24",
+        "aspect": "위키의 재등장 설명",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 10월 13일 All Hallows' Cleave의 추가 사항으로 Bileweavers의 복귀를 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a27",
+        "subject": "e26",
+        "aspect": "위키의 등장 조건 설명",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 Bloodweavers를 새 괴물 변종으로 소개하며 Blood Moon 시간대에만 나타난다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a29",
+        "subject": "e28",
+        "aspect": "위키의 추가 카드 소개",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 All Hallows' Cleave의 추가 사항으로 The Atlas 타로 카드를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a31",
+        "subject": "e30",
+        "aspect": "위키의 추가 카드 소개",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 All Hallows' Cleave의 추가 사항으로 The Temperance 타로 카드를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a33",
+        "subject": "e32",
+        "aspect": "위키의 추가 도구 소개",
+        "value": "Blood Testament Chapter 2",
+        "statement": "위키는 All Hallows' Cleave의 추가 사항으로 Long Derringer를 새 도구로 소개한다. 이벤트 시작일과 실제 보상 해금일을 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "a34",
+        "subject": "e1",
+        "aspect": "Chapter 3 감염 구역 재등장",
+        "value": "기존 20곳 복귀·신규 20곳과 혼합·경기당 무작위 5곳",
+        "statement": "위키는 11월 3일부터 과거 이벤트의 감염 구역 20곳을 다시 도입하고 신규 20곳과 섞어 경기마다 무작위 5곳을 선택한다고 설명한다. 연도 없는 변경 설명으로 보존한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 3\nBeginning November 3rd, following changes were made to the event:\nReintroduction of the 20 infected Compounds from previous events (they now get shuffled with the 20 new ones, 5 per match are selected randomly)\nBeginning November 17th, the Reap the Harvest community event (see below) added more features:\nNew Weapon: Lancaster\nNew Variant: Lancaster Cleaver"
+          }
+        ]
+      },
+      {
+        "key": "a36",
+        "subject": "e35",
+        "aspect": "위키의 Chapter 3 신규 장비 소개",
+        "value": "Reap the Harvest 추가 콘텐츠",
+        "statement": "위키는 11월 17일 시작된 Reap the Harvest 추가 콘텐츠로 Lancaster을 소개한다. 해당 날짜를 실제 보상 해금일로 바꾸지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 3\nBeginning November 3rd, following changes were made to the event:\nReintroduction of the 20 infected Compounds from previous events (they now get shuffled with the 20 new ones, 5 per match are selected randomly)\nBeginning November 17th, the Reap the Harvest community event (see below) added more features:\nNew Weapon: Lancaster\nNew Variant: Lancaster Cleaver"
+          }
+        ]
+      },
+      {
+        "key": "a38",
+        "subject": "e37",
+        "aspect": "위키의 Chapter 3 신규 장비 소개",
+        "value": "Reap the Harvest 추가 콘텐츠",
+        "statement": "위키는 11월 17일 시작된 Reap the Harvest 추가 콘텐츠로 Lancaster Cleaver을 소개한다. 해당 날짜를 실제 보상 해금일로 바꾸지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 3\nBeginning November 3rd, following changes were made to the event:\nReintroduction of the 20 infected Compounds from previous events (they now get shuffled with the 20 new ones, 5 per match are selected randomly)\nBeginning November 17th, the Reap the Harvest community event (see below) added more features:\nNew Weapon: Lancaster\nNew Variant: Lancaster Cleaver"
+          }
+        ]
+      },
+      {
+        "key": "a40",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Killing Hellhounds - 1 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Killing Hellhounds - 1 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Killing Hellhounds - 1 EP"
+          }
+        ]
+      },
+      {
+        "key": "a41",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Killing Hives and Armoreds - 2 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Killing Hives and Armoreds - 2 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Killing Hives and Armoreds - 2 EP"
+          }
+        ]
+      },
+      {
+        "key": "a42",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Killing Immolators and Firebreathers - 3 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Killing Immolators and Firebreathers - 3 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Killing Immolators and Firebreathers - 3 EP"
+          }
+        ]
+      },
+      {
+        "key": "a43",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Killing Meatheads and Brutes - 5 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Killing Meatheads and Brutes - 5 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Killing Meatheads and Brutes - 5 EP"
+          }
+        ]
+      },
+      {
+        "key": "a44",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Revealing Hidden Extractions and Locations - 3 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Revealing Hidden Extractions and Locations - 3 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Revealing Hidden Extractions and Locations - 3 EP"
+          }
+        ]
+      },
+      {
+        "key": "a45",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Investigating Clues or Rifts - 8 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Investigating Clues or Rifts - 8 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Investigating Clues or Rifts - 8 EP"
+          }
+        ]
+      },
+      {
+        "key": "a46",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Looting Hunter Corpses - 10 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Looting Hunter Corpses - 10 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Looting Hunter Corpses - 10 EP"
+          }
+        ]
+      },
+      {
+        "key": "a47",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Killing a Target, or Activating the Wellspring - 20 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Killing a Target, or Activating the Wellspring - 20 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Killing a Target, or Activating the Wellspring - 20 EP"
+          }
+        ]
+      },
+      {
+        "key": "a48",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Extracting with a Bounty or becoming the Soul Survivor - 30 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Extracting with a Bounty or becoming the Soul Survivor - 30 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Extracting with a Bounty or becoming the Soul Survivor - 30 EP"
+          }
+        ]
+      },
+      {
+        "key": "a49",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Complete Challenges - 750-1500 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Complete Challenges - 750-1500 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Complete Challenges - 750-1500 EP"
+          }
+        ]
+      },
+      {
+        "key": "a50",
+        "subject": "e39",
+        "aspect": "위키의 이벤트 포인트 획득 방법",
+        "value": "Each Daily Milestone of Dark Tribute - 75 EP",
+        "statement": "위키가 제시한 Blood Testament 이벤트 포인트 지급 항목: Each Daily Milestone of Dark Tribute - 75 EP",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Each Daily Milestone of Dark Tribute - 75 EP"
+          }
+        ]
+      },
+      {
+        "key": "a51",
+        "subject": "e39",
+        "aspect": "위키의 주간 챌린지 설명",
+        "value": "주간 이정표 750 EP·배틀 패스 추가 도전 1500 EP",
+        "statement": "위키는 주간 이정표 보상 750 EP와 배틀 패스 구매자의 여섯 번째 도전 보상 1500 EP를 설명한다. 유실된 화폐 아이콘은 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During Blood Testament, Weekly Challenges granted Event Points alongside 50 . Each week would give the chance to complete challenges, dedicated to exploration (such as visit 15 compounds), objectives (banish Targets 5 times), PvE (kill 100 monsters), or PvP (Deal 1500 damage with medium ammo). Reaching milestones within the week gave 750 EP, and 10 . Players who bought the Battle Pass got a bonus sixth challenge to complete, giving an extra 1500 EP."
+          }
+        ]
+      },
+      {
+        "key": "a53",
+        "subject": "e52",
+        "aspect": "위키의 일일 이정표 보상",
+        "value": "2000·4000·5500·8000에서 각 75 EP와 타로 카드",
+        "statement": "위키는 Dark Tribute의 네 일일 이정표가 각각 75 EP와 타로 카드를 지급했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Event Points could also be gained from each milestone of Dark Tribute. Reaching the 2000, 4000, 5500, and 8000 milestones granted 75 EP each daily. In addition, each Dark Tribute milestone granted a Tarot Card as normal."
+          }
+        ]
+      },
+      {
+        "key": "a55",
+        "subject": "e54",
+        "aspect": "위키의 소지·공유 규칙",
+        "value": "최대 6개·미션 획득 횟수 무제한·약탈 외 팀 공유",
+        "statement": "위키는 Pledge Marks로 봉인 해제와 이벤트 특성 구매를 하며 최대 6개를 소지하고 미션 중 획득 횟수에는 제한이 없다고 설명한다. 사체 약탈을 제외한 획득은 팀에 공유된다고 한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Pledge Marks\nPledge Marks act as a currency to break Pledge Seals and purchase Event Traits. Hunters could hold onto a maximum of six Pledge Marks, and could receive an unlimited amount in a mission. As in previous events, Pledge Marks were able to be stolen from Hunter corpses upon looting them. Each time a Pledge Mark was gained, it was also rewarded across the team - except in the case of looting Pledge Marks from Hunters. There were four sources of Pledge Marks:\nReaching the Event Point Thresholds - Gaining 25 EP would reward 1 each time (meaning 50 EP, 75 EP, etc. also grants 1 )\nBanishing a Target in Bounty Clash - 2\nBecoming the Soul Survivor – The surviving Hunter would receive 3\nLooting a Pledge Mark Envelope - 1-3\nStealing Pledge Marks - Looting a Hunter would steal all of the Hunter's accumulated Pledge Marks , retaining some only if the looting Hunter hit their maximum of 6 before looting them all."
+          }
+        ]
+      },
+      {
+        "key": "a56",
+        "subject": "e54",
+        "aspect": "위키의 획득 방법",
+        "value": "Reaching the Event Point Thresholds - Gaining 25 EP would reward 1 each time (meaning 50 EP, 75 EP, etc. also grants 1 )",
+        "statement": "위키의 Pledge Marks 획득 규칙: Reaching the Event Point Thresholds - Gaining 25 EP would reward 1 each time (meaning 50 EP, 75 EP, etc. also grants 1 )",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Reaching the Event Point Thresholds - Gaining 25 EP would reward 1 each time (meaning 50 EP, 75 EP, etc. also grants 1 )"
+          }
+        ]
+      },
+      {
+        "key": "a57",
+        "subject": "e54",
+        "aspect": "위키의 획득 방법",
+        "value": "Banishing a Target in Bounty Clash - 2",
+        "statement": "위키의 Pledge Marks 획득 규칙: Banishing a Target in Bounty Clash - 2",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Banishing a Target in Bounty Clash - 2"
+          }
+        ]
+      },
+      {
+        "key": "a58",
+        "subject": "e54",
+        "aspect": "위키의 획득 방법",
+        "value": "Becoming the Soul Survivor – The surviving Hunter would receive 3",
+        "statement": "위키의 Pledge Marks 획득 규칙: Becoming the Soul Survivor – The surviving Hunter would receive 3",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Becoming the Soul Survivor – The surviving Hunter would receive 3"
+          }
+        ]
+      },
+      {
+        "key": "a59",
+        "subject": "e54",
+        "aspect": "위키의 획득 방법",
+        "value": "Looting a Pledge Mark Envelope - 1-3",
+        "statement": "위키의 Pledge Marks 획득 규칙: Looting a Pledge Mark Envelope - 1-3",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Looting a Pledge Mark Envelope - 1-3"
+          }
+        ]
+      },
+      {
+        "key": "a60",
+        "subject": "e54",
+        "aspect": "위키의 획득 방법",
+        "value": "Stealing Pledge Marks - Looting a Hunter would steal all of the Hunter's accumulated Pledge Marks , retaining some only if the looting Hunter hit their maximum of 6 before looting them all.",
+        "statement": "위키의 Pledge Marks 획득 규칙: Stealing Pledge Marks - Looting a Hunter would steal all of the Hunter's accumulated Pledge Marks , retaining some only if the looting Hunter hit their maximum of 6 before looting them all.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stealing Pledge Marks - Looting a Hunter would steal all of the Hunter's accumulated Pledge Marks , retaining some only if the looting Hunter hit their maximum of 6 before looting them all."
+          }
+        ]
+      },
+      {
+        "key": "a62",
+        "subject": "e61",
+        "aspect": "위키의 상호작용 설명",
+        "value": "구역당 1개·체력 소모·Siphon 획득·주변 AI 광란",
+        "statement": "위키는 구역마다 Blood Well이 하나 나타나며 적은 체력을 소모해 Siphon을 얻고 주변 AI를 광란 상태로 만든다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Wells spawned once in each compound, and could be interacted with (costing a small amount of health) to gain the Siphon trait. Doing so would frenzy nearby AI, similar to the effect of the Intense Blood Moon."
+          }
+        ]
+      },
+      {
+        "key": "a64",
+        "subject": "e9",
+        "aspect": "위키의 특성 효과와 예외",
+        "value": "희귀 특성 약탈·Death Cheat 우선·솔로 Necromancer 예외",
+        "statement": "위키는 Siphon이 적 시체의 Scarce Trait을 가져오고 그 자리에 Siphon을 남기며 Death Cheat을 우선한다고 설명한다. 솔로는 Necromancer를 가져올 수 있지만 다른 솔로에게서는 가져올 수 없다고 한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Siphon - Allows you to loot a Scarce Trait off an enemy Hunter's body, leaving Siphon in its place.\nIs only available from the Blood Well\nDeath Cheat takes priority when stealing a scarce trait\nSolo players are able to steal the Necromancer trait, but it cannot be stolen from other Solo players."
+          }
+        ]
+      },
+      {
+        "key": "a65",
+        "subject": "e9",
+        "aspect": "위키의 획득 경로 주장",
+        "value": "Blood Well에서만 획득",
+        "statement": "위키의 특성 항목은 Siphon을 Blood Well에서만 얻을 수 있다고 서술한다. 다른 출처의 Bloodskin 보상 설명과 별도로 보존하며 현재 사실로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Siphon - Allows you to loot a Scarce Trait off an enemy Hunter's body, leaving Siphon in its place.\nIs only available from the Blood Well\nDeath Cheat takes priority when stealing a scarce trait\nSolo players are able to steal the Necromancer trait, but it cannot be stolen from other Solo players."
+          }
+        ]
+      },
+      {
+        "key": "a66",
+        "subject": "e12",
+        "aspect": "위키의 특성 효과",
+        "value": "살아 있는 동물 상호작용으로 체력 청크 1개 회복",
+        "statement": "위키는 Chupacabra가 살아 있는 말·소·동물 우리와 상호작용해 체력 청크 1개를 회복하고 사용 후 특성과 동물이 소모된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chupacabra - Interact with a live horse, cow, or animal cage to restore 1 Health Chunk\nCan be bought for 2 Upgrade Points\nBurns after used on an animal, killing the animal in the process\nChicken coops can only be used once, while dog cages can be used multiple times, killing one dog at a time"
+          }
+        ]
+      },
+      {
+        "key": "a67",
+        "subject": "e12",
+        "aspect": "위키의 구매·우리 사용 규칙",
+        "value": "2 Upgrade Points·닭장 1회·개 우리 여러 회",
+        "statement": "위키는 Chupacabra를 2 Upgrade Points에 구매할 수 있으며 닭장은 한 번, 개 우리는 개 한 마리씩 여러 번 사용할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chupacabra - Interact with a live horse, cow, or animal cage to restore 1 Health Chunk\nCan be bought for 2 Upgrade Points\nBurns after used on an animal, killing the animal in the process\nChicken coops can only be used once, while dog cages can be used multiple times, killing one dog at a time"
+          }
+        ]
+      },
+      {
+        "key": "a69",
+        "subject": "e68",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Ambrose Hazen: Righteous을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a71",
+        "subject": "e70",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Angel of Death을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a73",
+        "subject": "e72",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Bloody Red: Hood을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a75",
+        "subject": "e74",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Bloody Red: Wolf을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a77",
+        "subject": "e76",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Corvid: Bile을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a79",
+        "subject": "e78",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Corvid: Brood을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a81",
+        "subject": "e80",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Cousin Jed을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a83",
+        "subject": "e82",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Dame of the Dead을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a85",
+        "subject": "e84",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Death Mask을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a87",
+        "subject": "e86",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Ghost Face을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a89",
+        "subject": "e88",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Hail Mary을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a91",
+        "subject": "e90",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Hell's Profiteer을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a93",
+        "subject": "e92",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Hex Breaker을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a95",
+        "subject": "e94",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Laura Gottschalk: Righteous을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a97",
+        "subject": "e96",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Lilith을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a99",
+        "subject": "e98",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Lynch을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a101",
+        "subject": "e100",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Mama Maye을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a103",
+        "subject": "e102",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Midnight's Shadow을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a105",
+        "subject": "e104",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Pappy Redneck을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a107",
+        "subject": "e106",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Prudence Stallworth: Righteous을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a109",
+        "subject": "e108",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Redneck을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a111",
+        "subject": "e110",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Roaming Sage을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a113",
+        "subject": "e112",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 Sister Tabitha을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a115",
+        "subject": "e114",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Dark Friar을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a117",
+        "subject": "e116",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Headsman을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a119",
+        "subject": "e118",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Night Acolyte을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a121",
+        "subject": "e120",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Night Seer을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a123",
+        "subject": "e122",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Penitent을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a125",
+        "subject": "e124",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Protegee을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a127",
+        "subject": "e126",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Reaper을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a129",
+        "subject": "e128",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Redneck's Daughter을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a131",
+        "subject": "e130",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Reverend을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a133",
+        "subject": "e132",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Scarecrow을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a135",
+        "subject": "e134",
+        "aspect": "위키의 이벤트 포인트 부스트 대상",
+        "value": "Blood Testament · 10%",
+        "statement": "위키는 The Witch Hunter을 Blood Testament 동안 이벤트 포인트 10% 부스트를 받는 Hunter 목록에 포함한다. 현재 부스트를 보장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "During the event, there was one main way of boosting Event Points available for players for the whole event: playing as certain Event-Boosted Hunters to gain a 10% Event Boost.\nEvent Boosted Hunters\nAmbrose Hazen: Righteous\nAngel of Death\nBloody Red: Hood\nBloody Red: Wolf\nCorvid: Bile\nCorvid: Brood\nCousin Jed\nDame of the Dead\nDeath Mask\nGhost Face\nHail Mary\nHell's Profiteer\nHex Breaker\nLaura Gottschalk: Righteous\nLilith\nLynch\nMama Maye\nMidnight's Shadow\nPappy Redneck\nPrudence Stallworth: Righteous\nRedneck\nRoaming Sage\nSister Tabitha\nThe Dark Friar\nThe Headsman\nThe Night Acolyte\nThe Night Seer\nThe Penitent\nThe Protegee\nThe Reaper\nThe Redneck's Daughter\nThe Reverend\nThe Scarecrow\nThe Witch Hunter"
+          }
+        ]
+      },
+      {
+        "key": "a137",
+        "subject": "e136",
+        "aspect": "위키의 배틀 패스 구성",
+        "value": "일반 1000·프리미엄 2400 표기",
+        "statement": "위키는 일반 Battle Pass와 Premium Battle Pass가 프리미엄 진행·추가 챌린지·The Dark Friar를 제공하고, 프리미엄은 진행 15레벨을 즉시 제공한다고 설명한다. 가격의 화폐 아이콘은 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Battle Pass - 1000\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nThe Dark Friar\nPremium Battle Pass - 2400\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nImmediately gives 15 levels of progression at a discount\nThe Dark Friar\nPlayers could upgrade to the Premium Battle Pass after buying the normal one up until level 43 of the Battlepass, and they could buy event levels at a cost of 200 per level. All but the final Overspill Bonus Level could be bought."
+          }
+        ]
+      },
+      {
+        "key": "a138",
+        "subject": "e136",
+        "aspect": "위키의 배틀 패스 업그레이드",
+        "value": "43레벨까지 프리미엄 전환·레벨당 200 표기",
+        "statement": "위키는 일반 패스 구매 후 43레벨까지 프리미엄으로 전환할 수 있고 마지막 Overspill Bonus Level을 제외한 레벨을 각 200에 살 수 있다고 설명한다. 통화 종류와 현재 판매는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Battle Pass - 1000\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nThe Dark Friar\nPremium Battle Pass - 2400\nUnlocks Premium Progression\nUnlocks extra Challenge rewards for faster progression\nImmediately gives 15 levels of progression at a discount\nThe Dark Friar\nPlayers could upgrade to the Premium Battle Pass after buying the normal one up until level 43 of the Battlepass, and they could buy event levels at a cost of 200 per level. All but the final Overspill Bonus Level could be bought."
+          }
+        ]
+      },
+      {
+        "key": "a139",
+        "subject": "e114",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "0 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 The Dark Friar을 0 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "0 EP\nThe Dark Friar"
+          }
+        ]
+      },
+      {
+        "key": "a141",
+        "subject": "e140",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "1000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Death's Head First Aid Kit Skin을 1000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "1000 EP\nDeath's Head First Aid Kit Skin"
+          }
+        ]
+      },
+      {
+        "key": "a143",
+        "subject": "e142",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "2000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Blood Moon Rising (Tier 1) Player Profile Badge을 2000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "2000 EP\nBlood Moon Rising (Tier 1) Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "a145",
+        "subject": "e144",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "3000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Rise Up First Aid Kit Equipment Animation을 3000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "3000 EP\nRise Up First Aid Kit Equipment Animation"
+          }
+        ]
+      },
+      {
+        "key": "a147",
+        "subject": "e146",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "4000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Proboscis Pax Skin을 4000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "4000 EP\nProboscis Pax Skin"
+          }
+        ]
+      },
+      {
+        "key": "a149",
+        "subject": "e148",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "5000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Unholy Prayer Weapon Charm을 5000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "5000 EP\nUnholy Prayer Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "a151",
+        "subject": "e150",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "7000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 The Dark Friar Player Profile Frame을 7000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "7000 EP\nThe Dark Friar Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "a153",
+        "subject": "e152",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "8000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Old Testament Centennial Skin을 8000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "8000 EP\nOld Testament Centennial Skin"
+          }
+        ]
+      },
+      {
+        "key": "a155",
+        "subject": "e154",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "9000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Winged Penance Rival 78 Skin을 9000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "9000 EP\nWinged Penance Rival 78 Skin"
+          }
+        ]
+      },
+      {
+        "key": "a157",
+        "subject": "e156",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "10,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Malignant Future Weapon Charm을 10,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "10,000 EP\nMalignant Future Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "a159",
+        "subject": "e158",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "11,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Old Testament: Trauma Centennial Trauma Skin을 11,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "11,000 EP\nOld Testament: Trauma Centennial Trauma Skin"
+          }
+        ]
+      },
+      {
+        "key": "a161",
+        "subject": "e160",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "12,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 The Dark Friar Player Profile Avatar을 12,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "12,000 EP\nThe Dark Friar Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "a163",
+        "subject": "e162",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "14,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Winged Penance: Trauma Rival 78 Trauma Skin을 14,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "14,000 EP\nWinged Penance: Trauma Rival 78 Trauma Skin"
+          }
+        ]
+      },
+      {
+        "key": "a165",
+        "subject": "e164",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "15,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Burgess Weapon Unlock을 15,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "15,000 EP\nBurgess Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "a167",
+        "subject": "e166",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "16,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Hell's Jaw Sticky Bomb Skin을 16,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "16,000 EP\nHell's Jaw Sticky Bomb Skin"
+          }
+        ]
+      },
+      {
+        "key": "a169",
+        "subject": "e168",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "17,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Conviction's Soul Player Profile Badge을 17,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "17,000 EP\nConviction's Soul Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "a171",
+        "subject": "e170",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "18,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Proboscis: Claw Pax Claw Skin을 18,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "18,000 EP\nProboscis: Claw Pax Claw Skin"
+          }
+        ]
+      },
+      {
+        "key": "a173",
+        "subject": "e172",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "19,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Dawn Flight Maynard Sniper Skin을 19,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "19,000 EP\nDawn Flight Maynard Sniper Skin"
+          }
+        ]
+      },
+      {
+        "key": "a175",
+        "subject": "e174",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "20,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Proboscis: Trueshot Pax Trueshot Skin을 20,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "20,000 EP\nProboscis: Trueshot Pax Trueshot Skin"
+          }
+        ]
+      },
+      {
+        "key": "a177",
+        "subject": "e176",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "21,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Righteous Player Profile Title을 21,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "21,000 EP\nRighteous Player Profile Title"
+          }
+        ]
+      },
+      {
+        "key": "a179",
+        "subject": "e178",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "22,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Winged Penance: Shorty Rival 78 Shorty Skin을 22,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "22,000 EP\nWinged Penance: Shorty Rival 78 Shorty Skin"
+          }
+        ]
+      },
+      {
+        "key": "a181",
+        "subject": "e180",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "23,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Splintered Dignity Throwing Knives Skin을 23,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "23,000 EP\nSplintered Dignity Throwing Knives Skin"
+          }
+        ]
+      },
+      {
+        "key": "a183",
+        "subject": "e182",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "25,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Burgess Bayonet Weapon Unlock을 25,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "25,000 EP\nBurgess Bayonet Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "a185",
+        "subject": "e184",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "26,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Spine Tooth Katana Skin을 26,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "26,000 EP\nSpine Tooth Katana Skin"
+          }
+        ]
+      },
+      {
+        "key": "a187",
+        "subject": "e186",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "27,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Fidget Blade Throwing Knives Animation을 27,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "27,000 EP\nFidget Blade Throwing Knives Animation"
+          }
+        ]
+      },
+      {
+        "key": "a189",
+        "subject": "e188",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "28,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Rib Cage Crossbow Skin을 28,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "28,000 EP\nRib Cage Crossbow Skin"
+          }
+        ]
+      },
+      {
+        "key": "a190",
+        "subject": "e90",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "29,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Hell's Profiteer을 29,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "29,000 EP\nHell's Profiteer"
+          }
+        ]
+      },
+      {
+        "key": "a192",
+        "subject": "e191",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "30,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Winged Penance: Mace Rival 78 Skin을 30,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "30,000 EP\nWinged Penance: Mace Rival 78 Skin"
+          }
+        ]
+      },
+      {
+        "key": "a194",
+        "subject": "e193",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "31,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Lock and Load Burgess Animation을 31,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "31,000 EP\nLock and Load Burgess Animation"
+          }
+        ]
+      },
+      {
+        "key": "a196",
+        "subject": "e195",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "32,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Hell's Profiteer Player Profile Frame을 32,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "32,000 EP\nHell's Profiteer Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "a198",
+        "subject": "e197",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "33,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Hunter Gatherer Weapon Charm을 33,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "33,000 EP\nHunter Gatherer Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "a200",
+        "subject": "e199",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "34,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Dawn Flight: Silencer Maynard Sniper Silencer Skin을 34,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "34,000 EP\nDawn Flight: Silencer Maynard Sniper Silencer Skin"
+          }
+        ]
+      },
+      {
+        "key": "a202",
+        "subject": "e201",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "35,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Burgess Trauma Weapon Unlock을 35,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "35,000 EP\nBurgess Trauma Weapon Unlock"
+          }
+        ]
+      },
+      {
+        "key": "a204",
+        "subject": "e203",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "37,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Hell's Profiteer Player Profile Avatar을 37,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "37,000 EP\nHell's Profiteer Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "a206",
+        "subject": "e205",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "38,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Grave Light Fusees Skin을 38,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "38,000 EP\nGrave Light Fusees Skin"
+          }
+        ]
+      },
+      {
+        "key": "a208",
+        "subject": "e207",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "39,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Macabre Compulsion Auto-5 Skin을 39,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "39,000 EP\nMacabre Compulsion Auto-5 Skin"
+          }
+        ]
+      },
+      {
+        "key": "a210",
+        "subject": "e209",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "40,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Rib Cage Crossbow Deadeye Skin을 40,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "40,000 EP\nRib Cage Crossbow Deadeye Skin"
+          }
+        ]
+      },
+      {
+        "key": "a212",
+        "subject": "e211",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "41,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 A Closer Look Weapon Charm을 41,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "41,000 EP\nA Closer Look Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "a214",
+        "subject": "e213",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "42,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Bloodthirsty Player Profile Title을 42,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "42,000 EP\nBloodthirsty Player Profile Title"
+          }
+        ]
+      },
+      {
+        "key": "a216",
+        "subject": "e215",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "43,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Sterling Sacrament Derringer Pennyshot Skin을 43,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "43,000 EP\nSterling Sacrament Derringer Pennyshot Skin"
+          }
+        ]
+      },
+      {
+        "key": "a218",
+        "subject": "e217",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "45,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Spin Draw Derringer Animation을 45,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "45,000 EP\nSpin Draw Derringer Animation"
+          }
+        ]
+      },
+      {
+        "key": "a220",
+        "subject": "e219",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "46,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Agony's Muse: Weak Vitality Shot (Weak) Skin을 46,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "46,000 EP\nAgony's Muse: Weak Vitality Shot (Weak) Skin"
+          }
+        ]
+      },
+      {
+        "key": "a222",
+        "subject": "e221",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "47,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Lynch Player Profile Frame을 47,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "47,000 EP\nLynch Player Profile Frame"
+          }
+        ]
+      },
+      {
+        "key": "a224",
+        "subject": "e223",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "48,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Final Invocation Knife Skin을 48,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "48,000 EP\nFinal Invocation Knife Skin"
+          }
+        ]
+      },
+      {
+        "key": "a226",
+        "subject": "e225",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "49,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Divine Intervention Officer Carbine Skin을 49,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "49,000 EP\nDivine Intervention Officer Carbine Skin"
+          }
+        ]
+      },
+      {
+        "key": "a228",
+        "subject": "e227",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "50,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Forsaken Desire Scottfield Skin을 50,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "50,000 EP\nForsaken Desire Scottfield Skin"
+          }
+        ]
+      },
+      {
+        "key": "a230",
+        "subject": "e229",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "51,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Corruption's Cup Player Profile Badge을 51,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "51,000 EP\nCorruption's Cup Player Profile Badge"
+          }
+        ]
+      },
+      {
+        "key": "a232",
+        "subject": "e231",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "52,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Divine Intervention: Deadeye Officer Carbine Deadeye Skin을 52,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "52,000 EP\nDivine Intervention: Deadeye Officer Carbine Deadeye Skin"
+          }
+        ]
+      },
+      {
+        "key": "a234",
+        "subject": "e233",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "53,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Agony's Muse Vitality Shot Skin을 53,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "53,000 EP\nAgony's Muse Vitality Shot Skin"
+          }
+        ]
+      },
+      {
+        "key": "a236",
+        "subject": "e235",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "54,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Lynch Player Profile Avatar을 54,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "54,000 EP\nLynch Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "a238",
+        "subject": "e237",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "56,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Purgatory's Ward Cavalry Saber skin을 56,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "56,000 EP\nPurgatory's Ward Cavalry Saber skin"
+          }
+        ]
+      },
+      {
+        "key": "a240",
+        "subject": "e239",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "57,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Bloody Covenant Krag Skin을 57,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "57,000 EP\nBloody Covenant Krag Skin"
+          }
+        ]
+      },
+      {
+        "key": "a241",
+        "subject": "e98",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "58,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Lynch을 58,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "58,000 EP\nLynch"
+          }
+        ]
+      },
+      {
+        "key": "a243",
+        "subject": "e242",
+        "aspect": "위키의 배틀 패스 보상 단계",
+        "value": "73,000 EP",
+        "statement": "위키는 Blood Testament 배틀 패스 표에서 Calyptra Weapon Charm을 73,000 EP 단계의 보상으로 기재한다. 현재 소유·해금 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "73,000 EP\nCalyptra Weapon Charm"
+          }
+        ]
+      },
+      {
+        "key": "a245",
+        "subject": "e244",
+        "aspect": "위키의 커뮤니티 이벤트 진행 설명",
+        "value": "Blood Testament와 함께 시작",
+        "statement": "위키 설명: 본 행사와 함께 시작하며 공동 목표로 기능을 해금하고 게임 안 전용 페이지로 실시간 진행을 확인한다. 연도가 없어 절대 날짜는 지정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Make Them Bleed began alongside the start of the event, tasking players with collectively gathering points via objectives to unlock new features for the event. Unlike previous community events, progress was able to be tracked in real time with a dedicated page in-game."
+          }
+        ]
+      },
+      {
+        "key": "a247",
+        "subject": "e244",
+        "aspect": "위키의 공동 목표 점수",
+        "value": "해당 회차 목표별 점수",
+        "statement": "위키의 Make Them Bleed 목표와 점수 표를 보존한다. Blood Wells 30점, Targets 25점, Monsters 1점이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Community Objectives:\nInteract with Blood Wells - 30 points\nKill Targets - 25 points\nKill Monsters - 1 point"
+          }
+        ]
+      },
+      {
+        "key": "a248",
+        "subject": "e244",
+        "aspect": "위키의 공동 보상 달성 기록",
+        "value": "단계별 목표·보상·완료일 표",
+        "statement": "위키의 단계별 보상 기록: I 4000만점 Blood Moon 9월 9일, II 9000만점 Chupacabra 9월 10일, III 1억5000만점 Bloodskin 9월 11일. 본문에 연도가 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stage\nMilestone\nReward\nStage finished\nI\n40,000,000 Points\nBlood Moon time of day\nSeptember 9th\nII\n90,000,000 Points\nChupacabra Burn Trait\nSeptember 10th\nIII\n150,000,000 Points\nBloodskin Boss Target\nSeptember 11th"
+          }
+        ]
+      },
+      {
+        "key": "a250",
+        "subject": "e249",
+        "aspect": "위키의 커뮤니티 이벤트 진행 설명",
+        "value": "10월 13일 시작·20일 지속·연도 미상",
+        "statement": "위키 설명: 10월 13일부터 20일간 진행되며 단계 달성으로 추가 목표가 열린다. 연도가 없어 절대 날짜는 지정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "All Hallows' Cleave began on October 13th and lasted for 20 days, tasking players with collectively gathering points via objectives to unlock new features for the event. Like with Make Them Bleed before, progress was able to be tracked in real time with a dedicated page in-game. Extra objectives were unlocked upon completing some stages."
+          }
+        ]
+      },
+      {
+        "key": "a252",
+        "subject": "e249",
+        "aspect": "위키의 공동 목표 점수",
+        "value": "해당 회차 목표별 점수",
+        "statement": "위키의 All Hallows' Cleave 목표와 점수 표를 보존한다. Weavers·알 1점, 타로 카드 5점(II~V), Armoreds·Hives 2점(III~IV), Brutes·Meatheads 4점(IV~V)으로 표시된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Community Objectives\nTask\nReward\nNote\nKill Weavers\n1 point\nDestroy Weaver Eggs\n1 point\nUse Tarot Cards\n5 points\nFrom Stage II to Stage V\nKill Armoreds or Hives\n2 points\nFrom Stage III to Stage IV\nKill Brutes or Meatheads\n4 points\nFrom Stage IV to Stage V"
+          }
+        ]
+      },
+      {
+        "key": "a253",
+        "subject": "e249",
+        "aspect": "위키의 공동 보상 달성 기록",
+        "value": "단계별 목표·보상·완료일 표",
+        "statement": "위키의 단계별 보상 기록: I 5000만점 Atlas 10월 17일, II 1억2500만점 1000 EP 등 10월 19일, III 2억2500만점 Temperance 10월 22일, IV 3억5000만점 2500 EP 등 10월 24일, V 5억점 Long Derringer 10월 27일. 본문에 연도가 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stage\nMilestone\nReward\nStage finished\nI\n50,000,000 Points\nThe Atlas Tarot Card\nOctober 17th\nII\n125,000,000 Points\n5000\n1000 EP\nOctober 19th\nIII\n225,000,000 Points\nThe Temperance Tarot Card\nOctober 22nd\nIV\n350,000,000 Points\n10,000\n2500 EP\nOctober 24th\nV\n500,000,000 Points\nLong Derringer\nOctober 27th"
+          }
+        ]
+      },
+      {
+        "key": "a255",
+        "subject": "e254",
+        "aspect": "위키의 커뮤니티 이벤트 진행 설명",
+        "value": "11월 17일 시작·20일 지속·연도 미상",
+        "statement": "위키 설명: 11월 17일부터 20일간 진행되며 단계 달성으로 추가 목표가 열린다. 연도가 없어 절대 날짜는 지정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Reap the Harvest began on November 17th and lasted for 20 days, tasking players with collectively gathering points via objectives to unlock new features for the event. Like with the two previous community events, progress was able to be tracked in real time with a dedicated page in-game. Extra objectives were unlocked upon completing some stages."
+          }
+        ]
+      },
+      {
+        "key": "a257",
+        "subject": "e254",
+        "aspect": "위키의 공동 목표 점수",
+        "value": "해당 회차 목표별 점수",
+        "statement": "위키의 Reap the Harvest 목표와 점수 표를 보존한다. Clues·Rifts 2점, Pledge Marks 1점, Lancaster 계열로 적 Hunter 처치 6점(II~IV), Targets 처치·Bounty Tokens 추출 10점(III~IV)으로 표시된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Community Objectives\nTask\nReward\nNote\nCollect Clues or close Rifts\n2 points\nEarn Pledge Marks\n1 point\nKill enemy Hunters with any variant of: Lancaster\n6 points\nFrom Stage II to Stage IV\nKill Targets or extract Bounty Tokens\n10 points\nFrom Stage III to Stage IV"
+          }
+        ]
+      },
+      {
+        "key": "a258",
+        "subject": "e254",
+        "aspect": "위키의 공동 보상 달성 기록",
+        "value": "단계별 목표·보상·완료일 표",
+        "statement": "위키의 단계별 보상 기록: I 5000만점 1000 EP 등 11월 19일, II 1억2500만점 Lancaster 11월 21일, III 2억2500만점 2500 EP 등 11월 26일. IV Lancaster Cleaver와 V 무작위 Legendary Skin의 완료일 칸은 비어 있어 해금 완료로 판정하지 않는다. 본문에 연도가 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Stage\nMilestone\nReward\nStage finished\nI\n50,000,000 Points\n5000\n1000 EP\nNovember 19th\nII\n125,000,000 Points\nLancaster\nNovember 21st\nIII\n225,000,000 Points\n10000\n2500 EP\nNovember 26th\nIV\n350,000,000 Points\nLancaster Cleaver\nV\n500,000,000 Points\nRandom Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a260",
+        "subject": "e259",
+        "aspect": "위키의 경험치 행사 기간",
+        "value": "9월 25일~28일 · 연도 미상",
+        "statement": "위키는 해당 Double XP Weekend Contract가 9월 25일부터 28일까지 경험치를 두 배로 제공해 Bloodline 진행을 도왔다고 설명한다. 연도와 현재 진행 상태는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Double XP Weekend Contract ran from September 25th to 28th. As the name suggests, Players gained double the amount during this period to progess faster through the Bloodline."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "r5",
+        "from": "e3",
+        "to": "e1",
+        "type": "introduced_in",
+        "statement": "위키는 Burgess을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "r8",
+        "from": "e6",
+        "to": "e1",
+        "type": "introduced_in",
+        "statement": "위키는 Blood Moon을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "r11",
+        "from": "e9",
+        "to": "e1",
+        "type": "introduced_in",
+        "statement": "위키는 Siphon을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "r14",
+        "from": "e12",
+        "to": "e1",
+        "type": "introduced_in",
+        "statement": "위키는 Chupacabra을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "r17",
+        "from": "e15",
+        "to": "e1",
+        "type": "introduced_in",
+        "statement": "위키는 Bloodskin을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 1\nDuring the event, players were able to enjoy some new additions to the game:\nNew Weapon: Burgess\nBlood Moon Time of Day\nNew Traits: Siphon and Chupacabra\nNew Boss Target: Bloodskin (via the Make Them Bleed community challenge)\n"
+          }
+        ]
+      },
+      {
+        "key": "r63",
+        "from": "e61",
+        "to": "e9",
+        "type": "rewards",
+        "statement": "위키는 Blood Wells 상호작용으로 Siphon을 얻는다고 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Blood Wells spawned once in each compound, and could be interacted with (costing a small amount of health) to gain the Siphon trait. Doing so would frenzy nearby AI, similar to the effect of the Intense Blood Moon."
+          }
+        ]
+      },
+      {
+        "key": "r246",
+        "from": "e244",
+        "to": "e1",
+        "type": "part_of",
+        "statement": "위키는 Make Them Bleed을 Blood Testament의 커뮤니티 이벤트로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Make Them Bleed began alongside the start of the event, tasking players with collectively gathering points via objectives to unlock new features for the event. Unlike previous community events, progress was able to be tracked in real time with a dedicated page in-game."
+          }
+        ]
+      },
+      {
+        "key": "r251",
+        "from": "e249",
+        "to": "e1",
+        "type": "part_of",
+        "statement": "위키는 All Hallows' Cleave을 Blood Testament의 커뮤니티 이벤트로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 2\nBeginning October 6th, following changes were made to the event:\nReturn of the Inferno Time of Day including the Firefighter Supply, which holds a guaranteed Flame Rifle\nBeginning October 13th, the All Hallows' Cleave community event (see below) added more features:\nReturn of the Bileweavers\nNew Monster variation: Bloodweavers (only during the Blood Moon Time of Day)\n20 new infected Compounds (5 per map)\nNew Tarot Cards: The Atlas and The Temperance\nNew Tool: Long Derringer\n"
+          }
+        ]
+      },
+      {
+        "key": "r256",
+        "from": "e254",
+        "to": "e1",
+        "type": "part_of",
+        "statement": "위키는 Reap the Harvest을 Blood Testament의 커뮤니티 이벤트로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-f421afc9134f02818c246365",
+            "quote": "Chapter 3\nBeginning November 3rd, following changes were made to the event:\nReintroduction of the 20 infected Compounds from previous events (they now get shuffled with the 20 new ones, 5 per match are selected randomly)\nBeginning November 17th, the Reap the Harvest community event (see below) added more features:\nNew Weapon: Lancaster\nNew Variant: Lancaster Cleaver"
+          }
+        ]
+      }
+    ]
+  }
+}
