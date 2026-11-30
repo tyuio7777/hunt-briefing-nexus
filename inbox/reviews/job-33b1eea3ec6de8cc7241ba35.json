@@ -1,0 +1,46 @@
+{
+  "jobId": "job-33b1eea3ec6de8cc7241ba35",
+  "sourceHash": "ddedf24e090ea11d7982e3270af4076fc1d2b042a491a505156e0f0d8318a68e",
+  "reviewedExtractionHash": "83c05ae9e4ae783e3cd774580963fb4160a63a0b351e797c796393d1ba091e48",
+  "review": {
+    "decisions": [
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구독 드랍스 보상 안내: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "게시글의 구독 보상 마감 안내: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "헤드 테이커: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "헤드 터너: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

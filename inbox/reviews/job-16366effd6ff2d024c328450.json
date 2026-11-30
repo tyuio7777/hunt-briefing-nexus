@@ -1,0 +1,46 @@
+{
+  "jobId": "job-16366effd6ff2d024c328450",
+  "sourceHash": "1ae1d05f19ef8f7cc3ebd5fd583508f01a37962235ed02f7053938a78163a0bb",
+  "reviewedExtractionHash": "062bcaa7e3e5a81f33510d957f824a5afe7aff7563beb3d1d98778dcf92fbe25",
+  "review": {
+    "decisions": [
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "랭커스터 체감 평가: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "랭커스터 장점에 관한 의견: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "랭커스터 단점에 관한 의견: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주관적 조합 평가: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "랭커스터 좋은데?: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

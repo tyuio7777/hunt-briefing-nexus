@@ -1,0 +1,25 @@
+{
+  "jobId": "job-4486eff48306adbb396902e0",
+  "sourceHash": "6c4d8c38b7b6f97e9d83ff8b970dfe148d280cfe5ca99746cec893d4d880ac11",
+  "reviewedExtractionHash": "1a085f3c783c063aa84ffa880d9d6ed866d115bd473ed0a53c73ac5f6538d3b4",
+  "review": {
+    "decisions": [
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이벤트 진행 간격에 관한 의견: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이벤트를 겁나 띄엄띄엄 내네 ㅇㅇ: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

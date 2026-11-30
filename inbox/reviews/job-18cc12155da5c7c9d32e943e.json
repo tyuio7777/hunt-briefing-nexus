@@ -1,0 +1,67 @@
+{
+  "jobId": "job-18cc12155da5c7c9d32e943e",
+  "sourceHash": "0f61d1441ddc5be931bd8f0dca8333aae414e98c4d4de4171b9a32619114ccc9",
+  "reviewedExtractionHash": "9c2aa905a0af9207d39a1eef91df6c75b06c3669e5546ee4cb4b4bc1a64f966d",
+  "review": {
+    "decisions": [
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주관적 로드아웃 선택: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "게시글의 별칭 사용은 확인되지만 정확한 공식 무기·변형의 동일성이 불명확하다. 개별 무기 개체와 그 종속 주장은 보류하고 게시글에 귀속된 로드아웃 의견만 인정한다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "게시글의 별칭 사용은 확인되지만 정확한 공식 무기·변형의 동일성이 불명확하다. 개별 무기 개체와 그 종속 주장은 보류하고 게시글에 귀속된 로드아웃 의견만 인정한다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주관적 로드아웃 운용: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "회복 도구 선호: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이쯤에서 적어보는 내 로드아웃: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e2",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "게시글의 별칭 사용은 확인되지만 정확한 공식 무기·변형의 동일성이 불명확하다. 개별 무기 개체와 그 종속 주장은 보류하고 게시글에 귀속된 로드아웃 의견만 인정한다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "게시글의 별칭 사용은 확인되지만 정확한 공식 무기·변형의 동일성이 불명확하다. 개별 무기 개체와 그 종속 주장은 보류하고 게시글에 귀속된 로드아웃 의견만 인정한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

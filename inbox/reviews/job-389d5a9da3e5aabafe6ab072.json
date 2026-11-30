@@ -1,0 +1,963 @@
+{
+  "jobId": "job-389d5a9da3e5aabafe6ab072",
+  "sourceHash": "fc45f3c4de849f66014626adb78eb06ac5b99421526c4689199d0659d84999e2",
+  "reviewedExtractionHash": "557f6f7cfe0d663db74d3cbaef18fac6be322f4ad35075273b5ddc89f4d10bfd",
+  "review": {
+    "decisions": [
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a46",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a48",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a50",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a60",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a70",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a72",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a74",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a76",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "a78",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a80",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a82",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a84",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a86",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a88",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a90",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a92",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "a94",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a96",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a98",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a100",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a102",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a104",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a106",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "a108",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a110",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a112",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a114",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a116",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a118",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a120",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a122",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a124",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a126",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a128",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a130",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a132",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a134",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a136",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키 상점 표기 가격: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Harvest Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Headsman: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Scapula Romero 77 Hatchet Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Marwood Rival 78 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Executioner Combat Axe Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Skull Effigy Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "All Hallow's Eve Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mama Maye: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Backbone Vetterli 71 Bayonet Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Skeleton Key Heavy Knife Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Boneshard Pax Claw Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Closed Casket Mosin Obrez Mace Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Red's Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Red: Hood: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Red: Wolf: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Wolfsbane Lebel 1886 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Wolfsbane: Aperture Lebel 1886 Aperture Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Wolfsbane: Marksman Lebel 1886 Marksman Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Wolfsbane: Talon Lebel 1886 Talon Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cowboy Beetles Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stalker Cowboy Beetle Stalker Beetle Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fire Cowboy Beetle Fire Beetle Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e45",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Choke Cowboy Beetle Choke Beetle Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e47",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "In the Name of the Father Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e49",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sister Tabitha: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e51",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Submission Railroad Hammer Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e53",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Forsaken Contrition Slate Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Forsaken Contrition: Riposte Slate Riposte Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "On Hell's Wings Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Midnight's Shadow: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "To the Flame Auto-5 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "To the Flame: Shorty Auto-4 Shorty Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Grim Nectar 1890 Cavalry Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Underwing LeMat Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e69",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Underwing: Haymaker Haymaker Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e71",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nightfall Hand Crossbow Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e73",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Hanged Man Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e75",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "e77",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Short Drop Choke Bombs Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e79",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Indecision's End Centennial Shorty Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e81",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Indecision's End: Pointman Centennial Pointman Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e83",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e85",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Righteous Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e87",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hex Breaker: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e89",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Stormseer Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e91",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "e93",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Vertebrae Marathon Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e95",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Vertebrae: Swift Marathon Swift Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e97",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Splintered Jaw Uppercut Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e99",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Splintered Jaw: Precision Uppercut Precision Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e101",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Splintered Jaw: Deadeye Uppercut Deadeye Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e103",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Web of the Empress Bundle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e105",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "판매 항목명과 가격은 일치하지만 이 구간의 인용만으로 character 분류와 동명 대상의 동일성을 확정할 수 없어 개체와 종속 가격 주장을 보류한다."
+      },
+      {
+        "key": "e107",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Argent Widow Conversion Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e109",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Argent Widow: Chain Pistol Conversion Chain Pistol Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e111",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom Vetterli 71 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e113",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom: Bayonet Vetterli 71 Bayonet Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e115",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom: Deadeye Vetterli 71 Deadeye Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e117",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom: Silencer Vetterli 71 Silencer Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e119",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom: Marksman Vetterli 71 Marksman Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e121",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Envenom: Cyclone Vetterli 71 Cyclone Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e123",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Burning Web Dynamite Stick Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e125",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Waxed Burning Web Waxed Dynamite Stick Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e127",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Black Silk Mosin-Nagant Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e129",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Black Silk: Bayonet Mosin-Nagant Bayonet Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e131",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Black Silk: Sniper Mosin-Nagant Sniper Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e133",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Black Silk: Avtomat Mosin-Nagant Avtomat Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e135",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Garnet: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

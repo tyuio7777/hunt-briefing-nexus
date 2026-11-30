@@ -1,0 +1,741 @@
+{
+  "jobId": "job-4eef53ebc231d49e232037bd",
+  "sourceHash": "d654b32432f013dfce2f495ece1dab78e646aa2961dcf403f73112aad9a04354",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "scope": "Blood Testament Chapter 3",
+        "group": "events",
+        "entityId": "entity-7c4e47e47103471ec512ef0a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "공식 패치 노트는 Reap the Harvest를 5개 단계로 설명한다."
+          }
+        ]
+      },
+      {
+        "key": "e9",
+        "label": "Blood Testament",
+        "kind": "event",
+        "scope": "2026",
+        "group": "events",
+        "entityId": "entity-fa0e0cabd8776433c3740a38",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "e12",
+        "label": "Steam Awards Labor of Love 후보 추천",
+        "kind": "event",
+        "scope": "2026 · Hunt: Showdown 1896",
+        "group": "events",
+        "entityId": "entity-0520b0169c2dc4426037fd7a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "e14",
+        "label": "Blood Testament Chapter 3 Patch Notes",
+        "kind": "update",
+        "scope": "Blood Testament Chapter 3",
+        "group": "updates",
+        "entityId": "entity-3feb96921317988a90be869b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "참고 공식 글: Blood Testament Chapter 3 Patch Notes · 원문 읽기 →"
+          }
+        ]
+      },
+      {
+        "key": "e16",
+        "label": "As the Crow Carves",
+        "kind": "event",
+        "scope": "Blood Testament · 2026 Legacy Chronicle",
+        "group": "events",
+        "entityId": "entity-168d37219c19ad931b4fef17",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "e18",
+        "label": "긴급 백엔드 점검",
+        "kind": "event",
+        "scope": "2026-11-20 · Steam 685271070563894007",
+        "group": "updates",
+        "entityId": "entity-3e8ea6f05e172ff4e11348bc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "e20",
+        "label": "Lancaster",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-ac12b7068e655d05a03763bc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "한국 커뮤니티의 Lancaster 장점 토론은 빠른 연사와 압박 능력을 강점으로 꼽는다."
+          }
+        ]
+      },
+      {
+        "key": "e22",
+        "label": "High-Ping Queue",
+        "kind": "system",
+        "scope": "유럽 시험 · Blood Testament Chapter 3",
+        "group": "updates",
+        "entityId": "entity-0c85326a1d553753f965778c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "High-Ping Queue의 125ms 초기 기준은 시험값이며 변경 가능성이 공식적으로 열려 있다."
+          }
+        ]
+      },
+      {
+        "key": "e24",
+        "label": "Fair Play Follow Up",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-0774dfb5f5ebebb5d7666e4a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "e26",
+        "label": "SteamDB",
+        "kind": "topic",
+        "scope": "공개 빌드 기록 서비스",
+        "group": "sources",
+        "entityId": "entity-1375e552e7b8b532def33f7b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "SteamDB 기록에는 11월 29일 02:12 UTC의 새 변경 기록이 보인다."
+          }
+        ]
+      },
+      {
+        "key": "e28",
+        "label": "11월 29일 SteamDB 변경의 패치 연관설",
+        "kind": "topic",
+        "scope": "2026-11-30 브리핑 · 원인 미확인",
+        "group": "rumors",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "11월 29일 SteamDB 변경의 패치 연관설"
+          }
+        ]
+      },
+      {
+        "key": "e30",
+        "label": "Reap Stage 4 · Cleaver 해금 시점 추정",
+        "kind": "topic",
+        "scope": "2026-11-30 브리핑 · 완료일 미확정",
+        "group": "rumors",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Reap Stage 4 · Cleaver 해금 시점 추정"
+          }
+        ]
+      },
+      {
+        "key": "e32",
+        "label": "Bayou Ledger",
+        "kind": "system",
+        "scope": "",
+        "group": "sources",
+        "entityId": "entity-b8f2be1ab0a439a4125afc85",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "공동 진행 추적 · 글로벌 — Bayou Ledger가 Stage 4 공동 진행을 시각화한다. 수치는 공식 발표가 아니라 참고용이다."
+          }
+        ]
+      },
+      {
+        "key": "e34",
+        "label": "Absolute insane plays and turning Fort Carmick into a GRAVEYARD - Solo Hunt Gameplay",
+        "kind": "topic",
+        "scope": "Psychoghost Gaming 공개 Hunt 영상 · 2026-11-30 브리핑 표기",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Psychoghost Gaming · 유튜브 최신/화제 동영상 — Absolute insane plays and turning Fort Carmick into a GRAVEYARD - Solo Hunt Gameplay · 2026-11-27 KST"
+          }
+        ]
+      },
+      {
+        "key": "e36",
+        "label": "Fort Carmick",
+        "kind": "location",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Fort Carmick을 무대로 한 솔로 플레이가 중심이다."
+          }
+        ]
+      },
+      {
+        "key": "e37",
+        "label": "The SECRET To Making INSANE Money! | Hunt: Showdown 1896",
+        "kind": "topic",
+        "scope": "YouTube 공개 영상 · na67cXkn1uc",
+        "group": "sources",
+        "entityId": "entity-ebaaadd9626e28ba07704c15",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "REXNOR · 유튜브 최신/화제 동영상 — The SECRET To Making INSANE Money! | Hunt: Showdown 1896 · 2026-11-25 KST"
+          }
+        ]
+      },
+      {
+        "key": "e39",
+        "label": "The *NEW* LANCASTER pistol cured my depression..",
+        "kind": "topic",
+        "scope": "Toxic Pancake 공개 Hunt 영상 · 2026-11-30 브리핑 표기",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Toxic Pancake · 유튜브 최신/화제 동영상 — The *NEW* LANCASTER pistol cured my depression.. · 2026-11-26 KST"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "브리핑이 인용한 공동 목표 진행도",
+        "value": "322,978,936 / 500,000,000점",
+        "statement": "11월 30일 브리핑은 Bayou Ledger 확인치로 누적 322,978,936점을 인용한다. 공식 집계나 이후 진행도를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Bayou Ledger 실시간 추적는 11월 30일 확인 시 누적 322,978,936 / 500,000,000점, 전체 목표 대비 약 65%를 표시했다."
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "e1",
+        "aspect": "Stage 4 목표 대비 진행도",
+        "value": "350,000,000점 중 약 92.3%·27,021,064점 잔여",
+        "statement": "브리핑이 인용한 Stage 4 목표와 당시 누적치의 차이다. 전체 목표 달성률과 구분하며 Cleaver 해금 완료를 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "단계별 목표 기록의 Stage 4 기준은 350,000,000점으로, 누적 기준 약 92.3%이며 27,021,064점이 남았다. 이는 커뮤니티 집계치이므로 방향을 읽는 보조 신호로만 사용한다."
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e1",
+        "aspect": "5단계 보상 구조",
+        "value": "Stage 2 Lancaster·Stage 4 Cleaver·Stage 5 최종 보상",
+        "statement": "브리핑은 공식 패치 노트가 설명한 보상 순서와 실제 완료일을 구분한다. 도입 설명을 즉시 이용 가능 상태로 바꾸지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "공식 패치 노트는 Reap the Harvest를 5개 단계로 설명한다. Stage 2 Lancaster, Stage 4 Cleaver, Stage 5 최종 보상이라는 구조는 공식 확정이다. 반면 각 단계의 실제 완료일은 공동 진행도에 달려 있어 커뮤니티 기록과 공식 발표를 구분해야 한다."
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "e1",
+        "aspect": "Stage 3 완료 커뮤니티 기록",
+        "value": "2026-11-26·10,000 Hunt Dollars·2,500 Event Points",
+        "statement": "브리핑은 위키의 Stage 3 완료일과 보상을 미확정 커뮤니티 기록으로 인용한다. 공식 완료 발표나 계정별 수령을 확인한 것은 아니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-26",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "e1",
+        "aspect": "Stage 2 완료 커뮤니티 기록",
+        "value": "2026-11-21·Lancaster 해금",
+        "statement": "브리핑은 위키의 Stage 2 완료 및 Lancaster 해금일을 tentative로 기록하며 별도 공식 완료 공지가 없다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-21",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "e1",
+        "aspect": "개시일의 브리핑 기록",
+        "value": "2026-11-17",
+        "statement": "브리핑은 공식 행사 이미지의 11월 17일을 개시일로 인용한다. 정확한 서버 개시 시각은 확인되지 않았다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-17",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "e1",
+        "aspect": "브리핑 시점의 Cleaver 해금 상태",
+        "value": "아직 미해금으로 서술",
+        "statement": "11월 30일 브리핑은 Cleaver가 아직 해금되지 않았다고 서술한다. 그 이후의 현재 상태나 예정 해금일은 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "핵심 변화 — Reap the Harvest는 11월 30일 커뮤니티 집계 기준 322,978,936점으로, 전체 5억점 목표의 약 65% 및 Cleaver 해금 기준 3억 5천만점의 약 92%에 도달했다. Cleaver는 아직 해금되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "a10",
+        "subject": "e9",
+        "aspect": "브리핑에 기재된 이벤트 기간",
+        "value": "2026-09-08~2026-12-08",
+        "statement": "브리핑의 이벤트 레코드는 Blood Testament의 시작일과 종료일을 이 기간으로 기재한다. 독립적인 사실 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-09-08",
+        "effectiveTo": "2026-12-08",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "a13",
+        "subject": "e12",
+        "aspect": "후보 추천 마감",
+        "value": "2026-12-01T03:00:00+09:00",
+        "statement": "브리핑은 Steam Awards Labor of Love 후보 추천 마감을 한국시간 12월 1일 03:00으로 명시한다. 인게임 이벤트·보상 지급 일정과 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "2026-12-01T03:00:00+09:00",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "a15",
+        "subject": "e14",
+        "aspect": "Chapter 3 적용일의 브리핑 기록",
+        "value": "2026-11-03",
+        "statement": "브리핑은 Chapter 3 적용일과 Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험을 설명한다. 무기 보상 실제 해금일과 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "a17",
+        "subject": "e16",
+        "aspect": "시작일 커뮤니티 기록",
+        "value": "2026-11-03",
+        "statement": "브리핑은 위키와 당시 이용자 기록이 가리킨 시작일을 tentative로 기록한다. 공식 개시일과 시각은 확인되지 않았다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "a19",
+        "subject": "e18",
+        "aspect": "점검 사유의 브리핑 기록",
+        "value": "데이터센터 긴급 작업·지역 변경 문제·높은 패킷 손실",
+        "statement": "브리핑은 11월 20일 긴급 백엔드 점검의 사유와 영향을 이와 같이 기록한다. 다른 서버 장애와 동일 사건으로 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-20",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "a21",
+        "subject": "e20",
+        "aspect": "브리핑이 요약한 커뮤니티 장단점 평가",
+        "value": "빠른 연사·압박 능력 대 재장전·탄 관리 부담",
+        "statement": "브리핑은 한국 커뮤니티의 상반된 초기 평가를 요약한다. 공식 수치나 전체 이용자 여론으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "한국 커뮤니티의 Lancaster 장점 토론은 빠른 연사와 압박 능력을 강점으로 꼽는다. 반대로 별도 실전 비판 글은 재장전 방식과 탄 관리 부담을 지적한다. 같은 무기를 두고 평가가 갈리는 만큼, 현재는 정답 로드아웃보다 거리·탄약·교전 템포에 맞춘 실전 검증 단계다."
+          }
+        ]
+      },
+      {
+        "key": "a23",
+        "subject": "e22",
+        "aspect": "유럽 시험 초기 기준의 브리핑 설명",
+        "value": "125ms·변경 가능 시험값",
+        "statement": "브리핑은 High-Ping Queue의 초기 기준을 125ms로 설명하며 변경 가능성을 명시한다. 전 지역 영구 기준으로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "High-Ping Queue의 125ms 초기 기준은 시험값이며 변경 가능성이 공식적으로 열려 있다."
+          }
+        ]
+      },
+      {
+        "key": "a25",
+        "subject": "e24",
+        "aspect": "후속 운영에 관한 브리핑 관찰",
+        "value": "1,000 Hunt Dollar 보상 운영",
+        "statement": "브리핑은 Fair Play Task Force 후속 공지의 1,000 Hunt Dollar 보상 운영을 후속 확인 대상으로 언급한다. 적용 대상·지급 조건은 이 구간만으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Fair Play Task Force 후속 공지의 EU High-Ping Queue 시험과 1,000 Hunt Dollar 보상 운영이 이후 공지에서 조정되는지, 그리고 Stage 4 완료가 공식 채널에 별도로 기록되는지를 함께 본다."
+          }
+        ]
+      },
+      {
+        "key": "a27",
+        "subject": "e26",
+        "aspect": "브리핑이 관찰한 변경 기록",
+        "value": "11월 29일 02:12 UTC",
+        "statement": "브리핑은 해당 시각의 SteamDB 변경을 관찰했다고 서술한다. 본문에 없는 연도를 보충하거나 이를 패치 배포로 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "SteamDB 기록에는 11월 29일 02:12 UTC의 새 변경 기록이 보인다. 그러나 Crytek의 대응 패치 노트나 공식 점검 공지는 확인되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "a29",
+        "subject": "e28",
+        "aspect": "미확인 변경 원인",
+        "value": "패치·빌드·백엔드·상점 메타데이터 구분 불가",
+        "statement": "브리핑은 SteamDB 변경에 대응하는 공식 설명이 없어서 패치 연관설을 루머로 남긴다. 변경 기록과 실제 패치의 인과관계를 만들지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "SteamDB 기록에는 11월 29일 02:12 UTC의 새 변경 기록이 보인다. 그러나 Crytek의 대응 패치 노트나 공식 점검 공지는 확인되지 않았다. 빌드·백엔드·상점 메타데이터 중 무엇이 바뀌었는지 공개 설명이 없으므로 ‘신규 패치’로 단정하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "a31",
+        "subject": "e30",
+        "aspect": "해금일 추정의 한계",
+        "value": "단순 진행 속도 연장으로 완료일 확정 불가",
+        "statement": "브리핑은 기여량 변화·집계 지연·목표 조정 가능성 때문에 Stage 4 완료일을 확정하지 않는다. 새로운 예정 날짜를 생성하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "커뮤니티 진행도 추적의 속도를 단순 연장하면 가까운 시점의 Stage 4 완료를 예상할 수 있다. 하지만 시간대별 기여량, 집계 지연, 목표 조정 가능성이 있어 날짜를 일정으로 등록할 근거는 되지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "a33",
+        "subject": "e32",
+        "aspect": "브리핑의 자료 성격 설명",
+        "value": "Stage 4 공동 진행의 비공식 시각화",
+        "statement": "브리핑은 Bayou Ledger를 공동 진행의 참고용 추적으로 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "공동 진행 추적 · 글로벌 — Bayou Ledger가 Stage 4 공동 진행을 시각화한다. 수치는 공식 발표가 아니라 참고용이다."
+          }
+        ]
+      },
+      {
+        "key": "a35",
+        "subject": "e34",
+        "aspect": "브리핑의 영상 소개",
+        "value": "Fort Carmick 솔로 교전",
+        "statement": "브리핑은 이 영상을 Fort Carmick 솔로 플레이 중심으로 소개한다. 영상 자체를 독립 검증한 것은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Fort Carmick을 무대로 한 솔로 플레이가 중심이다. 여러 교전 상황의 전개를 다루는 영상으로, 혼자 경기를 풀어가는 플레이 흐름을 살펴볼 수 있다. 관전 포인트는 단독 플레이의 긴장감과 경기 전개다."
+          }
+        ]
+      },
+      {
+        "key": "a38",
+        "subject": "e37",
+        "aspect": "브리핑의 영상 소개",
+        "value": "Hunt Dollars 수익 운용",
+        "statement": "브리핑은 REXNOR의 영상을 Hunt Dollars 수익 운용과 경기 판단을 다루는 플레이 영상으로 소개한다. 수익 효과를 입증한 것은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Hunt Dollars 수익 운용을 주제로 한 플레이 영상이다. 경제적인 보상과 경기 판단을 함께 다루며, 신규 무기 해금 이후에도 자금 관리가 중요한 이유를 보여주는 소재다."
+          }
+        ]
+      },
+      {
+        "key": "a40",
+        "subject": "e39",
+        "aspect": "브리핑의 영상 소개",
+        "value": "Lancaster 실전 체감",
+        "statement": "브리핑은 Toxic Pancake의 Lancaster 실전 영상을 소개하고 제목의 긍정 표현을 제작자 개인 체감으로 구분한다. 의료적 효과나 객관적 성능으로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "해금된 Lancaster를 중심으로 한 실전 콘텐츠다. 신규 무기의 플레이 감각을 보여주는 영상으로, 커뮤니티의 초기 평가와 함께 참고할 만하다. 영상 제목의 긍정적인 표현은 제작자의 개인적 체감으로 읽는 것이 적절하다."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "r11",
+        "from": "e1",
+        "to": "e9",
+        "type": "part_of",
+        "statement": "브리핑은 Reap the Harvest를 Blood Testament 안의 공동 목표로 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-c6d0b8ba703abebcd9530396",
+            "quote": "Blood Testament 전체 기간은 9월 8일부터 12월 8일까지로 유지한다. Reap the Harvest는 이 장기 이벤트 안의 공동 목표이며, 각 단계 보상 해금은 전체 이벤트 종료일과 별개로 진행된다."
+          }
+        ]
+      }
+    ]
+  }
+}

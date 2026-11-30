@@ -1,0 +1,1831 @@
+{
+  "jobId": "job-1aca9e2be398e14ecfa782d2",
+  "sourceHash": "fc45f3c4de849f66014626adb78eb06ac5b99421526c4689199d0659d84999e2",
+  "reviewedExtractionHash": "28d7e19b8878eecfb5afe4129842fcd6c01b09724f8157ab46217575f1d80143",
+  "review": {
+    "decisions": [
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 행사 기간 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 1 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 1 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 1 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 1 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 1 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 재등장 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 보급 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 장소 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 재등장 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 등장 조건 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 추가 카드 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 추가 카드 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 추가 도구 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3 감염 구역 재등장: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 Chapter 3 신규 장비 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 Chapter 3 신규 장비 소개: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a45",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a46",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a47",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a48",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a49",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a50",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a51",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 주간 챌린지 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a53",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 일일 이정표 보상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 소지·공유 규칙: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a60",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 방법: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 상호작용 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 특성 효과와 예외: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 획득 경로 주장: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 특성 효과: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 구매·우리 사용 규칙: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a69",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a71",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a73",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a75",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a77",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a79",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a81",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a83",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a85",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a87",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a89",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a91",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a93",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a95",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a97",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a99",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a101",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a103",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a105",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a107",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a109",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a111",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a113",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a115",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a117",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a119",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a121",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a123",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a125",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a127",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a129",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a131",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a133",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a135",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 이벤트 포인트 부스트 대상: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a137",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 구성: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a138",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 업그레이드: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a139",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a141",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a143",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a145",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a147",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a149",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a151",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a153",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a155",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a157",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a159",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a161",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a163",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a165",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a167",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a169",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a171",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a173",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a175",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a177",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a179",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a181",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a183",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a185",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a187",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a189",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a190",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a192",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a194",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a196",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a198",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a200",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a202",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a204",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a206",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a208",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a212",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a214",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a216",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a218",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a220",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a222",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a224",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a226",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a228",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a230",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a232",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a234",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a236",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a238",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a240",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a241",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a243",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 배틀 패스 보상 단계: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a245",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 커뮤니티 이벤트 진행 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a247",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 목표 점수: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a248",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 보상 달성 기록: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a250",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 커뮤니티 이벤트 진행 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a252",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 목표 점수: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a253",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 보상 달성 기록: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a255",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 커뮤니티 이벤트 진행 설명: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a257",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 목표 점수: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a258",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 공동 보상 달성 기록: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "a260",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키의 경험치 행사 기간: 인용의 의미와 주체를 대조했다. 출처에 귀속된 과거 설명으로 제한하고 미기재 적용일을 추가하지 않았다."
+      },
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Burgess: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Moon: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Siphon: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chupacabra: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Inferno: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Firefighter Supply: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Flame Rifle: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweaver: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodweaver: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Atlas: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Temperance: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Long Derringer: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Event Points: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dark Tribute: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pledge Marks: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Wells: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ambrose Hazen: Righteous: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e70",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Angel of Death: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e72",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Red: Hood: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e74",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Red: Wolf: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e76",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Corvid: Bile: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e78",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Corvid: Brood: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e80",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cousin Jed: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e82",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dame of the Dead: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e84",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Death Mask: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e86",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ghost Face: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e88",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hail Mary: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e90",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hell’s Profiteer: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e92",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hex Breaker: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e94",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Laura Gottschalk: Righteous: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e96",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lilith: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e98",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lynch: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e100",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mama Maye: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e102",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Midnight's Shadow: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e104",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pappy Redneck: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e106",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Prudence Stallworth: Righteous: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e108",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Redneck: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e110",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Roaming Sage: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e112",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sister Tabitha: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e114",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Dark Friar: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e116",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Headsman: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e118",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Night Acolyte: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e120",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Night Seer: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e122",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Penitent: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e124",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Protegee: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e126",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Reaper: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e128",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Redneck's Daughter: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e130",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Reverend: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e132",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Scarecrow: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e134",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Witch Hunter: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e136",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Battle Pass: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e140",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Death's Head First Aid Kit Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e142",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Moon Rising (Tier 1) Player Profile Badge: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e144",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Rise Up First Aid Kit Equipment Animation: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e146",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Proboscis Pax Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e148",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Unholy Prayer Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e150",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Dark Friar Player Profile Frame: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e152",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Old Testament Centennial Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e154",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winged Penance Rival 78 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e156",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Malignant Future Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e158",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Old Testament: Trauma Centennial Trauma Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e160",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Dark Friar Player Profile Avatar: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e162",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winged Penance: Trauma Rival 78 Trauma Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e164",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Burgess Weapon Unlock: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e166",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hell's Jaw Sticky Bomb Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e168",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Conviction's Soul Player Profile Badge: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e170",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Proboscis: Claw Pax Claw Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e172",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dawn Flight Maynard Sniper Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e174",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Proboscis: Trueshot Pax Trueshot Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e176",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Righteous Player Profile Title: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e178",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winged Penance: Shorty Rival 78 Shorty Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e180",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Splintered Dignity Throwing Knives Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e182",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Burgess Bayonet Weapon Unlock: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e184",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Spine Tooth Katana Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e186",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fidget Blade Throwing Knives Animation: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e188",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Rib Cage Crossbow Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e191",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winged Penance: Mace Rival 78 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e193",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lock and Load Burgess Animation: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e195",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hell's Profiteer Player Profile Frame: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e197",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Gatherer Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e199",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dawn Flight: Silencer Maynard Sniper Silencer Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e201",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Burgess Trauma Weapon Unlock: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e203",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hell's Profiteer Player Profile Avatar: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e205",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Grave Light Fusees Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e207",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Macabre Compulsion Auto-5 Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e209",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Rib Cage Crossbow Deadeye Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e211",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "A Closer Look Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e213",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodthirsty Player Profile Title: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e215",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sterling Sacrament Derringer Pennyshot Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e217",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Spin Draw Derringer Animation: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e219",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Agony's Muse: Weak Vitality Shot (Weak) Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e221",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lynch Player Profile Frame: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e223",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Final Invocation Knife Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e225",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Intervention Officer Carbine Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e227",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Forsaken Desire Scottfield Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e229",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Corruption's Cup Player Profile Badge: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e231",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Intervention: Deadeye Officer Carbine Deadeye Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e233",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Agony's Muse Vitality Shot Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e235",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lynch Player Profile Avatar: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e237",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Purgatory's Ward Cavalry Saber skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e239",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloody Covenant Krag Skin: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e242",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Calyptra Weapon Charm: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e244",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Make Them Bleed: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e249",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "All Hallows' Cleave: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e254",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "e259",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Double XP Weekend Contract: 원문의 명칭·종류·범위를 대조했으며 다른 회차·변형과 합치지 않는다."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Burgess을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Blood Moon을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Siphon을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Chupacabra을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Bloodskin을 해당 Blood Testament 회차의 새 콘텐츠로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Blood Wells 상호작용으로 Siphon을 얻는다고 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r246",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Make Them Bleed을 Blood Testament의 커뮤니티 이벤트로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r251",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 All Hallows' Cleave을 Blood Testament의 커뮤니티 이벤트로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      },
+      {
+        "key": "r256",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "위키는 Reap the Harvest을 Blood Testament의 커뮤니티 이벤트로 설명한다. 원문이 이 관계를 직접 설명하며 단순 동시 언급이 아니다. 연도·현재 상태를 추가하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

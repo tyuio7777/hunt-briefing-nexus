@@ -1,0 +1,10 @@
+{
+  "jobId": "job-732885235b347eb6d52ea24f",
+  "sourceHash": "ddedf24e090ea11d7982e3270af4076fc1d2b042a491a505156e0f0d8318a68e",
+  "reviewedExtractionHash": "a3fa36674a392c7ba135e72e6eaf8b7cc184a688b53d49b2d65c5785b0be025c",
+  "review": {
+    "decisions": []
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
