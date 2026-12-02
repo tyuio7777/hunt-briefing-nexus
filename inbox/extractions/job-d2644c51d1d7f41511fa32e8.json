@@ -1,0 +1,64 @@
+{
+  "jobId": "job-d2644c51d1d7f41511fa32e8",
+  "sourceHash": "a9d1bde686be41a57bc14a27ad5544198c1d2838c02cacc87078455f60c1a654",
+  "extraction": {
+    "entities": [
+      {
+        "key": "blood",
+        "label": "Blood Testament",
+        "kind": "event",
+        "group": "events",
+        "scope": "Crytek Store · 9월 8일–12월 8일 안내 회차 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ddc403f3843ff5c674fb5d56",
+            "quote": "Blood Testament Event\nLive Now!\n8 September - 8 December"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "blood",
+        "aspect": "상점에 표시된 기간",
+        "value": "9월 8일–12월 8일 · 연도 미표기",
+        "statement": "확보된 Crytek Store 본문은 Blood Testament Event의 기간을 9월 8일부터 12월 8일까지로 표시한다. 본문에 연도가 없어 정규화한 적용 날짜는 비워 둔다.",
+        "applicability": "unknown",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ddc403f3843ff5c674fb5d56",
+            "quote": "Blood Testament Event\nLive Now!\n8 September - 8 December"
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "blood",
+        "aspect": "확보 본문의 진행 표시",
+        "value": "Live Now!",
+        "statement": "확보된 Crytek Store 본문에는 Blood Testament Event가 Live Now!로 표시돼 있다. 이 상점 문구를 별도의 현재 서버 상태 확인으로 간주하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ddc403f3843ff5c674fb5d56",
+            "quote": "Blood Testament Event\nLive Now!\n8 September - 8 December"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
