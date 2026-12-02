@@ -1,0 +1,326 @@
+{
+  "jobId": "job-41b6f54e56341363bca0a2c8",
+  "sourceHash": "94c3f4eb141a63b7e0d03224cc7480de054f9b7da2fd6cdaf0ad7ad8589c6172",
+  "reviewedExtractionHash": "8e0ae4ae3dc3ce8db3d77f606d44ddf2c5a1d6de64073fb74ffdd58c1bf244f2",
+  "review": {
+    "decisions": [
+      {
+        "key": "call",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "일정 항목과 본문이 Carrion's Call을 별개 이벤트로 특정한다. Blood Testament와 병합하지 않았다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "일정의 2026년 기간과 이벤트명이 기존 2026 Blood Testament를 특정한다."
+      },
+      {
+        "key": "ch3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "패치 노트 URL과 Chapter 3 적용 내용이 기존 업데이트를 특정한다. 축약 별칭도 이 업데이트 문맥에 한정된다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026-11-03 일정과 Legacy Chronicle 문맥이 기존 As the Crow Carves 회차와 일치한다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3 보상·개시 기록이 해당 Reap the Harvest를 특정하며 다른 회차와 합치지 않는다."
+      },
+      {
+        "key": "lanc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 2 일정에서 Lancaster를 명시하며 Stage 4 Cleaver와 구별한다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 4 일정과 무기 설명이 Lancaster Cleaver를 특정한다."
+      },
+      {
+        "key": "ledger",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "집계 서비스 Bayou Ledger가 직접 명시된다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cleaver 설명에서 Heavy Knife를 별도 비교 대상으로 명시한다."
+      },
+      {
+        "key": "steam",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "depot 기록의 출처 SteamDB가 명시되며 게임 업데이트 자체와 구분된다."
+      },
+      {
+        "key": "rumor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "표제 자체가 12월 1일 변경과 Update 2.10의 연관설이며 미확인 주제로 분류했다."
+      },
+      {
+        "key": "u210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10 명칭은 방송 예고에 명시되며 출시 완료로 표현하지 않는다."
+      },
+      {
+        "key": "broadcast",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "12월 2일 18:00 CET 방송 예고로 회차를 특정하며 다른 방송과 혼합하지 않는다."
+      },
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "표제와 본문에 겨울·눈 테마 추측이 있으며 실제 날씨 기능으로 분류하지 않는다."
+      },
+      {
+        "key": "maintenance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "일정의 2026-11-20 및 Steam 공지 ID가 기존 점검 사건 범위와 일치한다."
+      },
+      {
+        "key": "award",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026년 Hunt 후보 추천 마감 문맥이 Labor of Love의 동일 추천 행사를 특정한다."
+      },
+      {
+        "key": "psychvid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "고유 영상 제목과 제작자가 기존 항목과 일치한다. 기존 scope의 이전 브리핑 표기는 영상 자체의 새 발행일로 취급하지 않는다."
+      },
+      {
+        "key": "fort",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "영상 제목과 설명이 Fort Carmick 장소를 직접 지칭한다."
+      },
+      {
+        "key": "rexvid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "고유 제목과 REXNOR 제작자 표기가 함께 있어 다른 영상과 구분된다."
+      },
+      {
+        "key": "toxicvid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "고유 제목과 Toxic Pancake 제작자 표기가 함께 있어 다른 영상과 구분된다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "start_date 2026-12-08과 종료일 미공개 설명을 대조했다. 단일 일정의 end_date를 실제 이벤트 종료로 오해하지 않았다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 일정에 양 끝 날짜가 명시된다. 상점 원문에서 연도를 독립 확인했다고 표현하지 않고 브리핑에 귀속했다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026-11-03 적용일과 기능 설명이 일정 원문에 있다. 적용일을 종료일로 사용하지 않았다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "tentative와 공식 개시일 미확인 문구를 unconfirmed로 보존했다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026-11-17은 일정에 명시되며 정확한 서버 시각은 미확인으로 유지했다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 2의 2026-11-21은 커뮤니티 위키 기록으로 명시된다. 공식 완료 확인으로 승격하지 않았다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 3의 2026-11-26과 10,000·2,500 보상이 명시되고 미확인 상태를 유지한다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 4 Cleaver의 2026-11-29 기록과 공식 완료 공지 미확인이라는 제한이 보존된다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "점수·목표·77%·Stage 5를 모두 대조했다. 12월 2일 오전 관측으로 한정해 현재 수치로 일반화하지 않았다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "남은 113,933,020점이 직접 기재되며 5억점과 집계값 차이도 일치한다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑의 5억점 목표와 Random Legendary Skin 설명을 출처 귀속으로만 유지하며 지급 완료를 주장하지 않는다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cleaver 하부 칼날과 Heavy Knife 유사 패턴이 인용문에 명시된다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빠른 후속 사격과 재장전·탄 소모 평가가 직접 기재된다. 개인·커뮤니티 평가를 공식 밸런스로 승격하지 않는다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "12월 1일 02:24:16 UTC 기록과 공식 설명 미확인이 함께 나온다. 브리핑에 귀속된 관측으로 한정했다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문은 레코드와 2.10 배포의 관계를 미확정으로 명시한다. 추측 관계를 확정 관계로 만들지 않았다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문의 CET 18:00는 다음날 KST 02:00와 일치한다. 호의 연도 문맥으로 2026년을 해석하며 방송·적용 시각을 구분했다."
+      },
+      {
+        "key": "a17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "버그 수정 소개 예고는 직접 기재되며 배포 완료·적용 시각으로 확대하지 않는다."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "복수극 서사와 미확인 콘텐츠 목록이 원문에 있고 해당 브리핑의 확인 범위로 한정했다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "겨울·눈 기대를 실제 맵·기상 변화와 구분한 미확인 상태가 적절하다."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "점검 사건 날짜·원인이 일정 원문과 일치하며 종료 시각이나 현재 장애를 추정하지 않는다."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "end_at이 명시된다. 11월 30일 10:00 PT의 KST 변환은 12월 1일 03:00으로 일치한다."
+      },
+      {
+        "key": "a22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "영상 제목·제작자·2026-11-27 KST 및 솔로 재교전 설명을 대조했다. 영상 독립 확인이 아닌 브리핑 소개다."
+      },
+      {
+        "key": "a23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "영상 제목·제작자·2026-11-25 KST 및 경제 판단 설명이 일치한다."
+      },
+      {
+        "key": "a24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "영상 제목·제작자·2026-11-26 KST와 콘솔 개인 체감 설명을 보존했다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 4 보상을 Cleaver라고 명시하는 문장이 있다. 커뮤니티 완료 날짜와 보상 구조를 혼동하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

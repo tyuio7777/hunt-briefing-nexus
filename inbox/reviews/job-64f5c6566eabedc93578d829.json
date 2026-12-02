@@ -1,0 +1,459 @@
+{
+  "jobId": "job-64f5c6566eabedc93578d829",
+  "sourceHash": "ccb715f394fca878772adc6a13a29b7c2a83910483e6a23cc892da9a52ed619d",
+  "reviewedExtractionHash": "d8b6cf75e6acd76baf5f94ba25e2c447eaabab83420a3b1a0bab68170f23198c",
+  "review": {
+    "decisions": [
+      {
+        "key": "call",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call 명칭과 12월 8일 시작 예고가 직접 나온다. Blood Testament와 합치거나 연도를 보충하지 않았다."
+      },
+      {
+        "key": "u27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026년 회고가 Update 2.7을 정확히 지칭하며 기존 버전 ID와 일치한다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Devil’s Trail과 Update 2.7의 연결이 명시되어 기존 2026년 회고 범위와 일치한다."
+      },
+      {
+        "key": "u28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "회고의 Update 2.8은 기존 동일 버전이며 2.7·2.9와 구별된다."
+      },
+      {
+        "key": "road",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026년 회고가 Road to Hell 출시를 설명해 기존 2026 회차와 일치한다."
+      },
+      {
+        "key": "u29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "회고가 Update 2.9를 명시하며 다른 세부 버전으로 확대하지 않는다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2026년 회고의 Update 2.9 문맥이 해당 Blood Testament 회차를 특정한다."
+      },
+      {
+        "key": "award",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunt의 Steam Awards 추천 문맥과 2026년 회고가 함께 있어 Labor of Love 별칭의 대상과 연도가 일치한다."
+      },
+      {
+        "key": "maintenance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nov 20 공지 제목과 증상이 일치한다. 연도 미상 공지 범위를 보존했다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nov 6 공지에서 Legacy Chronicle 명칭을 확인했다. 연도 미상 범위를 보존했다."
+      },
+      {
+        "key": "surgeon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "보상 문장이 The Plague Surgeon을 Legendary Hunter의 새 모습으로 명시한다. 다른 인물을 별칭으로 병합하지 않았다."
+      },
+      {
+        "key": "lanc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "신규 무기 항목의 Lancaster이며 Cleaver 변형과 별도다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "별도 New Variant 항목의 Lancaster Cleaver가 정확히 일치한다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "근접 비교 대상으로 Heavy Knife가 직접 명시되며 Cleaver와 합치지 않는다."
+      },
+      {
+        "key": "ch3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 3 Patch Notes 제목이 정확히 일치한다."
+      },
+      {
+        "key": "bile",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweaver Infested Compounds가 Chapter 3 문맥으로 명시되어 기존 범위와 일치한다."
+      },
+      {
+        "key": "fair",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fair Play Follow Up 제목과 알림·환급 기능이 일치한다. Task Force 조직과 혼동하지 않았다."
+      },
+      {
+        "key": "ping",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "유럽·Chapter 3 임시 시험이라는 한정이 기존 High ping queue 범위와 일치한다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest는 Chapter 3의 신규 커뮤니티 이벤트로 특정된다."
+      },
+      {
+        "key": "drops",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Oct 20 공지 제목이 일치하며 연도 미상 공지로 유지한다. 다른 Drops 회차와 합치지 않는다."
+      },
+      {
+        "key": "hide",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hide and Seek이 Choke Bomb 스킨으로 직접 명시된다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Leap of Faith가 Stamina Shot 스킨으로 직접 명시된다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "시작 월일은 직접 명시된다. 연도·종료일을 추정하지 않고 unknown으로 유지했다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "동일 문장에 해당 이벤트 예고편 URL이 명시된다. 현재 상태를 주장하지 않는다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "opened Devil’s Trail이 개시 회고를 뒷받침하며 historical 처리와 일치한다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인벤토리 슬롯 개편·Strongholds·레벨 디자인 개선이 모두 Update 2.8 문장에 있다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament·새 보스·산탄총·밸런스 변경이 명시된다. 구체 무기·보스 정체를 추정하지 않았다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "30 Nov 10:00 PT와 19:00 CET가 직접 명시된다. 과거 추천 마감 안내로 한정했다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "지역 변경 문제·패킷 손실과 데이터센터 긴급 점검의 인과가 명시된다. 현재 장애로 확대하지 않았다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "nearly complete 및 문제를 예상하지 않는다는 전망을 실제 완료 확인과 구분했다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Plague Doctor로 알려졌던 인물의 Bloodskin 창조 관련 역할을 이야기로 소개한다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도전 과제로 이야기와 The Plague Surgeon 등의 보상을 해금한다는 설명이 이어진다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "four barreled, medium ammo, rotating firing pin, high fire rate 모두 원문에 있다. 당시 설명으로 한정했다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브레이크 액션 개방 시 all rounds를 배출한다는 설명과 일치한다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster 항목의 Basic 4/12, High Velocity 4/8, Poison 4/12와 각각 일치한다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster 항목의 Can be dual-wielded가 양손 사용 가능을 직접 뒷받침한다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cleaver 변형 항목의 세 탄종과 4/12·4/8·4/12 수치가 일치한다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Cleaver 항목에도 Can be dual-wielded가 별도로 명시되어 기본형에서 추정한 것이 아니다."
+      },
+      {
+        "key": "a17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "하부 칼날과 Heavy Knife 유사 휘두름·피해가 명시되며 변형 정체가 유지된다."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "신·구 감염 거점의 등장 가능성과 게임당 5곳 활성화가 직접 명시된다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "신고한 플레이어가 제재되면 후속 알림을 준다는 조건과 일치한다."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "제재된 플레이어에게 사망한 경우 Hunt Dollar 환급을 설명하며 금액을 추가하지 않았다."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Temporary test in Europe for the duration of Chapter 3라는 공간·기간 한정을 보존했다."
+      },
+      {
+        "key": "a22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "임계치 초과 별도 큐와 매칭 실패 시 일반 큐 복귀가 명시되며 임계값을 추정하지 않았다."
+      },
+      {
+        "key": "a23",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": false,
+        "reason": "later in Chapter 3는 Chapter 3 도중 추후 개시를 뜻하지만 기간의 후반부를 특정하지 않는다. 후반으로 좁힌 의미·시점은 근거 부족이다."
+      },
+      {
+        "key": "a24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "5 Stages와 매치 목표 완료를 통한 Community Event Points 획득이 명시된다."
+      },
+      {
+        "key": "a25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 1의 5K Hunt Dollars와 1K Event Points가 일치하며 완료 여부를 추정하지 않았다."
+      },
+      {
+        "key": "a26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 2 보상 Lancaster가 명시되며 현재 해금 상태로 확대하지 않았다."
+      },
+      {
+        "key": "a27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 3의 10K Hunt Dollars와 2.5K Event Points가 정확히 일치한다."
+      },
+      {
+        "key": "a28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 4 보상은 기본 Lancaster와 구별된 Lancaster Cleaver로 명시된다."
+      },
+      {
+        "key": "a29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 5의 Random Legendary Skin 보상 구조와 완료 여부를 구별했다."
+      },
+      {
+        "key": "a30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Oct 26th to Nov 9th를 그대로 옮기고 미표기 연도와 현재 이용 가능성을 보충하지 않았다."
+      },
+      {
+        "key": "a31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Week 2 제목과 Hide and Seek (Choke Bomb Skin)이 2주차 보상 설명을 뒷받침한다."
+      },
+      {
+        "key": "a32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Week 1 문장과 Leap of Faith (Stamina Shot Skin)이 정확히 일치한다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "opened라는 직접 개시 설명이 있어 단순 동시 언급이 아니다. 날짜·현재 상태는 추가하지 않았다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.8 launched Road to Hell이라는 직접 출시 관계가 있다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.9 brought Blood Testament라는 직접 도입 관계가 있다."
+      },
+      {
+        "key": "r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "동일 Chronicle 안내의 보상 문장이 The Plague Surgeon을 명시한다."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3의 New Weapon 항목에 Lancaster가 소개된다. 소개 관계이며 당시 즉시 해금됐다는 주장은 아니다."
+      },
+      {
+        "key": "r6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3의 New Variant 항목이 Cleaver를 명시한다. 해금 완료일을 추가하지 않았다."
+      },
+      {
+        "key": "r7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "A variant of the Lancaster라는 직접 변형 설명이 있으며 두 무기를 별도 개체로 유지한다."
+      },
+      {
+        "key": "r8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife와 swing pattern 및 damage가 유사하다는 명시적 비교 관계다."
+      },
+      {
+        "key": "r9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이벤트 보상 목록에 Stage 2 Lancaster가 명시돼 보상 관계가 성립한다."
+      },
+      {
+        "key": "r10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이벤트 보상 목록에 Stage 4 Lancaster Cleaver가 명시돼 보상 관계가 성립한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

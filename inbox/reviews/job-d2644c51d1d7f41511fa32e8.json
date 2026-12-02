@@ -1,0 +1,32 @@
+{
+  "jobId": "job-d2644c51d1d7f41511fa32e8",
+  "sourceHash": "a9d1bde686be41a57bc14a27ad5544198c1d2838c02cacc87078455f60c1a654",
+  "reviewedExtractionHash": "13df5cf15741e377a78e5fdab2958bc760f9e86330e1d4995db87a90098af540",
+  "review": {
+    "decisions": [
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점 명칭과 9월 8일–12월 8일 안내를 확인했다. 연도가 없어 기존 연도별 회차와 강제 통합하지 않았다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "8 September - 8 December를 정확히 옮겼다. 연도·시간대·정규화 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Live Now! 문구는 실제 본문에 있다. 확보 본문의 표시 기록이지 현재 서버 상태의 독립 확인이 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
