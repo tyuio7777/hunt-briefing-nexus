@@ -1,0 +1,1255 @@
+{
+  "jobId": "job-734a4b4878e229877ce55c9a",
+  "sourceHash": "c91dcdcc5cb931cc1df519712a1196ce97d1abdc7ddaafeda2456c0f98c0a233",
+  "extraction": {
+    "entities": [
+      {
+        "key": "call",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "u27",
+        "label": "Update 2.7",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-3af9f1d18806b669fd04bcda",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "devil",
+        "label": "Devil’s Trail",
+        "kind": "topic",
+        "group": "events",
+        "scope": "2026 · Update 2.7 회고",
+        "entityId": "entity-6632e0c55ac47e436475d379",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "u28",
+        "label": "Update 2.8",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-46b0d50b38b6b1d10fad98e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "road",
+        "label": "Road to Hell",
+        "kind": "event",
+        "group": "events",
+        "scope": "2026",
+        "entityId": "entity-99d096d9ffc7afba0fc6f1e4",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "u29",
+        "label": "Update 2.9",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-c646ec21bcfd5ec6873c4491",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "blood",
+        "label": "Blood Testament",
+        "kind": "event",
+        "group": "events",
+        "scope": "2026",
+        "entityId": "entity-fa0e0cabd8776433c3740a38",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "award",
+        "label": "Steam Awards Labor of Love 후보 추천",
+        "kind": "event",
+        "group": "events",
+        "scope": "2026 · Hunt: Showdown 1896",
+        "entityId": "entity-0520b0169c2dc4426037fd7a",
+        "aliases": [
+          "Labor of Love"
+        ],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "A Fresh Contract: Nominate Hunt for Labor of Love\nNov 23\nHunters, there’s a fresh contract in the Book, and the target is the Steam Awards."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "maintenance",
+        "label": "Ongoing emergency backend maintenance",
+        "kind": "topic",
+        "group": "updates",
+        "scope": "Steam 공지 목록 · Nov 20 표기 · 연도 미상",
+        "entityId": "entity-2072abf92670101a726e8cd1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Ongoing emergency backend maintenance\nNov 20\n⚠️Heads up, Hunters!\nWe know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly.\nThe work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up."
+          }
+        ]
+      },
+      {
+        "key": "crow",
+        "label": "As the Crow Carves",
+        "kind": "event",
+        "group": "events",
+        "scope": "Steam 공지 목록 · Nov 6 표기 · 연도 미상",
+        "entityId": "entity-86ab8139d1d988146e63c5f0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          }
+        ]
+      },
+      {
+        "key": "surgeon",
+        "label": "The Plague Surgeon",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-72518b826ba95d44ba3633d6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Complete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon."
+          }
+        ]
+      },
+      {
+        "key": "lanc",
+        "label": "Lancaster",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-ac12b7068e655d05a03763bc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "cleaver",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-167fe5289206b9dcd9d34020",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "ch3",
+        "label": "Blood Testament Chapter 3 Patch Notes",
+        "kind": "update",
+        "group": "updates",
+        "scope": "Blood Testament Chapter 3",
+        "entityId": "entity-3feb96921317988a90be869b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Blood Testament Chapter 3 Patch Notes"
+          }
+        ]
+      },
+      {
+        "key": "bile",
+        "label": "Bileweaver Infested Compounds",
+        "kind": "location",
+        "group": "world",
+        "scope": "Blood Testament Chapter 3",
+        "entityId": "entity-6374fd140138b213e6e28d3f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "All Bileweaver Infested Compounds (new and Old) will have a chance to spawn in Chapter 3. There will be 5 compounds active per game."
+          }
+        ]
+      },
+      {
+        "key": "fair",
+        "label": "Fair Play Follow Up",
+        "kind": "system",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-0774dfb5f5ebebb5d7666e4a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned"
+          }
+        ]
+      },
+      {
+        "key": "ping",
+        "label": "High ping queue",
+        "kind": "system",
+        "group": "updates",
+        "scope": "Blood Testament Chapter 3 · Europe 임시 시험",
+        "entityId": "entity-2ae222d993b38738795dacba",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "High ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "reap",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament Chapter 3",
+        "entityId": "entity-7c4e47e47103471ec512ef0a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          }
+        ]
+      },
+      {
+        "key": "hide",
+        "label": "Hide and Seek",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-09474958ce4cdf87b7fe6991",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Keep on watching your favorite streamers play Hunt: Showdown 1896 to earn Supply Crates, Hide and Seek (Choke Bomb Skin), a random Legendary Hunter, and more this week. 🍂"
+          }
+        ]
+      },
+      {
+        "key": "leap",
+        "label": "Leap of Faith",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-a69dda93b7d4e7b58eba6856",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "For Week 1, the beloved Support-a-Streamer rewards are back, joined by watch-time rewards, including:\n📦 Supply Crates\n💉 Leap of Faith (Stamina Shot Skin)\n✨ A Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "u210",
+        "label": "Update 2.10",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!"
+          }
+        ]
+      },
+      {
+        "key": "stream",
+        "label": "Dev Stream Live Now",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공지 목록 · Update 2.10 및 Carrion’s Call 개발자 방송 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Dev Stream Live Now\n9:00am\nAnd we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!"
+          }
+        ]
+      },
+      {
+        "key": "support",
+        "label": "Support-a-Streamer",
+        "kind": "system",
+        "group": "events",
+        "scope": "Blood Testament Twitch Drops · Week 1 공지 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "For Week 1, the beloved Support-a-Streamer rewards are back, joined by watch-time rewards, including:\n📦 Supply Crates\n💉 Leap of Faith (Stamina Shot Skin)\n✨ A Random Legendary Skin"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "call",
+        "aspect": "시작 예고",
+        "value": "12월 8일",
+        "statement": "Steam 공지 목록은 Carrion's Call의 12월 8일 시작을 예고한다. 해당 공지 본문에 연도와 종료일은 명시되지 않아 정규화한 날짜는 비워 둔다.",
+        "applicability": "unknown",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "call",
+        "aspect": "예고편 공개",
+        "value": "https://youtu.be/hqP3SU73l0U",
+        "statement": "Steam 공지는 Carrion's Call 예고편 링크를 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "u27",
+        "aspect": "2026년 도입 회고",
+        "value": "Devil’s Trail 개시",
+        "statement": "Steam의 2026년 회고는 Update 2.7이 Devil’s Trail을 열었다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "u28",
+        "aspect": "2026년 변경 회고",
+        "value": "인벤토리 슬롯 개편·새 Strongholds·레벨 디자인 개선",
+        "statement": "Steam의 2026년 회고는 Update 2.8의 Road to Hell 출시와 함께 인벤토리 슬롯 개편, 새 Strongholds, 레벨 디자인 개선을 언급한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "u29",
+        "aspect": "2026년 변경 회고",
+        "value": "Blood Testament·새 보스·새 산탄총·밸런스 변경",
+        "statement": "Steam의 2026년 회고는 Update 2.9가 Blood Testament, 새 보스, 새 산탄총과 밸런스 변경을 가져왔다고 설명한다. 보스와 산탄총의 구체 명칭은 이 문장으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "award",
+        "aspect": "후보 추천 마감 안내",
+        "value": "11월 30일 10:00 PT / 19:00 CET",
+        "statement": "2026년 회고를 포함한 Steam 공지는 Labor of Love 후보 추천을 11월 30일 10:00 PT(19:00 CET) 전까지 하도록 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "If Hunt has earned it, mark us for Labor of Love with the Nominate button above before 30 Nov, 10:00 PT (19:00 CET)."
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "maintenance",
+        "aspect": "당시 장애 원인",
+        "value": "데이터센터 제공업체의 예기치 않은 긴급 점검",
+        "statement": "Nov 20으로 표시된 Steam 공지는 당시 지역 변경 문제와 평소보다 높은 패킷 손실의 원인을 데이터센터 제공업체의 예기치 않은 긴급 점검으로 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Ongoing emergency backend maintenance\nNov 20\n⚠️Heads up, Hunters!\nWe know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly.\nThe work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up."
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "maintenance",
+        "aspect": "당시 진행 및 전망",
+        "value": "작업 거의 완료·장기 문제 없을 것으로 예상",
+        "statement": "같은 공지는 작업이 거의 끝났으며 완료 후 지속적·장기적 문제를 예상하지 않는다고 밝혔다. 이 전망을 실제 완료 확인이나 현재 서버 상태로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Ongoing emergency backend maintenance\nNov 20\n⚠️Heads up, Hunters!\nWe know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly.\nThe work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up."
+          }
+        ]
+      },
+      {
+        "key": "a9",
+        "subject": "crow",
+        "aspect": "서사 소개",
+        "value": "The Plague Doctor로 알려졌던 인물과 Bloodskin 창조",
+        "statement": "Nov 6으로 표시된 Steam 공지는 As the Crow Carves가 The Plague Doctor로 알려졌던 인물의 Bloodskin 창조 관련 역할을 다룬다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          }
+        ]
+      },
+      {
+        "key": "a10",
+        "subject": "crow",
+        "aspect": "도전 과제 및 보상 안내",
+        "value": "이야기와 The Plague Surgeon 등 보상 해금",
+        "statement": "As the Crow Carves 공지는 도전 과제를 완료해 전체 이야기와 The Plague Surgeon을 포함한 보상을 해금하도록 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Complete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon."
+          }
+        ]
+      },
+      {
+        "key": "a11",
+        "subject": "lanc",
+        "aspect": "당시 무기 구조",
+        "value": "4총열·중형탄·회전식 격침",
+        "statement": "Chapter 3 공지는 Lancaster를 회전식 격침을 사용해 높은 발사 속도를 내는 4총열 중형탄 권총으로 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a12",
+        "subject": "lanc",
+        "aspect": "당시 재장전 동작",
+        "value": "브레이크 액션 개방 시 모든 탄 배출",
+        "statement": "Chapter 3 공지에 따르면 Lancaster는 브레이크 액션을 열 때 모든 탄을 배출한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a13",
+        "subject": "lanc",
+        "aspect": "당시 탄 구성",
+        "value": "Basic 4/12 · High Velocity 4/8 · Poison 4/12",
+        "statement": "Chapter 3 공지는 이 무기의 탄 구성을 Basic 4/12, High Velocity 4/8, Poison 4/12로 기재한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a14",
+        "subject": "lanc",
+        "aspect": "당시 양손 사용",
+        "value": "가능",
+        "statement": "Chapter 3 공지는 이 무기를 양손에 하나씩 사용할 수 있다고 기재한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a15",
+        "subject": "cleaver",
+        "aspect": "당시 탄 구성",
+        "value": "Basic 4/12 · High Velocity 4/8 · Poison 4/12",
+        "statement": "Chapter 3 공지는 이 무기의 탄 구성을 Basic 4/12, High Velocity 4/8, Poison 4/12로 기재한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a16",
+        "subject": "cleaver",
+        "aspect": "당시 양손 사용",
+        "value": "가능",
+        "statement": "Chapter 3 공지는 이 무기를 양손에 하나씩 사용할 수 있다고 기재한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a17",
+        "subject": "cleaver",
+        "aspect": "당시 변형 특징",
+        "value": "총열 하부 칼날·Heavy Knife 유사 근접 공격",
+        "statement": "Chapter 3 공지는 Lancaster Cleaver를 총열 하부 칼날이 달린 Lancaster 변형으로 설명하며 근접 휘두름과 피해가 Heavy Knife와 유사하다고 밝힌다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a18",
+        "subject": "bile",
+        "aspect": "Chapter 3 배치 안내",
+        "value": "신·구 감염 거점 등장 가능·게임당 5곳 활성",
+        "statement": "Chapter 3 공지는 신·구 Bileweaver Infested Compounds가 등장할 수 있고 게임마다 5곳이 활성화된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "All Bileweaver Infested Compounds (new and Old) will have a chance to spawn in Chapter 3. There will be 5 compounds active per game."
+          }
+        ]
+      },
+      {
+        "key": "a19",
+        "subject": "fair",
+        "aspect": "당시 신고 후속 알림",
+        "value": "신고한 플레이어 제재 시 알림",
+        "statement": "Chapter 3 공지는 신고한 플레이어가 제재되면 신고자에게 후속 알림을 제공한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned"
+          }
+        ]
+      },
+      {
+        "key": "a20",
+        "subject": "fair",
+        "aspect": "당시 환급 안내",
+        "value": "제재된 플레이어에게 사망한 경우 Hunt Dollar 환급",
+        "statement": "Chapter 3 공지는 이후 제재된 플레이어에게 사망한 이용자에게 Hunt Dollar 환급을 제공한다고 설명한다. 이 인용에는 환급 금액이 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned"
+          }
+        ]
+      },
+      {
+        "key": "a21",
+        "subject": "ping",
+        "aspect": "시험 범위",
+        "value": "Chapter 3 동안 유럽 임시 시험",
+        "statement": "Chapter 3 공지는 High ping queue를 Chapter 3 기간에 한정된 유럽 임시 시험으로 명시한다. 전 지역 영구 적용이나 현재 유지 여부를 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "High ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "a22",
+        "subject": "ping",
+        "aspect": "당시 매칭 동작",
+        "value": "임계치 초과 시 별도 큐·매칭 실패 시 일반 큐 복귀",
+        "statement": "공지에 따르면 핑이 임계치를 넘으면 별도 큐로 배정하고 매칭되지 않으면 일반 큐에 복귀한다. 임계값 숫자는 제시되지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "High ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "a23",
+        "subject": "reap",
+        "aspect": "최초 계획 안내",
+        "value": "Chapter 3 내 추후 시작 계획",
+        "statement": "Chapter 3 패치 노트는 Reap the Harvest가 Chapter 3 내 추후 시작될 계획이라고 안내한다. 구체적인 개시일이나 Chapter 3 후반이라는 범위는 명시하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          }
+        ]
+      },
+      {
+        "key": "a24",
+        "subject": "reap",
+        "aspect": "진행 방식",
+        "value": "5단계·매치 목표 완료로 Community Event Points 획득",
+        "statement": "패치 노트는 5단계로 구성된 Reap the Harvest에서 매치 내 목표를 완료해 Community Event Points를 얻고 커뮤니티 전체 보상을 진행한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          }
+        ]
+      },
+      {
+        "key": "a25",
+        "subject": "reap",
+        "aspect": "Stage 1 보상 구조",
+        "value": "5K Hunt Dollars & 1K Event Points",
+        "statement": "패치 노트가 안내한 Reap the Harvest Stage 1 보상은 5K Hunt Dollars & 1K Event Points이다. 보상 구조 자체는 해당 단계 완료 기록이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a26",
+        "subject": "reap",
+        "aspect": "Stage 2 보상 구조",
+        "value": "Lancaster",
+        "statement": "패치 노트가 안내한 Reap the Harvest Stage 2 보상은 Lancaster이다. 보상 구조 자체는 해당 단계 완료 기록이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a27",
+        "subject": "reap",
+        "aspect": "Stage 3 보상 구조",
+        "value": "10K Hunt Dollars & 2.5K Event Points",
+        "statement": "패치 노트가 안내한 Reap the Harvest Stage 3 보상은 10K Hunt Dollars & 2.5K Event Points이다. 보상 구조 자체는 해당 단계 완료 기록이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a28",
+        "subject": "reap",
+        "aspect": "Stage 4 보상 구조",
+        "value": "Lancaster Cleaver",
+        "statement": "패치 노트가 안내한 Reap the Harvest Stage 4 보상은 Lancaster Cleaver이다. 보상 구조 자체는 해당 단계 완료 기록이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a29",
+        "subject": "reap",
+        "aspect": "Stage 5 보상 구조",
+        "value": "Random Legendary Skin",
+        "statement": "패치 노트가 안내한 Reap the Harvest Stage 5 보상은 Random Legendary Skin이다. 보상 구조 자체는 해당 단계 완료 기록이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a31",
+        "subject": "hide",
+        "aspect": "당시 Twitch Drops 보상 안내",
+        "value": "2주차 Choke Bomb 스킨",
+        "statement": "Blood Testament Twitch Drops 2주차 공지는 Hide and Seek을 Choke Bomb 스킨 보상으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Twitch Drops - Week 2 | Blood Testament"
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Keep on watching your favorite streamers play Hunt: Showdown 1896 to earn Supply Crates, Hide and Seek (Choke Bomb Skin), a random Legendary Hunter, and more this week. 🍂"
+          }
+        ]
+      },
+      {
+        "key": "a32",
+        "subject": "leap",
+        "aspect": "당시 Twitch Drops 보상 안내",
+        "value": "1주차 Stamina Shot 스킨",
+        "statement": "Blood Testament Twitch Drops 시작 예고는 Leap of Faith를 1주차 Stamina Shot 스킨 보상으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Twitch Drops start tomorrow! | Blood Testament"
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "For Week 1, the beloved Support-a-Streamer rewards are back, joined by watch-time rewards, including:\n📦 Supply Crates\n💉 Leap of Faith (Stamina Shot Skin)\n✨ A Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "a33",
+        "subject": "stream",
+        "aspect": "방송 공지 당시 상태",
+        "value": "Twitch 또는 YouTube에서 개발자 방송 진행 안내",
+        "statement": "Steam 공지는 개발자 방송을 진행 중이라고 안내하며 Twitch 또는 YouTube 시청을 권한다. 날짜·시간대가 없는 9:00am 표기와 목록의 발행 메타데이터로 방송 시각을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!"
+          }
+        ]
+      },
+      {
+        "key": "a34",
+        "subject": "u210",
+        "aspect": "개발자 방송 소개",
+        "value": "Update 2.10 세부 내용 안내",
+        "statement": "Steam의 개발자 방송 공지는 Update 2.10의 세부 내용을 소개한다고 설명한다. 패치 배포 완료나 적용일을 알리는 문장으로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!"
+          }
+        ]
+      },
+      {
+        "key": "a35",
+        "subject": "call",
+        "aspect": "개발자 방송 소개",
+        "value": "새 이벤트 Carrion’s Call 소개",
+        "statement": "Steam의 개발자 방송 공지는 새 이벤트 Carrion’s Call의 세부 내용을 소개한다고 설명한다. 방송 안내를 이벤트 개시 확인으로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!"
+          }
+        ]
+      },
+      {
+        "key": "a36",
+        "subject": "support",
+        "aspect": "보상 재등장 안내",
+        "value": "1주차 보상 재등장",
+        "statement": "Blood Testament Twitch Drops 시작 예고는 1주차에 Support-a-Streamer 보상이 돌아온다고 안내하며 시청 시간 보상도 함께 열거한다. 구체적인 구매·구독 조건은 이 발췌에 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "For Week 1, the beloved Support-a-Streamer rewards are back, joined by watch-time rewards, including:\n📦 Supply Crates\n💉 Leap of Faith (Stamina Shot Skin)\n✨ A Random Legendary Skin"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "r1",
+        "from": "devil",
+        "to": "u27",
+        "type": "introduced_in",
+        "statement": "2026년 회고는 Devil’s Trail이 Update 2.7에서 개시됐다고 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "r2",
+        "from": "road",
+        "to": "u28",
+        "type": "introduced_in",
+        "statement": "2026년 회고는 Road to Hell이 Update 2.8에서 출시됐다고 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "r3",
+        "from": "blood",
+        "to": "u29",
+        "type": "introduced_in",
+        "statement": "2026년 회고는 Blood Testament가 Update 2.9에 포함됐다고 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "r4",
+        "from": "crow",
+        "to": "surgeon",
+        "type": "rewards",
+        "statement": "As the Crow Carves 공지는 도전 과제 보상에 The Plague Surgeon이 포함된다고 안내한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Complete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon."
+          }
+        ]
+      },
+      {
+        "key": "r5",
+        "from": "lanc",
+        "to": "ch3",
+        "type": "introduced_in",
+        "statement": "Chapter 3 패치 노트는 이 무기를 신규 무기 또는 신규 변형으로 소개한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Blood Testament Chapter 3 Patch Notes"
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "r6",
+        "from": "cleaver",
+        "to": "ch3",
+        "type": "introduced_in",
+        "statement": "Chapter 3 패치 노트는 이 무기를 신규 무기 또는 신규 변형으로 소개한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Blood Testament Chapter 3 Patch Notes"
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "r7",
+        "from": "cleaver",
+        "to": "lanc",
+        "type": "related_to",
+        "statement": "Lancaster Cleaver는 총열 하부 칼날이 달린 Lancaster의 별도 변형으로 설명된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "r8",
+        "from": "cleaver",
+        "to": "knife",
+        "type": "related_to",
+        "statement": "Lancaster Cleaver의 근접 공격은 Heavy Knife와 휘두름 및 피해가 유사하다고 설명된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "r9",
+        "from": "reap",
+        "to": "lanc",
+        "type": "rewards",
+        "statement": "Reap the Harvest의 Stage 2 보상은 Lancaster로 안내됐다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "r10",
+        "from": "reap",
+        "to": "cleaver",
+        "type": "rewards",
+        "statement": "Reap the Harvest의 Stage 4 보상은 Lancaster Cleaver로 안내됐다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches."
+          },
+          {
+            "sourceId": "source-14e6341a84bbc7bc668814d2",
+            "quote": "Community Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      }
+    ]
+  }
+}
