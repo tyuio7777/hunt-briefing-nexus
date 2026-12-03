@@ -1,0 +1,543 @@
+{
+  "jobId": "job-f945b7e6349ab53b6b275a6e",
+  "sourceHash": "aed9402d8e5aa38bbf7df98ee6cbe68b35b927819bdabaa2ddac8d560d211f60",
+  "reviewedExtractionHash": "427732010926708f67efab1b9c1e1104830d0e2f16adba0f1bafe4280668ef75",
+  "review": {
+    "decisions": [
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. December 8th 시작 예고를 보존하며 본문에 없는 연도·종료일·실제 개시를 확정하지 않는다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 예고편 URL이 직접 명시된다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. opened Devil’s Trail은 2.7의 개시 회고를 직접 뒷받침한다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 2.8 출시·슬롯 개편·Strongholds·레벨 개선이 모두 명시된다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 2.9의 이벤트·새 보스·새 산탄총·밸런스 변경만 옮기고 미명시 명칭을 추가하지 않는다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 동일 2026 회고 공지의 30 Nov 10:00 PT/19:00 CET 마감 안내와 일치한다."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 당시 live 안내를 현재 생방송이나 패치 배포로 확장하지 않는다."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Update 2.10 세부 내용 방송 소개이며 배포 완료가 아니다."
+      },
+      {
+        "key": "a35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Carrion’s Call 방송 소개이며 이벤트 개시 확인이 아니다."
+      },
+      {
+        "key": "maint1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 일부 이용자의 지역 전환·패킷 손실과 제공자 긴급 유지보수의 인과 설명이 명시된다."
+      },
+      {
+        "key": "maint2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. nearly complete와 장기 문제 미예상은 완료 확인과 구분되어 있다."
+      },
+      {
+        "key": "crow1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 본문은 Plague Doctor로 알려진 인물의 Bloodskin 생성 관련 이야기를 소개한다."
+      },
+      {
+        "key": "crow2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 도전 과제로 이야기와 Surgeon 등 보상을 해금한다는 당시 안내다."
+      },
+      {
+        "key": "surgeon1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 새 rendition 설명이며 기존 Doctor와 병합하거나 별칭을 확정하지 않는다."
+      },
+      {
+        "key": "lanc1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 4총열·중형탄·회전 격침 및 높은 발사 속도가 명시된다."
+      },
+      {
+        "key": "lanc2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 중절식 개방 시 all rounds 배출이라는 문장과 일치한다."
+      },
+      {
+        "key": "lanc3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 기본·고속·독성 탄의 4/12·4/8·4/12 수치가 일치한다."
+      },
+      {
+        "key": "lanc4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Can be dual-wielded가 Lancaster 문단에 있다."
+      },
+      {
+        "key": "cleav1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 하부 칼날 변형과 Heavy Knife 유사 궤적·피해가 명시된다."
+      },
+      {
+        "key": "cleav2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Cleaver 문단의 탄종별 4/12·4/8·4/12를 기본형과 분리했다."
+      },
+      {
+        "key": "cleav3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Cleaver 문단 자체에 쌍수 가능이 명시된다."
+      },
+      {
+        "key": "world1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 신규·기존 구역 출현 가능과 경기당 5개 활성 안내를 Chapter 3에 한정한다."
+      },
+      {
+        "key": "fair1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 신고 대상이 제재되면 후속 알림을 준다는 조건과 일치한다."
+      },
+      {
+        "key": "fair2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 자신을 처치한 제재 이용자와 환급 조건을 그대로 옮겼다."
+      },
+      {
+        "key": "ping1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Temporary test in Europe for duration of Chapter 3 한계를 지켰다."
+      },
+      {
+        "key": "ping2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 기준 초과 별도 큐 및 미매칭 시 일반 큐 복귀가 명시되며 기준 수치를 추정하지 않는다."
+      },
+      {
+        "key": "reap1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Upcoming Updates의 later in Chapter 3를 추후 계획으로 옮겼으며 후반부 확정이나 실제 개시로 바꾸지 않는다."
+      },
+      {
+        "key": "reap2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 5단계·전체 커뮤니티 보상·매치 목표 점수 획득 계획과 일치한다."
+      },
+      {
+        "key": "reward1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 1단계 보상 항목과 수치·종류를 대조했다. Upcoming Updates의 보상 계획이며 달성 또는 현재 해금이 아니다."
+      },
+      {
+        "key": "reward2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 2단계 보상 항목과 수치·종류를 대조했다. Upcoming Updates의 보상 계획이며 달성 또는 현재 해금이 아니다."
+      },
+      {
+        "key": "reward3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 3단계 보상 항목과 수치·종류를 대조했다. Upcoming Updates의 보상 계획이며 달성 또는 현재 해금이 아니다."
+      },
+      {
+        "key": "reward4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 4단계 보상 항목과 수치·종류를 대조했다. Upcoming Updates의 보상 계획이며 달성 또는 현재 해금이 아니다."
+      },
+      {
+        "key": "reward5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 5단계 보상 항목과 수치·종류를 대조했다. Upcoming Updates의 보상 계획이며 달성 또는 현재 해금이 아니다."
+      },
+      {
+        "key": "week2a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Week 2 시청 보상의 상자·Hide and Seek·무작위 Hunter가 명시된다."
+      },
+      {
+        "key": "hidea",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 괄호의 Choke Bomb Skin과 일치한다."
+      },
+      {
+        "key": "livea",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 당시 진행 및 시청 시간별 해금 안내를 현재 진행으로 바꾸지 않는다."
+      },
+      {
+        "key": "tomorrowa",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 당시 tomorrow와 two full weeks를 보존하고 정규 날짜를 추정하지 않는다."
+      },
+      {
+        "key": "tomorrowb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Support-a-Streamer 재등장과 열거된 시청 보상을 정확히 구분했다."
+      },
+      {
+        "key": "leapa",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 괄호의 Stamina Shot Skin과 일치한다."
+      },
+      {
+        "key": "bloga",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Halloween·Stream-o-Ween 및 실제 공식 블로그 URL 안내와 일치한다."
+      },
+      {
+        "key": "call",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Carrion's Call의 원문 문맥과 12월 8일 시작 예고 회차 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "u27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Update 2.7의 원문 문맥과 고유 대상 범위를 대조했다. update 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Devil’s Trail의 원문 문맥과 2026 · Update 2.7 회고 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "u28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Update 2.8의 원문 문맥과 고유 대상 범위를 대조했다. update 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "road",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Road to Hell의 원문 문맥과 2026 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "u29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Update 2.9의 원문 문맥과 고유 대상 범위를 대조했다. update 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Blood Testament의 원문 문맥과 2026 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "award",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Steam Awards Labor of Love 후보 추천의 원문 문맥과 2026 · Hunt: Showdown 1896 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "u210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Update 2.10의 원문 문맥과 고유 대상 범위를 대조했다. update 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "stream",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Dev Stream Live Now의 원문 문맥과 Steam 공지 목록 · Update 2.10 및 Carrion’s Call 개발자 방송 · 날짜 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "maint",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Ongoing emergency backend maintenance의 원문 문맥과 Steam 공지 목록 · Nov 20 표기 · 연도 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. As the Crow Carves의 원문 문맥과 Steam 공지 목록 · Nov 6 표기 · 연도 미상 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "doctor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Plague Doctor의 원문 문맥과 고유 대상 범위를 대조했다. character 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "surgeon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. The Plague Surgeon의 원문 문맥과 고유 대상 범위를 대조했다. character 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Bloodskin의 원문 문맥과 고유 대상 범위를 대조했다. monster 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "patch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Blood Testament Chapter 3 Patch Notes의 원문 문맥과 Blood Testament Chapter 3 범위를 대조했다. update 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "lanc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Lancaster의 원문 문맥과 고유 대상 범위를 대조했다. weapon 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Lancaster Cleaver의 원문 문맥과 고유 대상 범위를 대조했다. weapon 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "compounds",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Bileweaver Infested Compounds의 원문 문맥과 Blood Testament Chapter 3 범위를 대조했다. location 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "fair",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Fair Play Follow Up의 원문 문맥과 고유 대상 범위를 대조했다. system 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "ping",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. High-Ping Queue의 원문 문맥과 유럽 시험 · Blood Testament Chapter 3 범위를 대조했다. system 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Reap the Harvest의 원문 문맥과 Blood Testament Chapter 3 범위를 대조했다. event 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "week2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Twitch Drops - Week 2 | Blood Testament의 원문 문맥과 Steam 공지 목록 · Nov 2 표기 · 연도 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "live",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Twitch Drops are live! | Blood Testament의 원문 문맥과 Steam 공지 목록 · Oct 26 표기 · 연도 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "tomorrow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Twitch Drops start tomorrow! | Blood Testament의 원문 문맥과 Steam 공지 목록 · Oct 25 표기 · 연도 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "blog",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Twitch Drops Blog | Blood Testament의 원문 문맥과 Steam 공지 목록 · Oct 23 표기 · 연도 미상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "hide",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Hide and Seek의 원문 문맥과 고유 대상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Leap of Faith의 원문 문맥과 고유 대상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "crate",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Supply Crate의 원문 문맥과 고유 대상 범위를 대조했다. topic 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "support",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. Support-a-Streamer의 원문 문맥과 Blood Testament Twitch Drops · Week 1 공지 · 연도 미상 범위를 대조했다. system 종류를 유지하며 다른 회차·변형·동명 대상을 합치지 않는다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. opened가 2.7과 Devil’s Trail의 관계를 명시한다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. launched가 2.8과 Road to Hell의 관계를 명시한다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. brought가 2.9와 Blood Testament의 도입 관계를 명시한다."
+      },
+      {
+        "key": "variant",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. A variant of Lancaster라는 명시적 관계이며 두 무기를 병합하지 않는다."
+      },
+      {
+        "key": "reward_lanc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 계획된 Stage 2의 Lancaster 보상 관계이며 달성 확인이 아니다."
+      },
+      {
+        "key": "reward_cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 검토이며 독립 사실 확인은 아니다. 계획된 Stage 4의 Cleaver 보상 관계이며 달성 확인이 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
