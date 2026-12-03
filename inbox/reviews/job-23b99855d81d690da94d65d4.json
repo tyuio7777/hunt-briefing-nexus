@@ -1,0 +1,494 @@
+{
+  "jobId": "job-23b99855d81d690da94d65d4",
+  "sourceHash": "3e7dad95e11b9d6ca1f1ba6313c210e2d2269ab137084ea1bd83743b6cfe8faa",
+  "reviewedExtractionHash": "4f14537e13171fea7bf5007898d4f6e90e6b36d97107c57469990c683f31eb99",
+  "review": {
+    "decisions": [
+      {
+        "key": "call",
+        "reason": "12월 8일 예고 회차를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "u27",
+        "reason": "Update 2.7 버전를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "devil",
+        "reason": "2026 Update 2.7 회고 대상를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "u28",
+        "reason": "Update 2.8 버전를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "road",
+        "reason": "2026 Road to Hell 회차를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "u29",
+        "reason": "Update 2.9 버전를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "blood",
+        "reason": "2026 Blood Testament 회차를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "award",
+        "reason": "2026 Steam Awards 후보 추천과 Labor of Love 별칭를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "maintenance",
+        "reason": "Nov 20 연도 미상 점검 공지를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "crow",
+        "reason": "Nov 6 연도 미상 Legacy Chronicle를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "surgeon",
+        "reason": "Legendary Hunter The Plague Surgeon를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "lanc",
+        "reason": "기본 Lancaster 권총를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "cleaver",
+        "reason": "Lancaster Cleaver 별도 변형를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "knife",
+        "reason": "공격 비교 대상 Heavy Knife를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "ch3",
+        "reason": "Chapter 3 패치 노트를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "bile",
+        "reason": "Chapter 3 감염 거점 집합를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "fair",
+        "reason": "Fair Play Follow Up 신고 후속 체계를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "ping",
+        "reason": "유럽 Chapter 3 임시 시험를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "reap",
+        "reason": "Chapter 3 Reap the Harvest를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "hide",
+        "reason": "Choke Bomb 스킨 Hide and Seek를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "leap",
+        "reason": "Stamina Shot 스킨 Leap of Faith를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "u210",
+        "reason": "Update 2.10 버전를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "stream",
+        "reason": "2.10 및 Carrion’s Call 개발자 방송 공지를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "support",
+        "reason": "Blood Testament 1주차 Support-a-Streamer 보상 체계를 원문에서 확인했고 다른 대상이나 회차와 병합하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a1",
+        "reason": "12월 8일 예고를 보존하고 연도·종료일은 추정하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a2",
+        "reason": "이벤트 예고편 URL이 직접 일치한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a3",
+        "reason": "2.7 opened Devil’s Trail을 과거 도입으로 설명한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a4",
+        "reason": "2.8의 출시·인벤토리·거점·레벨 변경을 정확히 옮겼다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a5",
+        "reason": "2.9 회고 범위를 지키며 보스와 산탄총 이름은 추측하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a6",
+        "reason": "후보 추천 마감 월일과 PT/CET 시간이 일치한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a7",
+        "reason": "Nov 20 공지의 장애 증상과 원인 귀속이 맞는다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a8",
+        "reason": "거의 완료라는 전망을 실제 완료나 현재 상태로 바꾸지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a9",
+        "reason": "Plague Doctor로 불렸던 인물의 창조 관련 서사를 정확히 요약했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a10",
+        "reason": "같은 Chronicle의 도전 과제와 Surgeon 보상 설명에 부합한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a11",
+        "reason": "4총열 중형탄 권총과 회전식 격침의 설명이 일치한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a12",
+        "reason": "브레이크 액션 개방 시 모든 탄 배출이라고 명시돼 있다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a13",
+        "reason": "기본형의 Basic·High Velocity·Poison 수치가 각각 일치한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a14",
+        "reason": "기본형에 양손 사용 가능이 직접 기재돼 있다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a15",
+        "reason": "Cleaver 변형의 탄 수치를 별도로 대조했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a16",
+        "reason": "Cleaver 항목에도 양손 사용 가능이 기재돼 있다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a17",
+        "reason": "하부 칼날과 Heavy Knife 유사 공격 설명에 부합한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a18",
+        "reason": "Chapter 3의 신·구 감염 거점과 게임당 5곳이라는 설명이다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a19",
+        "reason": "신고한 대상의 제재 후 알림 조건이 맞는다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a20",
+        "reason": "제재된 플레이어에게 사망한 경우 환급하며 금액은 추가하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a21",
+        "reason": "유럽·Chapter 3 한정 임시 시험 범위를 보존했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a22",
+        "reason": "임계치 초과 별도 큐와 매칭 실패 시 복귀 조건이 맞는다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a23",
+        "reason": "later in Chapter 3를 추후 계획으로 보존하고 후반이나 개시일을 창작하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a24",
+        "reason": "5단계, 매치 목표와 포인트 획득이라는 진행 설명이 일치한다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a25",
+        "reason": "Stage 1 수치 보상이 맞고 완료 여부는 주장하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a26",
+        "reason": "Stage 2 기본 Lancaster 보상이 맞는다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a27",
+        "reason": "Stage 3 두 보상 수치가 맞는다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a28",
+        "reason": "Stage 4 Cleaver 변형 보상을 기본형과 구별했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a29",
+        "reason": "Stage 5 무작위 전설 스킨 보상이다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a31",
+        "reason": "2주차 Hide and Seek이 Choke Bomb 스킨이라고 명시돼 있다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a32",
+        "reason": "1주차 Leap of Faith가 Stamina Shot 스킨이라고 명시돼 있다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a33",
+        "reason": "Dec 2 표기와 당시 live 안내를 대조했으며 현재 방송이나 정확한 시각으로 확대하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a34",
+        "reason": "2.10 소개를 패치 적용 완료와 구별했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a35",
+        "reason": "이벤트 소개를 개시 확인과 구별했다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "a36",
+        "reason": "Support-a-Streamer 보상 재등장이 명시되며 구매·구독 조건은 추가하지 않았다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r1",
+        "reason": "2.7 opened라는 직접 도입 표현에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r2",
+        "reason": "2.8 launched라는 직접 출시 표현에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r3",
+        "reason": "2.9 brought Blood Testament라는 포함 관계에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r4",
+        "reason": "같은 Chronicle 도전 과제의 Surgeon 보상에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r5",
+        "reason": "Chapter 3 New Weapon 소개이며 실제 해금일과 구별에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r6",
+        "reason": "Chapter 3 New Variant 소개이며 기본형과 구별에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r7",
+        "reason": "A variant of the Lancaster라는 명시적 변형 관계에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r8",
+        "reason": "Heavy Knife와 공격·피해의 직접 비교에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r9",
+        "reason": "이벤트 Stage 2의 Lancaster 보상에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      },
+      {
+        "key": "r10",
+        "reason": "이벤트 Stage 4의 Cleaver 보상에 근거하며 단순 동시 언급으로 만든 관계가 아니다.",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

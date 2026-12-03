@@ -1,0 +1,870 @@
+{
+  "jobId": "job-ecba484ab015b50b3fd12357",
+  "sourceHash": "bf2c1e9177fb1d200f2bb7174c6c4a999badb6249906fc636eacf399e5c17d71",
+  "extraction": {
+    "assertions": [
+      {
+        "applicability": "unknown",
+        "aspect": "시작 예고",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a1",
+        "statement": "Steam 공지 목록은 Carrion's Call의 12월 8일 시작을 예고한다. 해당 공지 본문에 연도와 종료일은 명시되지 않아 정규화한 날짜는 비워 둔다.",
+        "subject": "call",
+        "supersedes": [],
+        "value": "12월 8일"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "예고편 공개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a2",
+        "statement": "Steam 공지는 Carrion's Call 예고편 링크를 안내한다.",
+        "subject": "call",
+        "supersedes": [],
+        "value": "https://youtu.be/hqP3SU73l0U"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2026년 도입 회고",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a3",
+        "statement": "Steam의 2026년 회고는 Update 2.7이 Devil’s Trail을 열었다고 설명한다.",
+        "subject": "u27",
+        "supersedes": [],
+        "value": "Devil’s Trail 개시"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2026년 변경 회고",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a4",
+        "statement": "Steam의 2026년 회고는 Update 2.8의 Road to Hell 출시와 함께 인벤토리 슬롯 개편, 새 Strongholds, 레벨 디자인 개선을 언급한다.",
+        "subject": "u28",
+        "supersedes": [],
+        "value": "인벤토리 슬롯 개편·새 Strongholds·레벨 디자인 개선"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2026년 변경 회고",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a5",
+        "statement": "Steam의 2026년 회고는 Update 2.9가 Blood Testament, 새 보스, 새 산탄총과 밸런스 변경을 가져왔다고 설명한다. 보스와 산탄총의 구체 명칭은 이 문장으로 특정하지 않는다.",
+        "subject": "u29",
+        "supersedes": [],
+        "value": "Blood Testament·새 보스·새 산탄총·밸런스 변경"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "후보 추천 마감 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "If Hunt has earned it, mark us for Labor of Love with the Nominate button above before 30 Nov, 10:00 PT (19:00 CET).",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a6",
+        "statement": "2026년 회고를 포함한 Steam 공지는 Labor of Love 후보 추천을 11월 30일 10:00 PT(19:00 CET) 전까지 하도록 안내한다.",
+        "subject": "award",
+        "supersedes": [],
+        "value": "11월 30일 10:00 PT / 19:00 CET"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "방송 공지 당시 상태",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          },
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a33",
+        "statement": "Steam 공지는 당시 개발자 방송이 진행 중이라며 Twitch 또는 YouTube 시청을 안내한다. 현재 생방송 여부나 패치 적용 시점을 확정하는 정보로 해석하지 않는다.",
+        "subject": "stream",
+        "supersedes": [],
+        "value": "Twitch 또는 YouTube에서 개발자 방송 진행 안내"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "개발자 방송 소개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a34",
+        "statement": "Steam의 개발자 방송 공지는 Update 2.10의 세부 내용을 소개한다고 설명한다. 패치 배포 완료나 적용일을 알리는 문장으로 해석하지 않는다.",
+        "subject": "u210",
+        "supersedes": [],
+        "value": "Update 2.10 세부 내용 안내"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "개발자 방송 소개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "key": "a35",
+        "statement": "Steam의 개발자 방송 공지는 새 이벤트 Carrion’s Call의 세부 내용을 소개한다고 설명한다. 방송 안내를 이벤트 개시 확인으로 해석하지 않는다.",
+        "subject": "call",
+        "supersedes": [],
+        "value": "새 이벤트 Carrion’s Call 소개"
+      },
+      {
+        "key": "sclaim0",
+        "subject": "s0",
+        "aspect": "이용자 의견",
+        "value": "미확인 주장·제안",
+        "statement": "작성자는 목표 지점에서 오래 기다려도 다른 플레이어를 만나지 못하는 경험을 호소한다. 서버 인구나 매칭 상태의 객관적 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "how many times have i been in a lobby that is seemingly empty apart from distant gunshots when im the only one bothering with the objective, even if i wait close to 20 minutes at the ONLY objective on the map nobody ever arrives. why do these kind of games happen so often?..."
+          }
+        ]
+      },
+      {
+        "key": "sclaim1",
+        "subject": "s1",
+        "aspect": "이용자 의견",
+        "value": "미확인 주장·제안",
+        "statement": "작성자는 로그인 후 play를 눌러도 반응이 없다고 보고한다. 전체 이용자에게 발생한 장애로 확장하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "i can log in but nothing happens when i press play ? why ?"
+          }
+        ]
+      },
+      {
+        "key": "sclaim2",
+        "subject": "s2",
+        "aspect": "이용자 의견",
+        "value": "미확인 주장·제안",
+        "statement": "작성자는 Update 2.10에서 반쪽 별 표시가 도입되지만 실제 MMR 값은 바뀌지 않는다고 주장한다. 공식 패치 내용으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "I see lots of complaints about people being stuck in 6* and getting there too quickly. The new 2.10 update will now show half stars but doesn't actually change their actual mmr value, but may affect who you get matched with.\nFor example, I gained 68 mmr in one match by killing 4 players, all of which were 6*.\nThe entirety of 5* elo is 200 mmr points, so I technically climbed 34% of the 5* range in one match.\nOthers have said its quite easy to gain mmr by sitting in bushes and playing passive but have los..."
+          }
+        ]
+      },
+      {
+        "key": "mmr_example",
+        "subject": "s2",
+        "aspect": "작성자 경험 주장",
+        "value": "한 경기 68 MMR 증가 주장",
+        "statement": "작성자는 6성 플레이어 4명을 처치한 경기에서 68 MMR을 얻었다고 주장하며, 이를 자신이 제시한 5성 구간 200점의 34%로 계산한다. 공식 등급 범위나 보편적인 획득량으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "For example, I gained 68 mmr in one match by killing 4 players, all of which were 6*.\nThe entirety of 5* elo is 200 mmr points, so I technically climbed 34% of the 5* range in one match."
+          }
+        ]
+      },
+      {
+        "key": "sclaim3",
+        "subject": "s3",
+        "aspect": "이용자 의견",
+        "value": "미확인 주장·제안",
+        "statement": "작성자는 다음 이벤트의 콘텐츠가 적다며 충전형 소형 활력 주사의 제공 시점에 의문을 제기한다. 이벤트 명칭·추가 기능·일정은 이 의견만으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Correct me if I'm wrong, but all we gonna get is a rechargable small vitality shot? In 1,5 month after the event starts? Nothing before, nothing after? The Blood Testament was pretty damn poor content-wise, but what did make you think that announcing a new event with a cool name just to add absolutely NOTHING is a great idea? I love the game but it is 6 month without any significant gameplay tweaks now. We just gonna play it once a week to collect weekly challenges then ig..."
+          }
+        ]
+      },
+      {
+        "key": "sclaim4",
+        "subject": "s4",
+        "aspect": "이용자 의견",
+        "value": "미확인 주장·제안",
+        "statement": "작성자는 밤을 더 어둡게 하고 몬스터·보스를 더 위험하게 만들자고 제안한다. 적용된 변경이 아니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Your game suffers incredibly from a lack of need to give a damn about how I get to a place or the strategy of it all.\nThe only real threat is the players.\nIts boring. You might as well remove the monsters and put in more players to deal with...\nThe monsters are SO pathetic and easy it is a waste of time and code.\nThe bosses, same problem. They do NOTHING. You can kill a BOSS as quickly as a player basically and with less strategy needed.\nThe nights are too bright. If its not a full moon, we should need t..."
+          }
+        ]
+      },
+      {
+        "key": "sclaim5",
+        "subject": "s5",
+        "aspect": "목록 소개",
+        "value": "가이드 설명",
+        "statement": "작성자는 지도상의 위치를 정리한 가이드가 불완전하며 스크린샷 등을 갱신할 계획이라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Это лично мои изыскания в доступных картах, она точно не полная, периодически буду дополнять (обновлять скриншоты) В основном делаю для себя, чтобы удобно было смотреть. Если Вам интересно то можете добавить себе!"
+          }
+        ]
+      },
+      {
+        "key": "sclaim6",
+        "subject": "s6",
+        "aspect": "목록 소개",
+        "value": "가이드 설명",
+        "statement": "가이드 설명은 경험치 획득을 위한 boons와 beasts를 다룬다고 안내한다. 구체적인 지도 위치나 효율은 이 목록에 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "boons and beasts for xp farm"
+          }
+        ]
+      },
+      {
+        "key": "sclaim7",
+        "subject": "s7",
+        "aspect": "목록 소개",
+        "value": "가이드 설명",
+        "statement": "가이드 설명은 정체기를 겪으며 지도 이동 위주의 플레이로 전환하는 과정에서 얻은 생각을 다룬다고 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "本指南的撰写，来自于陷入瓶颈期而转入跑图猎人的 过程中的一些想法以及灵感思路等等"
+          }
+        ]
+      },
+      {
+        "key": "sclaim8",
+        "subject": "s8",
+        "aspect": "목록 소개",
+        "value": "가이드 설명",
+        "statement": "가이드는 게임 충돌 원인 탐색과 해결에 관한 작성자의 경험을 소개한다. 목록 발췌만으로 해결책의 효과를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "За много лет игры в Hunt: Showdown 1896 я не раз встречал жалобы на вылеты в обсуждениях на русскоязычном сообществе. Причём часто люди просто пытаются исправить проблему наугад, не зная, что именно её вызывает. Решил поделиться собственным опытом и показа"
+          }
+        ]
+      },
+      {
+        "key": "sclaim9",
+        "subject": "s9",
+        "aspect": "목록 소개",
+        "value": "가이드 설명",
+        "statement": "가이드 설명은 Nvidia 제어판의 누락된 이미지 선명도 항목 복원을 다룬다고 안내한다. 절차와 효과는 이 목록에서 검증되지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Comment restaurer la netteté de l'image manquante dans le panneau de configuration Nvidia TOUT LES JEUX !"
+          }
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "evidence": [
+          {
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "events",
+        "key": "call",
+        "kind": "event",
+        "label": "Carrion's Call",
+        "scope": "12월 8일 시작 예고 회차"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-3af9f1d18806b669fd04bcda",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "updates",
+        "key": "u27",
+        "kind": "update",
+        "label": "Update 2.7",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-6632e0c55ac47e436475d379",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "events",
+        "key": "devil",
+        "kind": "topic",
+        "label": "Devil’s Trail",
+        "scope": "2026 · Update 2.7 회고"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-46b0d50b38b6b1d10fad98e3",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "updates",
+        "key": "u28",
+        "kind": "update",
+        "label": "Update 2.8",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-99d096d9ffc7afba0fc6f1e4",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "events",
+        "key": "road",
+        "kind": "event",
+        "label": "Road to Hell",
+        "scope": "2026"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-c646ec21bcfd5ec6873c4491",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "updates",
+        "key": "u29",
+        "kind": "update",
+        "label": "Update 2.9",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-fa0e0cabd8776433c3740a38",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "events",
+        "key": "blood",
+        "kind": "event",
+        "label": "Blood Testament",
+        "scope": "2026"
+      },
+      {
+        "aliases": [
+          "Labor of Love"
+        ],
+        "entityId": "entity-0520b0169c2dc4426037fd7a",
+        "evidence": [
+          {
+            "quote": "Hunters, there’s a fresh contract in the Book, and the target is the Steam Awards.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          },
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "events",
+        "key": "award",
+        "kind": "event",
+        "label": "Steam Awards Labor of Love 후보 추천",
+        "scope": "2026 · Hunt: Showdown 1896"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "evidence": [
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "updates",
+        "key": "u210",
+        "kind": "update",
+        "label": "Update 2.10",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-dca9b6126fa2531f34b01c76",
+        "evidence": [
+          {
+            "quote": "And we’re live! Tune in to our Developer Live Stream as we drop all the details on Update 2.10 and our newest Event, Carrion’s Call. Join us now on Twitch or YouTube and see what’s in store for Hunt!",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "group": "sources",
+        "key": "stream",
+        "kind": "topic",
+        "label": "Dev Stream Live Now",
+        "scope": "Steam 공지 목록 · Update 2.10 및 Carrion’s Call 개발자 방송 · 날짜 미상"
+      },
+      {
+        "key": "s0",
+        "label": "people not playing the game",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "Steam 공개 토론 · itagamineko · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "people not playing the game"
+          }
+        ]
+      },
+      {
+        "key": "s1",
+        "label": "cant play ?",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "Steam 공개 토론 · Monkey · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "cant play ?"
+          }
+        ]
+      },
+      {
+        "key": "s2",
+        "label": "Is gaining MMR too easy for most players?",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "Steam 공개 토론 · [TACTICAL] 2775 and Falling · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Is gaining MMR too easy for most players?"
+          }
+        ]
+      },
+      {
+        "key": "s3",
+        "label": "So the next event is vanilla + battle pass?",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "Steam 공개 토론 · собиратель пыльцы · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "So the next event is vanilla + battle pass?"
+          }
+        ]
+      },
+      {
+        "key": "s4",
+        "label": "Suggestion: Darken the game and make monsters/bosses actually dangerous",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "Steam 공개 토론 · Ulfhedinn · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Suggestion: Darken the game and make monsters/bosses actually dangerous"
+          }
+        ]
+      },
+      {
+        "key": "s5",
+        "label": "Места на картах // Верстаки, Кассы, Вышки, Жуки //",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 가이드 · Bebobot · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Места на картах // Верстаки, Кассы, Вышки, Жуки //"
+          }
+        ]
+      },
+      {
+        "key": "s6",
+        "label": "PVE-hunt objective maps",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 가이드 · Tryhard · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "PVE-hunt objective maps"
+          }
+        ]
+      },
+      {
+        "key": "s7",
+        "label": "来自[TC]的猎杀骨灰指南",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 가이드 · Treasure[TC] · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "来自[TC]的猎杀骨灰指南"
+          }
+        ]
+      },
+      {
+        "key": "s8",
+        "label": "Советы по поиску и устранению причин вылетов в Hunt: Showdown 1896",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 가이드 · Maestro · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Советы по поиску и устранению причин вылетов в Hunt: Showdown 1896"
+          }
+        ]
+      },
+      {
+        "key": "s9",
+        "label": "Restaurer la netteté d'image manquante dans le panneau Nvidia pour tous vos jeux",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 가이드 · Nilaw ヅ · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Restaurer la netteté d'image manquante dans le panneau Nvidia pour tous vos jeux"
+          }
+        ]
+      },
+      {
+        "key": "m0",
+        "label": "ET KAFASI | Hunt: Showdown 1896",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 영상 · Endemik Kedi · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "ET KAFASI | Hunt: Showdown 1896\nEndemik Kedi"
+          }
+        ]
+      },
+      {
+        "key": "m1",
+        "label": "Hunt Showdown - Loneliness",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 영상 · aid · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Hunt Showdown - Loneliness\naid"
+          }
+        ]
+      },
+      {
+        "key": "m2",
+        "label": "O jogador problemático",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 영상 · Mario · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "O jogador problemático\nMario"
+          }
+        ]
+      },
+      {
+        "key": "m3",
+        "label": "hunt showdown, but every time im getting nervous i have explosive diahrrea",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 영상 · nico - nicotine ! ! ! · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "hunt showdown, but every time im getting nervous i have explosive diahrrea\nnico - nicotine ! ! !"
+          }
+        ]
+      },
+      {
+        "key": "m4",
+        "label": "убийца нафиг",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 영상 · kovchup · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "убийца нафиг\nkovchup"
+          }
+        ]
+      },
+      {
+        "key": "m5",
+        "label": "Carrion's Call | Event",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 아트워크 · O Justificador .tv · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Carrion's Call | Event\nO Justificador .tv"
+          }
+        ]
+      },
+      {
+        "key": "m6",
+        "label": "Father Cain",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 아트워크 · iKaZz ღ · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Father Cain\niKaZz ღ"
+          }
+        ]
+      },
+      {
+        "key": "m7",
+        "label": "Welcome to Hunt: Showdown 1896",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공개 아트워크 · HanAe · 목록 발췌 · 날짜 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5",
+            "quote": "Welcome to Hunt: Showdown 1896\nHanAe"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "from": "devil",
+        "key": "r1",
+        "statement": "2026년 회고는 Devil’s Trail이 Update 2.7에서 개시됐다고 설명한다.",
+        "to": "u27",
+        "type": "introduced_in"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "from": "road",
+        "key": "r2",
+        "statement": "2026년 회고는 Road to Hell이 Update 2.8에서 출시됐다고 설명한다.",
+        "to": "u28",
+        "type": "introduced_in"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes.",
+            "sourceId": "source-cba1264c1f0bd602dfa60ce5"
+          }
+        ],
+        "from": "blood",
+        "key": "r3",
+        "statement": "2026년 회고는 Blood Testament가 Update 2.9에 포함됐다고 설명한다.",
+        "to": "u29",
+        "type": "introduced_in"
+      }
+    ]
+  }
+}
