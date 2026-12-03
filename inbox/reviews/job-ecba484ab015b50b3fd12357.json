@@ -1,0 +1,368 @@
+{
+  "jobId": "job-ecba484ab015b50b3fd12357",
+  "sourceHash": "bf2c1e9177fb1d200f2bb7174c6c4a999badb6249906fc636eacf399e5c17d71",
+  "reviewedExtractionHash": "b46f177261f83ab4da05f24698a7ba694b23adcbe58c5f3df3688fa0aee29fb0",
+  "review": {
+    "decisions": [
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 본문의 December 8th를 시작 예고로만 옮겼으며 본문에 없는 연도·종료일과 실제 시작 확인을 추가하지 않았다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 본문이 동일 예고편 URL을 직접 안내한다. 현재 이벤트 상태와 무관한 과거 안내다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. opened Devil’s Trail이라는 명시적 문장이 2026년 회고 설명을 뒷받침한다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 2.8 문장의 Road to Hell 출시, 슬롯 개편, 새 Strongholds, 레벨 개선을 그대로 구분했다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 2.9 문장의 이벤트·보스·산탄총·밸런스 변경을 옮겼고 이름 없는 보스와 무기 명칭은 추정하지 않았다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 같은 2026 회고 공지의 추천 마감 시각을 보존했다. 현재 추천 가능 또는 이벤트 적용일로 바꾸지 않았다."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. we’re live와 Twitch/YouTube 안내를 공지 당시 상태로 제한했다. 현재 생방송 또는 배포 완료라는 주장이 아니다."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. drop all the details on Update 2.10은 방송 소개를 의미하며 추출도 패치 적용 확인과 구분한다."
+      },
+      {
+        "key": "a35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. newest Event, Carrion’s Call을 방송 소개로 옮겼다. 실제 이벤트 개시를 확정하지 않았다."
+      },
+      {
+        "key": "sclaim0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 목표에서 기다려도 참가자를 만나지 못했다는 작성자 호소만 기록하며 인구 통계나 서버 상태로 일반화하지 않는다."
+      },
+      {
+        "key": "sclaim1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 로그인 후 play 무반응이라는 개인 보고를 미확인으로 유지한다. 전체 장애라고 단정하지 않는다."
+      },
+      {
+        "key": "sclaim2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 반쪽 별 표시와 실제 MMR 값에 관한 작성자의 주장을 미확인으로 남긴다. 공식 패치 근거로 승격하지 않았다."
+      },
+      {
+        "key": "mmr_example",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 작성자의 68점·4명·6성·200점·34% 예시를 주장으로 보존하며 실제 등급 범위를 검증했다고 하지 않는다."
+      },
+      {
+        "key": "sclaim3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 다음 이벤트 콘텐츠 및 주사 제공 시점에 대한 의문·불만을 기록한다. 이 발췌로 이벤트 명칭이나 일정은 확정하지 않았다."
+      },
+      {
+        "key": "sclaim4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 제목과 본문이 밤 밝기와 몬스터 위험도에 대한 제안임을 명시한다. 적용 변경으로 오인하지 않는다."
+      },
+      {
+        "key": "sclaim5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 러시아어 설명의 불완전한 조사와 향후 스크린샷 갱신 계획을 옮겼으며 완성된 지도라고 하지 않는다."
+      },
+      {
+        "key": "sclaim6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. boons and beasts for xp farm이라는 소개 수준을 유지하고 구체 좌표나 효율을 만들지 않았다."
+      },
+      {
+        "key": "sclaim7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 중국어 설명의 정체기 이후 지도 이동 플레이로 전환하는 생각을 소개한 것으로, 공략 효과를 확정하지 않았다."
+      },
+      {
+        "key": "sclaim8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 충돌 원인 탐색에 대한 작성자 경험이라는 가이드 소개를 유지한다. 해결 효과를 검증했다고 하지 않는다."
+      },
+      {
+        "key": "sclaim9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. Nvidia 선명도 항목 복원이라는 가이드 주제만 소개하고 절차·효과는 확인되지 않은 것으로 구별했다."
+      },
+      {
+        "key": "call",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 12월 8일 시작 예고의 Carrion's Call이며 다른 회차나 동명 작품과 구분된다. 연도·종료일·현재 진행을 덧붙이지 않았다."
+      },
+      {
+        "key": "u27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 2026년 회고가 명시한 Update 2.7 버전과 기존 동일 버전 ID가 일치한다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. Update 2.7 회고의 Devil’s Trail 명칭으로 범위를 제한했다."
+      },
+      {
+        "key": "u28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 인벤토리 개편 등과 함께 명시된 Update 2.8 버전의 동일성이 맞다."
+      },
+      {
+        "key": "road",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 2026년 회고의 Road to Hell 출시 문맥이며 다른 회차를 합치지 않았다."
+      },
+      {
+        "key": "u29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 회고에 명시된 Update 2.9 버전과 기존 ID가 일치한다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 2026년 회고의 Blood Testament로 범위를 제한한다."
+      },
+      {
+        "key": "award",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 같은 공지의 Steam Awards, 2026 회고 및 Labor of Love 추천 문장이 이 후보 추천과 별칭을 뒷받침한다."
+      },
+      {
+        "key": "u210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 방송에서 소개할 Update 2.10 버전으로 식별되며 배포 완료를 주장하지 않는다."
+      },
+      {
+        "key": "stream",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. Dev Stream Live Now 제목과 본문이 동일 방송 안내를 가리킨다. 현재 방송 상태로 확장하지 않았다."
+      },
+      {
+        "key": "s0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「people not playing the game」 제목·작성자·자료 종류를 대조했다. Steam 공개 토론 · itagamineko · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「cant play ?」 제목·작성자·자료 종류를 대조했다. Steam 공개 토론 · Monkey · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Is gaining MMR too easy for most players?」 제목·작성자·자료 종류를 대조했다. Steam 공개 토론 · [TACTICAL] 2775 and Falling · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「So the next event is vanilla + battle pass?」 제목·작성자·자료 종류를 대조했다. Steam 공개 토론 · собиратель пыльцы · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Suggestion: Darken the game and make monsters/bosses actually dangerous」 제목·작성자·자료 종류를 대조했다. Steam 공개 토론 · Ulfhedinn · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Места на картах // Верстаки, Кассы, Вышки, Жуки //」 제목·작성자·자료 종류를 대조했다. Steam 공개 가이드 · Bebobot · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「PVE-hunt objective maps」 제목·작성자·자료 종류를 대조했다. Steam 공개 가이드 · Tryhard · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「来自[TC]的猎杀骨灰指南」 제목·작성자·자료 종류를 대조했다. Steam 공개 가이드 · Treasure[TC] · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Советы по поиску и устранению причин вылетов в Hunt: Showdown 1896」 제목·작성자·자료 종류를 대조했다. Steam 공개 가이드 · Maestro · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "s9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Restaurer la netteté d'image manquante dans le panneau Nvidia pour tous vos jeux」 제목·작성자·자료 종류를 대조했다. Steam 공개 가이드 · Nilaw ヅ · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「ET KAFASI | Hunt: Showdown 1896」 제목·작성자·자료 종류를 대조했다. Steam 공개 영상 · Endemik Kedi · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Hunt Showdown - Loneliness」 제목·작성자·자료 종류를 대조했다. Steam 공개 영상 · aid · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「O jogador problemático」 제목·작성자·자료 종류를 대조했다. Steam 공개 영상 · Mario · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「hunt showdown, but every time im getting nervous i have explosive diahrrea」 제목·작성자·자료 종류를 대조했다. Steam 공개 영상 · nico - nicotine ! ! ! · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「убийца нафиг」 제목·작성자·자료 종류를 대조했다. Steam 공개 영상 · kovchup · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Carrion's Call | Event」 제목·작성자·자료 종류를 대조했다. Steam 공개 아트워크 · O Justificador .tv · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Father Cain」 제목·작성자·자료 종류를 대조했다. Steam 공개 아트워크 · iKaZz ღ · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "m7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. 원문 목록의 「Welcome to Hunt: Showdown 1896」 제목·작성자·자료 종류를 대조했다. Steam 공개 아트워크 · HanAe · 목록 발췌 · 날짜 미상 범위를 유지하고 게임 내 대상이나 다른 작성자의 동명 자료와 합치지 않는다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. opened라는 동사가 Devil’s Trail과 Update 2.7 사이 개시 관계를 직접 뒷받침한다. 단순 동시 언급이 아니다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. launched라는 동사가 Road to Hell과 Update 2.8 사이 출시 관계를 직접 뒷받침한다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 의미·동일성·시점 대조이며 독립 사실 확인은 아니다. brought라는 동사가 Blood Testament와 Update 2.9 사이 도입 관계를 직접 뒷받침한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
