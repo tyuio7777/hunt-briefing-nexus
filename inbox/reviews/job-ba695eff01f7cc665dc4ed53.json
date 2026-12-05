@@ -1,0 +1,46 @@
+{
+  "jobId": "job-ba695eff01f7cc665dc4ed53",
+  "sourceHash": "f8eb08946ab2c9e56df07955b6ac0b4073e3d1748d29b30559e56440829a6fca",
+  "reviewedExtractionHash": "f6d6058474045f756ba1a1973e8e2379a7eef068538db5453b6e4538cde27134",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빨간약 한사발 드링킹 했다: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mmr: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "cover",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "cover: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "style",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "style: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "cheat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "cheat: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

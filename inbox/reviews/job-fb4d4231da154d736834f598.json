@@ -1,0 +1,74 @@
+{
+  "jobId": "job-fb4d4231da154d736834f598",
+  "sourceHash": "02b77f7607ba68211e2c58e8698a3b7f34c30d3b425d676f3ecdf98db4151858",
+  "reviewedExtractionHash": "61fbf78cc1e559cc84780a41448504ee6a92126b45155c0bb6e43309435aa662",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "index",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Index: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "service",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "service: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      },
+      {
+        "key": "progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "progress: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      },
+      {
+        "key": "stage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "stage: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      },
+      {
+        "key": "remaining",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "remaining: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      },
+      {
+        "key": "index-purpose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "index-purpose: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      },
+      {
+        "key": "features",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "features: 수집 화면의 표시와 문맥에 부합한다. 절대 관측일·현재 수치·완료일을 추가하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

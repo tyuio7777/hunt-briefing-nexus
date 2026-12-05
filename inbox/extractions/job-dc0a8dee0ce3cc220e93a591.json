@@ -1,0 +1,291 @@
+{
+  "jobId": "job-dc0a8dee0ce3cc220e93a591",
+  "sourceHash": "8418f8e5a4aa2262fff14a8c3f3e66c9d7c045b422e8e6b0428706d1c911f89e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "roster",
+        "label": "The Bayou Roster",
+        "kind": "system",
+        "group": "sources",
+        "scope": "",
+        "entityId": "entity-d26e9e7ab2c59e7f90b9ea7d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunt: Showdown 1896 stats tracker The Bayou Roster"
+          }
+        ]
+      },
+      {
+        "key": "season",
+        "label": "Blood Testament 시즌 통계",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Bayou Ledger 공개 시즌 통계 페이지 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Blood Testament Season Stats - Hunt: Showdown 1896"
+          }
+        ]
+      },
+      {
+        "key": "reap",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "group": "events",
+        "scope": "Bayou Ledger 수집 화면 · Stage 5 회차 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Reap the Harvest Stage 5 of 5"
+          }
+        ]
+      },
+      {
+        "key": "index",
+        "label": "The Bayou Index",
+        "kind": "system",
+        "group": "sources",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ]
+      },
+      {
+        "key": "contractor",
+        "label": "Contractor",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Bayou Roster 후원 기능 소개",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      },
+      {
+        "key": "banisher",
+        "label": "Banisher",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Bayou Roster 후원 기능 소개",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "stats",
+        "subject": "season",
+        "aspect": "page_description",
+        "value": "Blood Testament 시즌 통계 페이지이며 기간 KDA와 Global KDA, 킬·사망·도움·현상금 항목을 표시한다.",
+        "statement": "Blood Testament 시즌 통계 페이지이며 기간 KDA와 Global KDA, 킬·사망·도움·현상금 항목을 표시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "KDA #HunterKills ↕Deaths ↕Assists ↕KDA Period (Global) ↓Bounty ↕Updated"
+          }
+        ]
+      },
+      {
+        "key": "service",
+        "subject": "roster",
+        "aspect": "site_description",
+        "value": "Hunt: Showdown 1896 순위표와 플레이어 통계를 제공하는 사이트로 소개된다.",
+        "statement": "Hunt: Showdown 1896 순위표와 플레이어 통계를 제공하는 사이트로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Leaderboard and player stats for Hunt: Showdown 1896 56802 souls"
+          }
+        ]
+      },
+      {
+        "key": "progress",
+        "subject": "reap",
+        "aspect": "progress_observation",
+        "value": "수집 화면은 Stage 5 of 5와 482,822,458 / 500,000,000점·97%를 표시한다. 현재 수치나 완료 기록으로 해석하지 않는다.",
+        "statement": "수집 화면은 Stage 5 of 5와 482,822,458 / 500,000,000점·97%를 표시한다. 현재 수치나 완료 기록으로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Reap the Harvest Stage 5 of 5\n50M125M225M350M500M\n482,822,458 / 500,000,000 +32.1M/day 97%"
+          }
+        ]
+      },
+      {
+        "key": "remaining",
+        "subject": "reap",
+        "aspect": "relative_time_observation",
+        "value": "수집 화면에 46시간 남았다고 표시되지만 절대 기준 시각이 없어 종료일로 환산하지 않는다.",
+        "statement": "수집 화면에 46시간 남았다고 표시되지만 절대 기준 시각이 없어 종료일로 환산하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Community Event 46 hours left"
+          }
+        ]
+      },
+      {
+        "key": "rate",
+        "subject": "reap",
+        "aspect": "progress_rate_observation",
+        "value": "수집 화면에 +32.1M/day 증가율이 표시된다. 공식 수치나 향후 달성 시점으로 확정하지 않는다.",
+        "statement": "수집 화면에 +32.1M/day 증가율이 표시된다. 공식 수치나 향후 달성 시점으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "482,822,458 / 500,000,000 +32.1M/day 97%"
+          }
+        ]
+      },
+      {
+        "key": "index-description",
+        "subject": "index",
+        "aspect": "site_description",
+        "value": "뉴스 목록은 The Bayou Index를 Hunt: Showdown 1896 지식 베이스로 소개한다.",
+        "statement": "뉴스 목록은 The Bayou Index를 Hunt: Showdown 1896 지식 베이스로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ]
+      },
+      {
+        "key": "sharing",
+        "subject": "roster",
+        "aspect": "site_feature_report",
+        "value": "뉴스 발췌는 도전과제와 유료 후원자의 팀원 대상 혜택 공유를 소개한다.",
+        "statement": "뉴스 발췌는 도전과제와 유료 후원자의 팀원 대상 혜택 공유를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      },
+      {
+        "key": "company",
+        "subject": "contractor",
+        "aspect": "site_feature_report",
+        "value": "뉴스 발췌에서 Contractor는 dossier에 Company 탭을 추가한다고 설명한다.",
+        "statement": "뉴스 발췌에서 Contractor는 dossier에 Company 탭을 추가한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      },
+      {
+        "key": "overlays",
+        "subject": "banisher",
+        "aspect": "site_feature_report",
+        "value": "뉴스 발췌에서 Banisher는 최대 5개 오버레이와 15종 아트 스타일을 제공한다고 설명한다.",
+        "statement": "뉴스 발췌에서 Banisher는 최대 5개 오버레이와 15종 아트 스타일을 제공한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      },
+      {
+        "key": "languages",
+        "subject": "roster",
+        "aspect": "site_feature_report",
+        "value": "뉴스 발췌는 두 사이트가 포르투갈어와 이탈리아어를 지원한다고 설명한다.",
+        "statement": "뉴스 발췌는 두 사이트가 포르투갈어와 이탈리아어를 지원한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-305923d2e07a6a23eef9b256",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

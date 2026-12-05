@@ -1,0 +1,46 @@
+{
+  "jobId": "job-214321ca14cfb818f22267ff",
+  "sourceHash": "9443f51a9866b19a932b1e524337eca5811e5500b30ebdf36ddf1b295ccb088a",
+  "reviewedExtractionHash": "b03bcefdf4e4c7bcd9ba7761c8d1bd964cf61060fe28c80511b6bb92f071d712",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "랭케스터 도저히 못쓸정도: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "capacity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "capacity: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "reload",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reload: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "alternative",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "alternative: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "cleaver",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "본문은 클리브의 칼날을 기대하며 써보려 했다는 맥락이지만, 후보의 '보상' 및 '사용해 봤다'라는 단정은 인용보다 강해 보류한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

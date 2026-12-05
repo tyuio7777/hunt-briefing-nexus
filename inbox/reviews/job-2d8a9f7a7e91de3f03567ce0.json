@@ -1,0 +1,53 @@
+{
+  "jobId": "job-2d8a9f7a7e91de3f03567ce0",
+  "sourceHash": "7e8bfae6ccc8a93e65b04ec028eff6484459b4dd681dc736f956970a5ad70b5f",
+  "reviewedExtractionHash": "decdc42d5e9bb051742cca64590f8d8102c70ced8f687248ca9c25551f321d0f",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "렝커스터만의 특장점은 뭐가 있을거 같음?: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "aim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "aim: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "rate",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rate: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "reload",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reload: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "capacity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "capacity: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      },
+      {
+        "key": "ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ammo: 게시물 본문에 해당 체감·평가가 서술되어 있다. 당시 개인 의견으로만 인정하며 공식 성능이나 치팅 사실을 확정하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

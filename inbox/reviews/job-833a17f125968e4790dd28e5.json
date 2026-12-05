@@ -1,0 +1,361 @@
+{
+  "jobId": "job-833a17f125968e4790dd28e5",
+  "sourceHash": "f98eb84c5226c202f3615d6ca4d51bbc8a65eea424c9e4da2d376a881c1ab37b",
+  "reviewedExtractionHash": "16e66763d28fe1c83d8985584944f9aeafb1cd79a462cfa51be1820312d318b2",
+  "review": {
+    "decisions": [
+      {
+        "key": "stream",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dev Stream Live Now: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "carrion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "award",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Labor of Love 후보 추천: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "maintenance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "긴급 백엔드 점검: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "As the Crow Carves: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "surgeon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Plague Surgeon: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "infested",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweaver Infested Compounds: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "fair",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fair Play Follow Up: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "ping",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "High ping queue: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "drops2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Twitch Drops Week 2: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "hide",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hide and Seek: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "drops1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Twitch Drops Week 1: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Leap of Faith: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "u27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.7: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "u28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.8: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "u29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.9: 원문에서 명칭과 범위를 확인했다. 게시물·스킨·무기 변형·행사 회차를 서로 합치지 않았다."
+      },
+      {
+        "key": "stream-live",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "stream-live: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "carrion-start",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "carrion-start: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "award-deadline",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "award-deadline: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "maintenance-cause",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "maintenance-cause: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "maintenance-impact",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "maintenance-impact: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "maintenance-progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "maintenance-progress: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "crow-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "crow-story: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "surgeon-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "surgeon-reward: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "lancaster-design",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "lancaster-design: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "cleaver-design",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "cleaver-design: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "infested-count",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "infested-count: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "fair-notify",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "fair-notify: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "fair-refund",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "fair-refund: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "ping-test",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ping-test: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "ping-fallback",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ping-fallback: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-preview: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-1: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-2: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-3: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-4: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "reap-5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "reap-5: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "drops2-rewards",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "drops2-rewards: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "hide-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "hide-skin: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "leap-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "leap-skin: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "drops1-rewards",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "drops1-rewards: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "lancaster-ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "lancaster-ammo: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "cleaver-ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "cleaver-ammo: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "u27-history",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "u27-history: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "u28-history",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "u28-history: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      },
+      {
+        "key": "u29-history",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "u29-history: 해당 공지 단락의 설명과 일치한다. 도입 회고·예고·당시 안내로 한정하며 현재 적용 또는 독립 사실 확인으로 해석하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
