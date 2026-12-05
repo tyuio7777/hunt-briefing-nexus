@@ -1,0 +1,121 @@
+{
+  "jobId": "job-2d8a9f7a7e91de3f03567ce0",
+  "sourceHash": "7e8bfae6ccc8a93e65b04ec028eff6484459b4dd681dc736f956970a5ad70b5f",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "렝커스터만의 특장점은 뭐가 있을거 같음?",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 58111",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "[잡담] 렝커스터만의 특장점은 뭐가 있을거 같음?모바일에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "aim",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 랭커스터 정조준이 더 낫게 느껴지지만 개인차가 있다고 말한다.",
+        "statement": "글쓴이는 랭커스터 정조준이 더 낫게 느껴지지만 개인차가 있다고 말한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "정조준은 차라리 랭커스터가 더 나은감이 있긴 한데 이건 사바사고."
+          }
+        ]
+      },
+      {
+        "key": "rate",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 발사 딜레이 0.11초 차이를 크게 체감하지 못했다고 한다. 공식 수치로 확정하지 않는다.",
+        "statement": "글쓴이는 발사 딜레이 0.11초 차이를 크게 체감하지 못했다고 한다. 공식 수치로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "발사 속도는 나로선 딜레이 0.11초 차이가 크게 체감되진 않았고."
+          }
+        ]
+      },
+      {
+        "key": "reload",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 남은 탄도 버리는 랭커스터보다 발사한 탄만 교체하는 스핏의 재장전을 선호한다고 설명한다.",
+        "statement": "글쓴이는 남은 탄도 버리는 랭커스터보다 발사한 탄만 교체하는 스핏의 재장전을 선호한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "가격도 거기서 거기인데다 장전 방식은 오히려 잔탄이 남든가 말든가 쿨하게 다 버리는 랭커스터 보단 잔탄 있으면 쏜 것만 교체하는 스핏이 더 낫고."
+          }
+        ]
+      },
+      {
+        "key": "capacity",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 일반 리볼버보다 2발 적은 장탄수 때문에 빗맞힐 때 부담을 더 빨리 느낀다고 평가한다.",
+        "statement": "글쓴이는 일반 리볼버보다 2발 적은 장탄수 때문에 빗맞힐 때 부담을 더 빨리 느낀다고 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "특히 랭커스터 장탄수가 일반적인 리볼버 보다 2발이나 부족하다는게 큰 열세인듯. 심적인 면에서 그냥 리볼버는 4발쯤 남는 정도까진 괜찮은데 랭커스터는 1발 빗나갈 때마다 ㅈ돼가고있다는 압박이 훨씬 빨리 옴."
+          }
+        ]
+      },
+      {
+        "key": "ammo",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 고속탄 보조 탄약 용도로 쓸 때 스핏과 랭커스터의 탄약량이 같다고 주장한다. 공식 제원 확인이 아니다.",
+        "statement": "글쓴이는 고속탄 보조 탄약 용도로 쓸 때 스핏과 랭커스터의 탄약량이 같다고 주장한다. 공식 제원 확인이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b8847d1e1d48b7d8245dcda6",
+            "quote": "고속탄 탄통으로 쓸때 탄약도 스핏이나 랭커스터나 양이 똑같고"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

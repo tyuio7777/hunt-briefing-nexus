@@ -1,0 +1,102 @@
+{
+  "jobId": "job-ba695eff01f7cc665dc4ed53",
+  "sourceHash": "f8eb08946ab2c9e56df07955b6ac0b4073e3d1748d29b30559e56440829a6fca",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "빨간약 한사발 드링킹 했다",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 57908",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-51005b13a6bb6282f06b7501",
+            "quote": "[잡담] 빨간약 한사발 드링킹 했다앱에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "mmr",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 높은 MMR의 6성 두 명과 함께 플레이하며 자신의 킬 성적이 낮아졌다고 회고한다. 일반적인 매칭 성능 수치가 아니다.",
+        "statement": "글쓴이는 높은 MMR의 6성 두 명과 함께 플레이하며 자신의 킬 성적이 낮아졌다고 회고한다. 일반적인 매칭 성능 수치가 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-51005b13a6bb6282f06b7501",
+            "quote": "기회가 닿아서 mmr매우 높아 보이는 6성 두명이랑 했는데 매판 0킬, 0킬, 0킬, 1킬, 0킬, 0킬, 2킬, 0킬, 0킬 성적이 지구 내핵 뚫고 내려감"
+          }
+        ]
+      },
+      {
+        "key": "cover",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 불리한 포지셔닝과 엄폐 활용 부족을 자각했다고 평가한다.",
+        "statement": "글쓴이는 불리한 포지셔닝과 엄폐 활용 부족을 자각했다고 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-51005b13a6bb6282f06b7501",
+            "quote": "계속 개돌하다가 죽으면 플레이도 어느새 나도 모르게 소극적이게 되고, 안좋은 포지셔닝이 지금껏 퍼니쉬 당하지 않았을 뿐이지 기본적으로 엄폐 끼는 능력 자체가 부족했구나 싶음"
+          }
+        ]
+      },
+      {
+        "key": "style",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 상대의 사격뿐 아니라 운영과 교전 방식 차이를 체감했다고 서술한다.",
+        "statement": "글쓴이는 상대의 사격뿐 아니라 운영과 교전 방식 차이를 체감했다고 서술한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-51005b13a6bb6282f06b7501",
+            "quote": "상대가 물론 잘 쏘는 것도 맞는데, 그보다 운영이나 딜교 방식이 너무 비열해짐"
+          }
+        ]
+      },
+      {
+        "key": "cheat",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 몇 판 중 두 번 치터를 만났다고 주장한다. 검증되지 않은 개인 경험이다.",
+        "statement": "글쓴이는 몇 판 중 두 번 치터를 만났다고 주장한다. 검증되지 않은 개인 경험이다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-51005b13a6bb6282f06b7501",
+            "quote": "적들은 항상 엄폐물 뒤에서 야비하게 쏘고, 비틀 ㅈㄴ 날리고, 심지어 핵도 몇 판 안했는데 두번이나 만나고"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

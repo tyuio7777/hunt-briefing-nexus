@@ -1,0 +1,102 @@
+{
+  "jobId": "job-214321ca14cfb818f22267ff",
+  "sourceHash": "9443f51a9866b19a932b1e524337eca5811e5500b30ebdf36ddf1b295ccb088a",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "랭케스터 도저히 못쓸정도",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 58107",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-4399b81519a97c36648275c4",
+            "quote": "[잡담] 랭케스터 도저히 못쓸정도"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "capacity",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 단독 4발·쌍수 8발의 장탄수가 애매하다고 평가한다. 공식 제원 검증이 아니다.",
+        "statement": "글쓴이는 단독 4발·쌍수 8발의 장탄수가 애매하다고 평가한다. 공식 제원 검증이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-4399b81519a97c36648275c4",
+            "quote": "장탄수가 싱글4 페어8인게 굉장히 애매함"
+          }
+        ]
+      },
+      {
+        "key": "reload",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 탄창을 비운 뒤 재장전이 느린 점을 불편해한다.",
+        "statement": "글쓴이는 탄창을 비운 뒤 재장전이 느린 점을 불편해한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-4399b81519a97c36648275c4",
+            "quote": "탄창 다 비우면 장전이 느린것도 걸리고 이거 쓰느니"
+          }
+        ]
+      },
+      {
+        "key": "alternative",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 단독 운용에는 스핏파이어, 쌍수에는 FMJ 체인피스톨을 대안으로 선호한다.",
+        "statement": "글쓴이는 단독 운용에는 스핏파이어, 쌍수에는 FMJ 체인피스톨을 대안으로 선호한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-4399b81519a97c36648275c4",
+            "quote": "싱글로 쓸거면 스핏파이어, 페어로 쓸거면 fmj끼고 체인피스톨 난사\n하는게 더 좋겠다는 결론"
+          }
+        ]
+      },
+      {
+        "key": "cleaver",
+        "subject": "post",
+        "aspect": "user_opinion",
+        "value": "글쓴이는 다음 클리브 보상을 기대하며 사용해 봤다고 설명한다. 해금 완료나 현재 이용 가능성을 증명하지 않는다.",
+        "statement": "글쓴이는 다음 클리브 보상을 기대하며 사용해 봤다고 설명한다. 해금 완료나 현재 이용 가능성을 증명하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-4399b81519a97c36648275c4",
+            "quote": "이거 다음이 클리브인데...최초로 단검이 아니라 대검을 준다고해서"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

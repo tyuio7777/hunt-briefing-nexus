@@ -1,0 +1,991 @@
+{
+  "jobId": "job-a51fa1ced62319290d68ccf4",
+  "sourceHash": "ca4ac4807478229ba9c547aa7221b4f7706531bca0208458ddc43c6c0f134cc1",
+  "reviewedExtractionHash": "8a007f45edcc1261744e66185ac732842c0a95cf3f884f90d11e4fe8ee74521b",
+  "review": {
+    "decisions": [
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "carbine",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Carbine: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Avtomat: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "bayonet",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayonet: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "map",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragments: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "supply",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Supply Points: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "loot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "사망 Hunter 루팅: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Packmule: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "MMR 별 표시: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "ping",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "High-ping queue: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "fair",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fair Play 보상: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "metelitsa",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Metelitsa: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "fury",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Metelitsa Fury: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "frost",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Metelitsa Frost: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "maiden",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Maiden’s Embrace: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "coal",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Coal Bearer’s crate: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Syringe: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "front",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Frontiersman: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "moon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Traitorous Moon: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "altar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "On the Altar of Entrails: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "mantic",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Mantic: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Thicker Than Water: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "deus",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Deus Sanguinis: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "circus",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Murder Circus: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "act",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Third Act: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "veg",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Vegvisir: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "bloodmoon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Moon: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "vulture",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Vulture: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "nelly",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Outlaw Nelly: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "quick",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Quick Draw: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "pearl-character",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "lawles",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Lawles Noon: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "prosper",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Prosper: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "mallard",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Mallard: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "cold",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Out in the Cold: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "frosty",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Frosty Reception: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "sentry",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Scavengers Sentry: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "tar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Tar and Feather: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "silent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Silent Scrutiny: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "stocking",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Krampus stockings: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "ursa",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "원문은 Ursa Mortis의 재등장만 명시한다. monster 분류를 이 원문만으로 확인할 수 없어 보류한다."
+      },
+      {
+        "key": "striker",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "High Striker: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "teller",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fortune Teller: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "music",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Port Sulphur Band 4곡 발매: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "lemat-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "balance_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "carbine-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "balance_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "avtomat-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "price_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "nitro-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "price_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "bayonet-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "knife-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "heavy-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "map-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanic_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "supply-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "spawn_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanic_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "pack-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "loot_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mmr-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "display_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "ping-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "test_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "fair-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "eligibility_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "name_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "pearl-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "release_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "metelitsa-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "lore_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "fury-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "bundle_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "frost-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "bundle_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "maiden-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "availability_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "coal-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanic_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "winter-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "start_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "blood-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "introduction_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "front-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "interaction_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "moon-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "chronicle_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "altar-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "release_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mantic-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "release_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "water-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "schedule_pending: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "deus-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "circus-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "act-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "event_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "veg-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "bloodmoon-a",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "lemat-shell",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "shotgun_ammo_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "lemat-slug",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "slug_ammo_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "nitro-range",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "damage_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "nitro-ai",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "monster_damage_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "supply-ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ammo_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "fixes",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "fixes_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "voices_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-kit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "charge_transfer_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-fire",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "consumable_transfer_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-priority",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "priority_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-exclude",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "exclusions_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-money",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "fallback_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mmr-low",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "brackets_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mmr-mid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "brackets_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mmr-high",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "brackets_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mmr-stable",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rating_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "ping-west",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "expansion_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "ping-party",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "calculation_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "bans",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ban_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "notices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "notice_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-invite",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "invite_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-pools",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "platform_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-later",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "ideas: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-block",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "lobby_report: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "winter-rewards",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rewards_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "blood-charge",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "charges_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "blood-time",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "application_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "blood-refill",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "refill_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "deus-sight",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "sight_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "anniversary",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "방송 Q&A 또는 향후 방송에 대한 설명은 있지만 후보 subject인 Carrion’s Call/Update 2.10 자체의 속성으로 귀속할 근거는 부족하다."
+      },
+      {
+        "key": "glint",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "방송 Q&A 또는 향후 방송에 대한 설명은 있지만 후보 subject인 Carrion’s Call/Update 2.10 자체의 속성으로 귀속할 근거는 부족하다."
+      },
+      {
+        "key": "replay",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "방송 Q&A 또는 향후 방송에 대한 설명은 있지만 후보 subject인 Carrion’s Call/Update 2.10 자체의 속성으로 귀속할 근거는 부족하다."
+      },
+      {
+        "key": "lobby15",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "방송 Q&A 또는 향후 방송에 대한 설명은 있지만 후보 subject인 Carrion’s Call/Update 2.10 자체의 속성으로 귀속할 근거는 부족하다."
+      },
+      {
+        "key": "badge",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "방송 Q&A 또는 향후 방송에 대한 설명은 있지만 후보 subject인 Carrion’s Call/Update 2.10 자체의 속성으로 귀속할 근거는 부족하다."
+      },
+      {
+        "key": "vulture-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "story_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "nelly-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "story_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "quick-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "story_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "pearl-character-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "story_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "lawles-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "story_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "prosper-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "mallard-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cold-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "frosty-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "sentry-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "tar-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "silent-skin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "skin_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "stocking-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "spawn_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "ursa-return",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "striker-return",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "teller-return",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "music-release",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "release_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "deus-nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용과 본문 문맥에 스킨 대상 또는 2.10 변경 예고 관계가 명시되어 있다. 적용 완료 관계로 해석하지 않는다."
+      },
+      {
+        "key": "lemat-update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용과 본문 문맥에 스킨 대상 또는 2.10 변경 예고 관계가 명시되어 있다. 적용 완료 관계로 해석하지 않는다."
+      },
+      {
+        "key": "avtomat-update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용과 본문 문맥에 스킨 대상 또는 2.10 변경 예고 관계가 명시되어 있다. 적용 완료 관계로 해석하지 않는다."
+      },
+      {
+        "key": "nitro-update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용과 본문 문맥에 스킨 대상 또는 2.10 변경 예고 관계가 명시되어 있다. 적용 완료 관계로 해석하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

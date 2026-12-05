@@ -1,0 +1,170 @@
+{
+  "jobId": "job-fb4d4231da154d736834f598",
+  "sourceHash": "02b77f7607ba68211e2c58e8698a3b7f34c30d3b425d676f3ecdf98db4151858",
+  "extraction": {
+    "entities": [
+      {
+        "key": "roster",
+        "label": "The Bayou Roster",
+        "kind": "system",
+        "group": "sources",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Hunt: Showdown 1896 stats tracker The Bayou Roster"
+          }
+        ]
+      },
+      {
+        "key": "reap",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "group": "events",
+        "scope": "Bayou Ledger 수집 화면 · Stage 5 회차 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Reap the Harvest Stage 5 of 5"
+          }
+        ]
+      },
+      {
+        "key": "index",
+        "label": "The Bayou Index",
+        "kind": "system",
+        "group": "sources",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "service",
+        "subject": "roster",
+        "aspect": "source_report",
+        "value": "Hunt 통계 추적·순위표를 제공하는 사이트로 소개된다.",
+        "statement": "Hunt 통계 추적·순위표를 제공하는 사이트로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Leaderboard and player stats for Hunt: Showdown 1896 56797 souls"
+          }
+        ]
+      },
+      {
+        "key": "progress",
+        "subject": "reap",
+        "aspect": "progress_observation",
+        "value": "수집된 화면은 Stage 5의 482,128,938 / 500,000,000점과 96%를 표시한다. 현재 진행도나 완료일로 확대하지 않는다.",
+        "statement": "수집된 화면은 Stage 5의 482,128,938 / 500,000,000점과 96%를 표시한다. 현재 진행도나 완료일로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "482,128,938 / 500,000,000 +31.8M/day 96%"
+          }
+        ]
+      },
+      {
+        "key": "stage",
+        "subject": "reap",
+        "aspect": "stage_observation",
+        "value": "수집 화면에서 Stage 5 of 5로 표시된다.",
+        "statement": "수집 화면에서 Stage 5 of 5로 표시된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Reap the Harvest Stage 5 of 5"
+          }
+        ]
+      },
+      {
+        "key": "remaining",
+        "subject": "reap",
+        "aspect": "relative_time_observation",
+        "value": "수집 화면은 47시간 남았다고 표시하지만 기준 절대시각이 없어 종료일을 계산하지 않는다.",
+        "statement": "수집 화면은 47시간 남았다고 표시하지만 기준 절대시각이 없어 종료일을 계산하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Community Event 47 hours left"
+          }
+        ]
+      },
+      {
+        "key": "index-purpose",
+        "subject": "index",
+        "aspect": "source_report",
+        "value": "사이트 뉴스 목록에서 Hunt 지식 베이스로 소개된다.",
+        "statement": "사이트 뉴스 목록에서 Hunt 지식 베이스로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ]
+      },
+      {
+        "key": "features",
+        "subject": "roster",
+        "aspect": "site_feature_report",
+        "value": "뉴스 발췌는 도전과제, 유료 후원자 혜택 공유, Contractor의 Company 탭, Banisher 최대 5개 오버레이·15종 스타일, 포르투갈어·이탈리아어 지원을 소개한다.",
+        "statement": "뉴스 발췌는 도전과제, 유료 후원자 혜택 공유, Contractor의 Company 탭, Banisher 최대 5개 오버레이·15종 스타일, 포르투갈어·이탈리아어 지원을 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6eaae2129c930b85ecda32fc",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates. Contractor adds a Company tab to the dossier, Banisher gets up to five\noverlays with 15 art styles, and both sites read in Portuguese and Italian."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

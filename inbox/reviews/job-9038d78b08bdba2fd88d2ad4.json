@@ -1,0 +1,25 @@
+{
+  "jobId": "job-9038d78b08bdba2fd88d2ad4",
+  "sourceHash": "38ffc04fad43a97ef2ee80dd7991e8645ce01dfa49686cd35f129d93839f0ad1",
+  "reviewedExtractionHash": "e5095743eb58f4ec9da3ce26a443e12c987f44b672bc72931ca21a49e13e66d8",
+  "review": {
+    "decisions": [
+      {
+        "key": "stream",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dev Stream Live Now: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "live-announcement",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "announcement: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

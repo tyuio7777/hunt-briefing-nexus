@@ -1,0 +1,592 @@
+{
+  "jobId": "job-8a70af560f69d930ce6845a1",
+  "sourceHash": "96e6384cb942d1e0559f4f8769a45777ae6eab68b5a9bb5b59c46dab751c5841",
+  "reviewedExtractionHash": "ac1ac57c202e9781c2ff46fbcea278b3e28927d5948a8fb92116a23b0d0763c9",
+  "review": {
+    "decisions": [
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "loot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "사망 Hunter 루팅: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Packmule: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "carbine",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Carbine: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Avtomat: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "bayonet",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "원문 Bayonet은 근접 부착물 범주인지 특정 독립 무기인지 구분되지 않아 weapon 개체 분류를 보류한다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "map",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragment: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "supply",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Military Supply Point: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter's Gift: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Syringe: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "moon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Traitorous Moon: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "circus",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Murder Circus: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Thicker Than Water: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "act",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Third Act: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "stage5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest Stage 5: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "steamdb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "SteamDB 12월 4일 앱 변경 관측: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster 계열 커뮤니티 평가: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "global",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call 방송 커뮤니티 반응: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "psych-video",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Absolute insane plays and turning Fort Carmick into a GRAVEYARD - Solo Hunt Gameplay: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "rex-video",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "THIS Is How You Make A FORTUNE After A Lobby Wipe!: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "toxic-video",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Crytek is spoiling us now..: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-blood-testament",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-blood-testament-chapter-3-start",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Chapter 3 적용: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-as-the-crow-carves-legacy-chronicle-launch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "As the Crow Carves 시작 (커뮤니티 기록): 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-start",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest 개시 (공식 안내 기준): 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-emergency-backend-maintenance-2026-11-20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "긴급 백엔드 점검: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-2-lancaster-unlock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록): 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-3-reward-unlock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록): 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-steam-awards-labor-of-love-nomination-2026",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Steam Awards · Labor of Love 후보 추천 마감: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-4-cleaver-unlock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록): 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "calendar-hunt-carrions-call-developer-livestream-2026-12-02",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call 개발자 방송: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "fixes",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "fixes_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "chapters",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "structure_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "loot-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanics_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "pack-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanics_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "cryid-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "alpha_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "lemat-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "balance_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "carbine-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "balance_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "avtomat-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "price_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "nitro-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "balance_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "bayonet-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "knife-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "heavy-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "melee_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "map-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mechanics_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "supply-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "spawn_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "winter-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rewards_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "unknown-dates",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "schedule_uncertainty: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "unknown-end",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "end_uncertainty: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "blood-arrival",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "introduction_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "circus-return",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "return_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "water-month",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "schedule_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "act-order",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "schedule_preview: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "stage-observation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "progress_observation: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "stage-completion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "completion_uncertainty: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "db-observation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "metadata_observation: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "db-link",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "update_link_uncertain: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "db-test",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "test_opening_uncertain: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "lancaster-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "community_opinion: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "global-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "community_opinion: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "psych-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "video_description: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "rex-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "video_description: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "toxic-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "creator_opinion: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      },
+      {
+        "key": "event-schedule",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "update-schedule",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "pearl-schedule",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "winter-schedule",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-blood-testament-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-blood-testament-chapter-3-start-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-as-the-crow-carves-legacy-chronicle-launch-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-start-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-emergency-backend-maintenance-2026-11-20-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-2-lancaster-unlock-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-3-reward-unlock-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-steam-awards-labor-of-love-nomination-2026-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-4-cleaver-unlock-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      },
+      {
+        "key": "calendar-hunt-carrions-call-developer-livestream-2026-12-02-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 일정표의 날짜·시간대와 경계를 대조했다. 단일 시작 항목을 종료 기간으로 확대하지 않았으며 예정·잠정 기록의 성격을 유지한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

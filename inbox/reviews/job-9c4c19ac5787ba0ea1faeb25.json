@@ -1,0 +1,25 @@
+{
+  "jobId": "job-9c4c19ac5787ba0ea1faeb25",
+  "sourceHash": "4ba231a33f1548ce6db722135d67cd104ad90618716a8536cc6f915f361eba5f",
+  "reviewedExtractionHash": "df14bbeedab25de214e83da4513bed43b393a73aa23e2a2009e6fd69483158f7",
+  "review": {
+    "decisions": [
+      {
+        "key": "event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call: 원문의 명칭과 대상 범위를 대조했다. 기존 회차·변형과의 추가 통합 없이 인용된 대상만 인정한다."
+      },
+      {
+        "key": "start-preview",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "announced_start: 원문 문맥과 대조해 출처에 귀속된 설명·예고로 인정한다. 현재 적용이나 독립 사실 확인을 뜻하지 않는다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
