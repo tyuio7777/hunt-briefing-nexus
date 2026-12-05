@@ -1,0 +1,45 @@
+{
+  "jobId": "job-9038d78b08bdba2fd88d2ad4",
+  "sourceHash": "38ffc04fad43a97ef2ee80dd7991e8645ce01dfa49686cd35f129d93839f0ad1",
+  "extraction": {
+    "entities": [
+      {
+        "key": "stream",
+        "label": "Dev Stream Live Now",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 공지 685272339021037644",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-04a8074ab80241e10ffd5ae2",
+            "quote": "Hunt: Showdown 1896 - Dev Stream Live Now - Steam News"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "live-announcement",
+        "subject": "stream",
+        "aspect": "announcement",
+        "value": "Steam 뉴스 제목은 개발자 방송이 공지 당시 생방송 중임을 알린다. 제목만으로 현재 방송 여부나 방송 내용을 확인할 수 없다.",
+        "statement": "Steam 뉴스 제목은 개발자 방송이 공지 당시 생방송 중임을 알린다. 제목만으로 현재 방송 여부나 방송 내용을 확인할 수 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-04a8074ab80241e10ffd5ae2",
+            "quote": "Hunt: Showdown 1896 - Dev Stream Live Now - Steam News"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,2452 @@
+{
+  "jobId": "job-a51fa1ced62319290d68ccf4",
+  "sourceHash": "ca4ac4807478229ba9c547aa7221b4f7706531bca0208458ddc43c6c0f134cc1",
+  "extraction": {
+    "entities": [
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Update 2.10 balance changes"
+          }
+        ]
+      },
+      {
+        "key": "event",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Crytek previewed all three chapters of Carrion’s Call on December 2. From December 8, whoever loots your Hunter can take the shot you saved. The LeMat loses spare ammo, the Avtomat and Nitro get cheaper, and the Nitro retains more damage at range."
+          }
+        ]
+      },
+      {
+        "key": "lemat",
+        "label": "LeMat Pistol",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The LeMat remained strong after its 2.9 adjustment. In 2.10 its revolver rounds lose a little damage and muzzle velocity. For the shotgun barrel, the developers chose to cut spare ammo so that the shot itself stays reliable. The developers’ reasoning · 38:23"
+          }
+        ]
+      },
+      {
+        "key": "carbine",
+        "label": "LeMat Carbine",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The change applies to the pistol. The LeMat Carbine keeps its previous behaviour. Ammo counts and the carbine · 38:58"
+          }
+        ]
+      },
+      {
+        "key": "avtomat",
+        "label": "Avtomat",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Avtomat. Its buff is a lower purchase price. Avtomat · 40:16"
+          }
+        ]
+      },
+      {
+        "key": "nitro",
+        "label": "Nitro Express",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-230333cedea62d5b5a5177c1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Nitro Express. Its price also drops. It retains more damage over distance and can down a Hunter with one hit to the arm out to roughly 15 metres. Nitro damage · 40:22"
+          }
+        ]
+      },
+      {
+        "key": "bayonet",
+        "label": "Bayonet",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Bayonet. An Armored used to take repeated thrusts that cost a lot of stamina. Now one thrust to its upper-torso weak spot will do it. Bayonet example · 37:43"
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "label": "Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Knife and Heavy Knife. Both were part of the damage and stamina pass. With the regular Knife, a light attack to a Grunt’s head kills it. The extra damage also matters in fights against Hunters. Knife example · 38:05"
+          }
+        ]
+      },
+      {
+        "key": "heavy",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Knife and Heavy Knife. Both were part of the damage and stamina pass. With the regular Knife, a light attack to a Grunt’s head kills it. The extra damage also matters in fights against Hunters. Knife example · 38:05"
+          }
+        ]
+      },
+      {
+        "key": "map",
+        "label": "Map Fragments",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Look for a satchel at envelope spawns or on a supply point’s table when the full map is missing. Interact with it to reveal one hidden location to explore. Fragments · 40:58"
+          }
+        ]
+      },
+      {
+        "key": "supply",
+        "label": "Supply Points",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Medical, military and Clockmaker supply points can appear at new locations. The military supply point gets two extra spawn spots for scarce custom-ammo swap boxes. The examples given were Spitzer, Dumdum and explosive ammo. Supply point changes · 41:40"
+          }
+        ]
+      },
+      {
+        "key": "loot",
+        "label": "사망 Hunter 루팅",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Each search attempts to give you one tool charge and one consumable."
+          }
+        ]
+      },
+      {
+        "key": "pack",
+        "label": "Packmule",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Packmule then gives you one extra roll for either a charge or a consumable. If that roll finds nothing, it pays nothing. Closing clarification · 1:11:02"
+          }
+        ]
+      },
+      {
+        "key": "mmr",
+        "label": "MMR 별 표시",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Your individual rating appears in half-star steps. The Q&A confirmed you can still see it only on the post-match team details screen. Where to see your rating · 1:04:13"
+          }
+        ]
+      },
+      {
+        "key": "ping",
+        "label": "High-ping queue",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The European test started at 125 ms and the threshold moved to 90 ms. The queue held 1% to 10% of matches depending on the day and time. During 2.10 the test continues and expands to US West with a different threshold. Regional test · 15:50"
+          }
+        ]
+      },
+      {
+        "key": "fair",
+        "label": "Fair Play 보상",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "To receive the 1,000 Hunt Dollars, you must have been killed directly by the banned cheater within the period the team considers. Sharing a match with them or losing a teammate to them doesn’t qualify for a refund. Figures and eligibility · 13:45"
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "CryID takes your current platform name. Change it there before confirming if you want a different one. Editing it in CryID comes later. CryID walkthrough · 29:00"
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "metelitsa",
+        "label": "Metelitsa",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "fury",
+        "label": "Metelitsa Fury",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "frost",
+        "label": "Metelitsa Frost",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "maiden",
+        "label": "Maiden’s Embrace",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The community showcase featured cosplay, Scrapbeak art and a dog in a cowboy hat. Maiden’s Embrace, the Berthier Riposte skin based on Elijah Mugrage’s winning design, will be free in the store from day one of 2.10. Community showcase · 18:46 · Winning skin · 21:04"
+          }
+        ]
+      },
+      {
+        "key": "coal",
+        "label": "Coal Bearer’s crate",
+        "kind": "topic",
+        "group": "events",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Five locations per map get holiday decorations. Extracting with the Coal Bearer’s crate earns rewards, but the bells give the carrier away from up to 20 metres. Krampus stockings can also turn up at envelope spawns, and some explode. Crate and stockings · 45:33"
+          }
+        ]
+      },
+      {
+        "key": "winter",
+        "label": "Winter’s Gift",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Winter’s Gift community event starts December 15. Collecting cargo crates and Krampus stockings helps the community advance. The five stages award a random avatar, a random charm, the Frostflower profile badge, a random legendary skin and a random legendary Hunter, in that order. Objectives and reward stages · 46:55"
+          }
+        ]
+      },
+      {
+        "key": "blood",
+        "label": "Blood Syringe",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The developers confirmed at the end that the Blood Syringe arrives on day one of Chapter 2, independently of community event progress. Release clarification · 1:12:05"
+          }
+        ]
+      },
+      {
+        "key": "front",
+        "label": "Frontiersman",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Even with Frontiersman, the limit is two charges. Frontiersman · 1:07:12"
+          }
+        ]
+      },
+      {
+        "key": "moon",
+        "label": "The Traitorous Moon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "altar",
+        "label": "On the Altar of Entrails",
+        "kind": "topic",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "mantic",
+        "label": "The Mantic",
+        "kind": "topic",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "water",
+        "label": "Thicker Than Water",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "deus",
+        "label": "Deus Sanguinis",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The dynamic Deus Sanguinis skin changes as you kill Hunters or AI enemies. It gives the Nitro Express a triangular sight which the developers say takes up the same visual space as the original, plus custom inspect and reload animations. Nitro in action · 55:22"
+          }
+        ]
+      },
+      {
+        "key": "circus",
+        "label": "Murder Circus",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "act",
+        "label": "The Third Act",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call 개발자 방송 요약 · 해당 콘텐츠 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "veg",
+        "label": "Vegvisir",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "For Lunar New Year, the team is preparing two characters, a story challenge with a new dime novel and a Blood Bond bundle. Vegvisir is Rexnor’s partner bow skin."
+          }
+        ]
+      },
+      {
+        "key": "bloodmoon",
+        "label": "Blood Moon",
+        "kind": "topic",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Blood Moon. It takes a break in 2.10 and is expected back in 2027. Start of the Q&A · 1:01:27"
+          }
+        ]
+      },
+      {
+        "key": "vulture",
+        "label": "Vulture",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 1 방송 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "nelly",
+        "label": "Outlaw Nelly",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 1 방송 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "quick",
+        "label": "Quick Draw",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 1 방송 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "pearl-character",
+        "label": "Pearl",
+        "kind": "character",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 1 방송 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "lawles",
+        "label": "The Lawles Noon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 1 방송 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "prosper",
+        "label": "Prosper",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Medical Pack",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Prosper for the Medical Pack and The Mallard for the 1865 Carbine."
+          }
+        ]
+      },
+      {
+        "key": "mallard",
+        "label": "The Mallard",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · 1865 Carbine",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Prosper for the Medical Pack and The Mallard for the 1865 Carbine."
+          }
+        ]
+      },
+      {
+        "key": "cold",
+        "label": "Out in the Cold",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Recovery Shot",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Out in the Cold for the Recovery Shot and Frosty Reception for the Sparks Sniper."
+          }
+        ]
+      },
+      {
+        "key": "frosty",
+        "label": "Frosty Reception",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Sparks Sniper",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Out in the Cold for the Recovery Shot and Frosty Reception for the Sparks Sniper."
+          }
+        ]
+      },
+      {
+        "key": "sentry",
+        "label": "Scavengers Sentry",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Bear Trap",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "tar",
+        "label": "Tar and Feather",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Uppercut",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "silent",
+        "label": "Silent Scrutiny",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Carrion’s Call Battle Pass 스킨 · Krag Silencer",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "stocking",
+        "label": "Krampus stockings",
+        "kind": "topic",
+        "group": "events",
+        "scope": "Carrion’s Call 겨울 콘텐츠",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Five locations per map get holiday decorations. Extracting with the Coal Bearer’s crate earns rewards, but the bells give the carrier away from up to 20 metres. Krampus stockings can also turn up at envelope spawns, and some explode. Crate and stockings · 45:33"
+          }
+        ]
+      },
+      {
+        "key": "ursa",
+        "label": "Ursa Mortis",
+        "kind": "monster",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 3 재등장 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "striker",
+        "label": "High Striker",
+        "kind": "topic",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 3 재등장 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "teller",
+        "label": "Fortune Teller",
+        "kind": "topic",
+        "group": "world",
+        "scope": "Carrion’s Call Chapter 3 재등장 예고",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "music",
+        "label": "Port Sulphur Band 4곡 발매",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Carrion’s Call 방송에서 예고한 음악 발매",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "lemat-a",
+        "subject": "lemat",
+        "aspect": "balance_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10 변경 예고: 리볼버탄 피해와 탄속 감소.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10 변경 예고: 리볼버탄 피해와 탄속 감소.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The LeMat remained strong after its 2.9 adjustment. In 2.10 its revolver rounds lose a little damage and muzzle velocity. For the shotgun barrel, the developers chose to cut spare ammo so that the shot itself stays reliable. The developers’ reasoning · 38:23"
+          }
+        ]
+      },
+      {
+        "key": "carbine-a",
+        "subject": "carbine",
+        "aspect": "balance_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10 방송 요약은 LeMat Carbine이 이전 동작을 유지한다고 설명한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10 방송 요약은 LeMat Carbine이 이전 동작을 유지한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The change applies to the pistol. The LeMat Carbine keeps its previous behaviour. Ammo counts and the carbine · 38:58"
+          }
+        ]
+      },
+      {
+        "key": "avtomat-a",
+        "subject": "avtomat",
+        "aspect": "price_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10에서 구매 가격 인하 예고. 정확한 가격은 이 요약에 없다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10에서 구매 가격 인하 예고. 정확한 가격은 이 요약에 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Avtomat. Its buff is a lower purchase price. Avtomat · 40:16"
+          }
+        ]
+      },
+      {
+        "key": "nitro-a",
+        "subject": "nitro",
+        "aspect": "price_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10에서 가격 인하 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10에서 가격 인하 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Nitro Express. Its price also drops. It retains more damage over distance and can down a Hunter with one hit to the arm out to roughly 15 metres. Nitro damage · 40:22"
+          }
+        ]
+      },
+      {
+        "key": "bayonet-a",
+        "subject": "bayonet",
+        "aspect": "melee_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10에서 Armored 상체 약점에 한 번 찔러 처치하는 조정 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10에서 Armored 상체 약점에 한 번 찔러 처치하는 조정 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Bayonet. An Armored used to take repeated thrusts that cost a lot of stamina. Now one thrust to its upper-torso weak spot will do it. Bayonet example · 37:43"
+          }
+        ]
+      },
+      {
+        "key": "knife-a",
+        "subject": "knife",
+        "aspect": "melee_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10에서 Knife 가벼운 공격으로 Grunt 머리를 타격하면 처치하는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10에서 Knife 가벼운 공격으로 Grunt 머리를 타격하면 처치하는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Knife and Heavy Knife. Both were part of the damage and stamina pass. With the regular Knife, a light attack to a Grunt’s head kills it. The extra damage also matters in fights against Hunters. Knife example · 38:05"
+          }
+        ]
+      },
+      {
+        "key": "heavy-a",
+        "subject": "heavy",
+        "aspect": "melee_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10 피해 및 스태미나 조정 대상에 포함된다고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10 피해 및 스태미나 조정 대상에 포함된다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Knife and Heavy Knife. Both were part of the damage and stamina pass. With the regular Knife, a light attack to a Grunt’s head kills it. The extra damage also matters in fights against Hunters. Knife example · 38:05"
+          }
+        ]
+      },
+      {
+        "key": "map-a",
+        "subject": "map",
+        "aspect": "mechanic_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 전체 지도가 가려졌을 때 봉투 스폰이나 보급 지점 탁자의 가방을 조사해 숨은 위치 하나를 드러내는 기능 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 전체 지도가 가려졌을 때 봉투 스폰이나 보급 지점 탁자의 가방을 조사해 숨은 위치 하나를 드러내는 기능 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Look for a satchel at envelope spawns or on a supply point’s table when the full map is missing. Interact with it to reveal one hidden location to explore. Fragments · 40:58"
+          }
+        ]
+      },
+      {
+        "key": "supply-a",
+        "subject": "supply",
+        "aspect": "spawn_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 의료·군사·Clockmaker 보급 지점에 새 위치가 추가될 수 있다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 의료·군사·Clockmaker 보급 지점에 새 위치가 추가될 수 있다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Medical, military and Clockmaker supply points can appear at new locations. The military supply point gets two extra spawn spots for scarce custom-ammo swap boxes. The examples given were Spitzer, Dumdum and explosive ammo. Supply point changes · 41:40"
+          }
+        ]
+      },
+      {
+        "key": "loot-a",
+        "subject": "loot",
+        "aspect": "mechanic_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 수색마다 도구 충전 1회와 소모품 1개 획득을 시도하는 개편 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 수색마다 도구 충전 1회와 소모품 1개 획득을 시도하는 개편 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Each search attempts to give you one tool charge and one consumable."
+          }
+        ]
+      },
+      {
+        "key": "pack-a",
+        "subject": "pack",
+        "aspect": "loot_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 도구 충전 또는 소모품 추가 추첨 1회; 빈 결과에는 돈을 지급하지 않는다고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 도구 충전 또는 소모품 추가 추첨 1회; 빈 결과에는 돈을 지급하지 않는다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Packmule then gives you one extra roll for either a charge or a consumable. If that roll finds nothing, it pays nothing. Closing clarification · 1:11:02"
+          }
+        ]
+      },
+      {
+        "key": "mmr-a",
+        "subject": "mmr",
+        "aspect": "display_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 개인 등급이 반별 간격으로 표시되며 경기 후 팀 상세에서만 확인한다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 개인 등급이 반별 간격으로 표시되며 경기 후 팀 상세에서만 확인한다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Your individual rating appears in half-star steps. The Q&A confirmed you can still see it only on the post-match team details screen. Where to see your rating · 1:04:13"
+          }
+        ]
+      },
+      {
+        "key": "ping-a",
+        "subject": "ping",
+        "aspect": "test_report",
+        "value": "Before The Hunt 방송 요약에 따르면 유럽 시험 임계값이 125ms에서 90ms로 바뀌었고 날짜·시간에 따라 매치 1~10%를 차지했다고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 유럽 시험 임계값이 125ms에서 90ms로 바뀌었고 날짜·시간에 따라 매치 1~10%를 차지했다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The European test started at 125 ms and the threshold moved to 90 ms. The queue held 1% to 10% of matches depending on the day and time. During 2.10 the test continues and expands to US West with a different threshold. Regional test · 15:50"
+          }
+        ]
+      },
+      {
+        "key": "fair-a",
+        "subject": "fair",
+        "aspect": "eligibility_report",
+        "value": "Before The Hunt 방송 요약에 따르면 검토 기간 내 제재된 치터에게 직접 사망한 경우 1,000 Hunt Dollars 대상이며 같은 매치 참가나 팀원 사망만으로는 대상이 아니라고 설명한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 검토 기간 내 제재된 치터에게 직접 사망한 경우 1,000 Hunt Dollars 대상이며 같은 매치 참가나 팀원 사망만으로는 대상이 아니라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "To receive the 1,000 Hunt Dollars, you must have been killed directly by the banned cheater within the period the team considers. Sharing a match with them or losing a teammate to them doesn’t qualify for a refund. Figures and eligibility · 13:45"
+          }
+        ]
+      },
+      {
+        "key": "cryid-a",
+        "subject": "cryid",
+        "aspect": "name_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 생성 당시 플랫폼 이름을 사용하며 CryID 자체 이름 편집은 추후라는 설명.",
+        "statement": "Before The Hunt 방송 요약에 따르면 생성 당시 플랫폼 이름을 사용하며 CryID 자체 이름 편집은 추후라는 설명.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "CryID takes your current platform name. Change it there before confirming if you want a different one. Editing it in CryID comes later. CryID walkthrough · 29:00"
+          }
+        ]
+      },
+      {
+        "key": "pearl-a",
+        "subject": "pearl",
+        "aspect": "release_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 DLC Pearl of the Bayou가 12월 9일 예정이라고 요약한다. 연도·시각은 이 문장에 없다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 DLC Pearl of the Bayou가 12월 9일 예정이라고 요약한다. 연도·시각은 이 문장에 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "metelitsa-a",
+        "subject": "metelitsa",
+        "aspect": "lore_report",
+        "value": "Before The Hunt 방송 요약에 따르면 콜로라도 현상금 후원자를 위해 일하는 고용 킬러로 소개된다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 콜로라도 현상금 후원자를 위해 일하는 고용 킬러로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "fury-a",
+        "subject": "fury",
+        "aspect": "bundle_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Metelitsa의 Fury 변형이 Blood Bond 번들에 포함된다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Metelitsa의 Fury 변형이 Blood Bond 번들에 포함된다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "frost-a",
+        "subject": "frost",
+        "aspect": "bundle_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Metelitsa의 Frost 변형이 Blood Bond 번들에 포함된다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Metelitsa의 Frost 변형이 Blood Bond 번들에 포함된다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      },
+      {
+        "key": "maiden-a",
+        "subject": "maiden",
+        "aspect": "availability_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Elijah Mugrage의 우승 디자인 기반 Berthier Riposte 스킨을 2.10 첫날 상점에서 무료 제공할 예정이라고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Elijah Mugrage의 우승 디자인 기반 Berthier Riposte 스킨을 2.10 첫날 상점에서 무료 제공할 예정이라고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The community showcase featured cosplay, Scrapbeak art and a dog in a cowboy hat. Maiden’s Embrace, the Berthier Riposte skin based on Elijah Mugrage’s winning design, will be free in the store from day one of 2.10. Community showcase · 18:46 · Winning skin · 21:04"
+          }
+        ]
+      },
+      {
+        "key": "coal-a",
+        "subject": "coal",
+        "aspect": "mechanic_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 상자를 들고 탈출하면 보상을 받지만 종소리가 최대 20m에서 운반자를 드러낸다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 상자를 들고 탈출하면 보상을 받지만 종소리가 최대 20m에서 운반자를 드러낸다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Five locations per map get holiday decorations. Extracting with the Coal Bearer’s crate earns rewards, but the bells give the carrier away from up to 20 metres. Krampus stockings can also turn up at envelope spawns, and some explode. Crate and stockings · 45:33"
+          }
+        ]
+      },
+      {
+        "key": "winter-a",
+        "subject": "winter",
+        "aspect": "start_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 12월 15일 시작 예정. 화물 상자와 Krampus stockings 수집으로 공동 진행한다고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 12월 15일 시작 예정. 화물 상자와 Krampus stockings 수집으로 공동 진행한다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Winter’s Gift community event starts December 15. Collecting cargo crates and Krampus stockings helps the community advance. The five stages award a random avatar, a random charm, the Frostflower profile badge, a random legendary skin and a random legendary Hunter, in that order. Objectives and reward stages · 46:55"
+          }
+        ]
+      },
+      {
+        "key": "blood-a",
+        "subject": "blood",
+        "aspect": "introduction_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Chapter 2 첫날에 공동 이벤트 진행과 무관하게 도입된다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Chapter 2 첫날에 공동 이벤트 진행과 무관하게 도입된다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The developers confirmed at the end that the Blood Syringe arrives on day one of Chapter 2, independently of community event progress. Release clarification · 1:12:05"
+          }
+        ]
+      },
+      {
+        "key": "front-a",
+        "subject": "front",
+        "aspect": "interaction_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Blood Syringe 충전 상한은 Frontiersman이 있어도 2회라는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Blood Syringe 충전 상한은 Frontiersman이 있어도 2회라는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Even with Frontiersman, the limit is two charges. Frontiersman · 1:07:12"
+          }
+        ]
+      },
+      {
+        "key": "moon-a",
+        "subject": "moon",
+        "aspect": "chronicle_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2022년 이벤트를 재방문하는 새 Chronicle로 예고된다. 원래 이벤트와 구별한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2022년 이벤트를 재방문하는 새 Chronicle로 예고된다. 원래 이벤트와 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "altar-a",
+        "subject": "altar",
+        "aspect": "release_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Chapter 2에 DLC On the Altar of Entrails가 나온다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Chapter 2에 DLC On the Altar of Entrails가 나온다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "mantic-a",
+        "subject": "mantic",
+        "aspect": "release_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Chapter 2에 The Mantic Blood Bond 번들이 나온다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Chapter 2에 The Mantic Blood Bond 번들이 나온다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "water-a",
+        "subject": "water",
+        "aspect": "schedule_pending",
+        "value": "Before The Hunt 방송 요약에 따르면 1월 공동 이벤트의 날짜와 보상은 새해에 상세 공개할 예정이라고 요약한다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 1월 공동 이벤트의 날짜와 보상은 새해에 상세 공개할 예정이라고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The new chronicle The Traitorous Moon revisits the 2022 event. The On the Altar of Entrails DLC and The Mantic Blood Bond bundle also arrive this chapter. Crytek will detail the dates and rewards for January’s Thicker Than Water community event in the new year. Chronicle and characters · 53:06"
+          }
+        ]
+      },
+      {
+        "key": "deus-a",
+        "subject": "deus",
+        "aspect": "skin_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Hunter 또는 AI 적 처치에 따라 변하는 Nitro Express 스킨으로 소개된다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Hunter 또는 AI 적 처치에 따라 변하는 Nitro Express 스킨으로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The dynamic Deus Sanguinis skin changes as you kill Hunters or AI enemies. It gives the Nitro Express a triangular sight which the developers say takes up the same visual space as the original, plus custom inspect and reload animations. Nitro in action · 55:22"
+          }
+        ]
+      },
+      {
+        "key": "circus-a",
+        "subject": "circus",
+        "aspect": "return_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Chapter 3에서 Ursa Mortis·High Striker·Fortune Teller·풍선과 함께 귀환한다는 예고.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Chapter 3에서 Ursa Mortis·High Striker·Fortune Teller·풍선과 함께 귀환한다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "act-a",
+        "subject": "act",
+        "aspect": "event_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Chapter 3 공동 이벤트 명칭은 The Third Act로 소개된다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Chapter 3 공동 이벤트 명칭은 The Third Act로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "veg-a",
+        "subject": "veg",
+        "aspect": "skin_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 Rexnor의 파트너 활 스킨으로 소개된다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 Rexnor의 파트너 활 스킨으로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "For Lunar New Year, the team is preparing two characters, a story challenge with a new dime novel and a Blood Bond bundle. Vegvisir is Rexnor’s partner bow skin."
+          }
+        ]
+      },
+      {
+        "key": "bloodmoon-a",
+        "subject": "bloodmoon",
+        "aspect": "return_preview",
+        "value": "Before The Hunt 방송 요약에 따르면 2.10에서 쉬고 2027년 복귀가 예상된다는 방송 답변 요약이며 실제 복귀 확정은 아니다.",
+        "statement": "Before The Hunt 방송 요약에 따르면 2.10에서 쉬고 2027년 복귀가 예상된다는 방송 답변 요약이며 실제 복귀 확정은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Blood Moon. It takes a break in 2.10 and is expected back in 2027. Start of the Q&A · 1:01:27"
+          }
+        ]
+      },
+      {
+        "key": "lemat-shell",
+        "subject": "lemat",
+        "aspect": "shotgun_ammo_preview",
+        "value": "일반 산탄은 장전 1발·예비 2발에서 장전 1발·예비 1발로 조정 예고.",
+        "statement": "일반 산탄은 장전 1발·예비 2발에서 장전 1발·예비 1발로 조정 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Regular shells. Previously one loaded and two spare. Now one loaded and one spare."
+          }
+        ]
+      },
+      {
+        "key": "lemat-slug",
+        "subject": "lemat",
+        "aspect": "slug_ammo_preview",
+        "value": "슬러그는 장전 1발·예비 1발에서 장전된 1발만 남도록 조정 예고.",
+        "statement": "슬러그는 장전 1발·예비 1발에서 장전된 1발만 남도록 조정 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Slugs. Previously one loaded and one spare. Now you get a single slug, already loaded."
+          }
+        ]
+      },
+      {
+        "key": "nitro-range",
+        "subject": "nitro",
+        "aspect": "damage_preview",
+        "value": "거리별 피해 유지 개선과 약 15m까지 팔 한 발 다운 가능성을 요약한다.",
+        "statement": "거리별 피해 유지 개선과 약 15m까지 팔 한 발 다운 가능성을 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Nitro Express. Its price also drops. It retains more damage over distance and can down a Hunter with one hit to the arm out to roughly 15 metres. Nitro damage · 40:22"
+          }
+        ]
+      },
+      {
+        "key": "nitro-ai",
+        "subject": "nitro",
+        "aspect": "monster_damage_preview",
+        "value": "Meathead를 한 발로 처치하는 안정성 향상을 예고한다.",
+        "statement": "Meathead를 한 발로 처치하는 안정성 향상을 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Against monsters. The Nitro can kill a Meathead with a single shot more reliably. The team also mentioned smaller tweaks. Meatheads and prices · 40:34"
+          }
+        ]
+      },
+      {
+        "key": "supply-ammo",
+        "subject": "supply",
+        "aspect": "ammo_preview",
+        "value": "군사 보급 지점 희귀 특수탄 교환 상자 스폰 2곳 추가; 예시는 Spitzer·Dumdum·폭발탄이다.",
+        "statement": "군사 보급 지점 희귀 특수탄 교환 상자 스폰 2곳 추가; 예시는 Spitzer·Dumdum·폭발탄이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Medical, military and Clockmaker supply points can appear at new locations. The military supply point gets two extra spawn spots for scarce custom-ammo swap boxes. The examples given were Spitzer, Dumdum and explosive ammo. Supply point changes · 41:40"
+          }
+        ]
+      },
+      {
+        "key": "fixes",
+        "subject": "update",
+        "aspect": "fixes_preview",
+        "value": "우선 수정 116건 및 약 20개 위치 끼임·가시성 문제, 점프 사격·NPC·튜토리얼·수풀 모션 블러 수정을 요약한다.",
+        "statement": "우선 수정 116건 및 약 20개 위치 끼임·가시성 문제, 점프 사격·NPC·튜토리얼·수풀 모션 블러 수정을 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Crytek counted 116 high-priority fixes, about three times the total in 2.6. Across roughly 20 locations, the team addressed objects that trapped Hunters or textures that disappeared and exposed players in hiding. The fixes also covered jump-shot accuracy, NPC behaviour, tutorial progression and motion blur around foliage. Examples of fixes · 23:24"
+          }
+        ]
+      },
+      {
+        "key": "voices",
+        "subject": "update",
+        "aspect": "voices_preview",
+        "value": "남성 2종·여성 2종 새 목소리, Hunter별 고정 음성 및 설정에서 원래 음성 복원 기능을 예고한다.",
+        "statement": "남성 2종·여성 2종 새 목소리, Hunter별 고정 음성 및 설정에서 원래 음성 복원 기능을 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "There are two new male voices and two new female voices. Each Hunter has a fixed voice. The pitch of a cry can tell you who went down. You can restore the original voices in settings. Hear the voices · 44:50"
+          }
+        ]
+      },
+      {
+        "key": "loot-kit",
+        "subject": "loot",
+        "aspect": "charge_transfer_preview",
+        "value": "사망 Hunter의 남은 First Aid Kit 충전을 부족한 자신의 키트로 이동하는 예시.",
+        "statement": "사망 Hunter의 남은 First Aid Kit 충전을 부족한 자신의 키트로 이동하는 예시.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "If your first aid kit is missing a charge and the downed Hunter has one left, it moves to yours."
+          }
+        ]
+      },
+      {
+        "key": "loot-fire",
+        "subject": "loot",
+        "aspect": "consumable_transfer_preview",
+        "value": "Fire Bomb을 스킨까지 포함해 밀수품으로 획득하는 예시.",
+        "statement": "Fire Bomb을 스킨까지 포함해 밀수품으로 획득하는 예시.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "If they carried a Fire Bomb, you can take it, skin and all, as contraband."
+          }
+        ]
+      },
+      {
+        "key": "loot-priority",
+        "subject": "loot",
+        "aspect": "priority_preview",
+        "value": "Tarot cards가 여전히 우선한다는 설명.",
+        "statement": "Tarot cards가 여전히 우선한다는 설명.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Tarot cards still take priority."
+          }
+        ]
+      },
+      {
+        "key": "loot-exclude",
+        "subject": "loot",
+        "aspect": "exclusions_preview",
+        "value": "도구 상자로 보충되는 도구만 충전 가능하며 Derringer와 Derringer Pennyshot 탄약은 제외된다.",
+        "statement": "도구 상자로 보충되는 도구만 충전 가능하며 Derringer와 Derringer Pennyshot 탄약은 제외된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Only tools that a toolbox replenishes regain charges this way. That rules out ammo for the Derringer and Derringer Pennyshot."
+          }
+        ]
+      },
+      {
+        "key": "loot-money",
+        "subject": "loot",
+        "aspect": "fallback_preview",
+        "value": "일반 루팅이 비면 Hunt Dollars를 주되 피해자 잔액을 차감하지 않는다고 요약한다.",
+        "statement": "일반 루팅이 비면 Hunt Dollars를 주되 피해자 잔액을 차감하지 않는다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "If the normal loot comes up empty, the game awards Hunt Dollars and leaves the victim’s balance intact."
+          }
+        ]
+      },
+      {
+        "key": "mmr-low",
+        "subject": "mmr",
+        "aspect": "brackets_preview",
+        "value": "0.5별과 1별은 각각 활동 플레이어 5%라고 설명한다.",
+        "statement": "0.5별과 1별은 각각 활동 플레이어 5%라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "0.5 stars and 1 star each account for 5% of active players."
+          }
+        ]
+      },
+      {
+        "key": "mmr-mid",
+        "subject": "mmr",
+        "aspect": "brackets_preview",
+        "value": "1.5~5별은 반별 구간마다 10%라고 설명한다.",
+        "statement": "1.5~5별은 반별 구간마다 10%라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "From 1.5 to 5 stars, each half-star bracket holds 10%."
+          }
+        ]
+      },
+      {
+        "key": "mmr-high",
+        "subject": "mmr",
+        "aspect": "brackets_preview",
+        "value": "5.5별 7%, 6별 최상위 3%라고 설명한다.",
+        "statement": "5.5별 7%, 6별 최상위 3%라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "5.5 stars account for the next 7%, and 6 stars for the top 3%."
+          }
+        ]
+      },
+      {
+        "key": "mmr-stable",
+        "subject": "mmr",
+        "aspect": "rating_preview",
+        "value": "구간 재평가로 표시 별은 바뀔 수 있으나 수치 MMR 및 상대 선정은 유지된다고 설명한다.",
+        "statement": "구간 재평가로 표시 별은 바뀔 수 있으나 수치 MMR 및 상대 선정은 유지된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Crytek will reassess the brackets over time. Your visible rating can rise or fall at the same underlying score. Your numerical MMR and how opponents are selected stay the same. Star distribution · 28:30"
+          }
+        ]
+      },
+      {
+        "key": "ping-west",
+        "subject": "ping",
+        "aspect": "expansion_preview",
+        "value": "2.10 기간 시험을 계속하고 별도 임계값으로 US West로 확대할 예정.",
+        "statement": "2.10 기간 시험을 계속하고 별도 임계값으로 US West로 확대할 예정.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The European test started at 125 ms and the threshold moved to 90 ms. The queue held 1% to 10% of matches depending on the day and time. During 2.10 the test continues and expands to US West with a different threshold. Regional test · 15:50"
+          }
+        ]
+      },
+      {
+        "key": "ping-party",
+        "subject": "ping",
+        "aspect": "calculation_report",
+        "value": "방송 당시 파티 평균 및 메뉴 표시 핑을 사용하며 계산 방식은 검토 중이라고 요약한다.",
+        "statement": "방송 당시 파티 평균 및 메뉴 표시 핑을 사용하며 계산 방식은 검토 중이라고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Initially, one person over the threshold put the whole party there. At the time of the stream the game used the party average, and that calculation is still under review. Friends in different countries still play together in the high-ping queue if their average exceeds the threshold. The ping that counts is the one shown in the menu. Menu ping · 1:08:07"
+          }
+        ]
+      },
+      {
+        "key": "bans",
+        "subject": "fair",
+        "aspect": "ban_report",
+        "value": "지난 방송 이후 치팅 4,003건, 콘솔 마우스·키보드 162건, 기타 위반 562건 제재를 보고했다고 요약한다.",
+        "statement": "지난 방송 이후 치팅 4,003건, 콘솔 마우스·키보드 162건, 기타 위반 562건 제재를 보고했다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Since the last stream, Crytek issued 4,003 cheating bans, 162 console mouse-and-keyboard bans and 562 bans for other violations."
+          }
+        ]
+      },
+      {
+        "key": "notices",
+        "subject": "fair",
+        "aspect": "notice_report",
+        "value": "2.9 세 번째 단계 이후 보상 안내 25,840건과 신고자 알림 4,500건이라고 요약한다.",
+        "statement": "2.9 세 번째 단계 이후 보상 안내 25,840건과 신고자 알림 4,500건이라고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Since the third stage of 2.9, Crytek has sent 25,840 compensation notices and 4,500 notifications to players who reported cheating."
+          }
+        ]
+      },
+      {
+        "key": "cryid-invite",
+        "subject": "cryid",
+        "aspect": "invite_preview",
+        "value": "최근 매치 상대를 플랫폼 친구 추가 없이 초대할 수 있다는 설명.",
+        "statement": "최근 매치 상대를 플랫폼 친구 추가 없이 초대할 수 있다는 설명.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "You can invite someone from your last match, including an opponent, without adding them as a platform friend first."
+          }
+        ]
+      },
+      {
+        "key": "cryid-pools",
+        "subject": "cryid",
+        "aspect": "platform_report",
+        "value": "PC와 콘솔은 별도 풀이고 크로스 진행이 없다는 설명.",
+        "statement": "PC와 콘솔은 별도 풀이고 크로스 진행이 없다는 설명.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "PC and console stay in separate pools, with no cross-progression."
+          }
+        ]
+      },
+      {
+        "key": "cryid-later",
+        "subject": "cryid",
+        "aspect": "ideas",
+        "value": "Discord 친구 및 스트리머 기능은 향후 아이디어로 제시된다.",
+        "statement": "Discord 친구 및 스트리머 기능은 향후 아이디어로 제시된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Discord friends and streamer features are ideas for later."
+          }
+        ]
+      },
+      {
+        "key": "cryid-block",
+        "subject": "cryid",
+        "aspect": "lobby_report",
+        "value": "로비 코드 유지와 차단 플레이어 목록 관리가 가능하다는 설명.",
+        "statement": "로비 코드 유지와 차단 플레이어 목록 관리가 가능하다는 설명.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Lobby codes still work, and you can manage a list of blocked players. Blocking and lobby codes · 1:04:25"
+          }
+        ]
+      },
+      {
+        "key": "winter-rewards",
+        "subject": "winter",
+        "aspect": "rewards_preview",
+        "value": "5단계 보상은 무작위 아바타·장식·Frostflower 프로필 배지·무작위 전설 스킨·무작위 전설 Hunter 순서라고 요약한다.",
+        "statement": "5단계 보상은 무작위 아바타·장식·Frostflower 프로필 배지·무작위 전설 스킨·무작위 전설 Hunter 순서라고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Winter’s Gift community event starts December 15. Collecting cargo crates and Krampus stockings helps the community advance. The five stages award a random avatar, a random charm, the Frostflower profile badge, a random legendary skin and a random legendary Hunter, in that order. Objectives and reward stages · 46:55"
+          }
+        ]
+      },
+      {
+        "key": "blood-charge",
+        "subject": "blood",
+        "aspect": "charges_preview",
+        "value": "시작 충전 1회, 최대 2회, 자신 또는 팀원에게 사용당 75HP 회복 예고.",
+        "statement": "시작 충전 1회, 최대 2회, 자신 또는 팀원에게 사용당 75HP 회복 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "It starts with one charge, holds two, and heals you or a teammate for 75 HP per use."
+          }
+        ]
+      },
+      {
+        "key": "blood-time",
+        "subject": "blood",
+        "aspect": "application_preview",
+        "value": "약한 Vitality Shot보다 적용 시간이 길다고 설명한다.",
+        "statement": "약한 Vitality Shot보다 적용 시간이 길다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "It takes longer to apply than a weak Vitality Shot."
+          }
+        ]
+      },
+      {
+        "key": "blood-refill",
+        "subject": "blood",
+        "aspect": "refill_preview",
+        "value": "주사기를 장착하고 불타지 않은 사망 Hunter의 몸과 상호작용해 보충한다고 설명한다.",
+        "statement": "주사기를 장착하고 불타지 않은 사망 Hunter의 몸과 상호작용해 보충한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "To refill it, equip the syringe and interact with a downed Hunter whose body hasn’t been burned. Demonstration · 56:35"
+          }
+        ]
+      },
+      {
+        "key": "deus-sight",
+        "subject": "deus",
+        "aspect": "sight_preview",
+        "value": "개발진은 삼각 가늠쇠가 원래 가늠쇠와 같은 시야 면적을 차지한다고 설명했으며 전용 검사·재장전 애니메이션을 예고했다고 요약한다.",
+        "statement": "개발진은 삼각 가늠쇠가 원래 가늠쇠와 같은 시야 면적을 차지한다고 설명했으며 전용 검사·재장전 애니메이션을 예고했다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The dynamic Deus Sanguinis skin changes as you kill Hunters or AI enemies. It gives the Nitro Express a triangular sight which the developers say takes up the same visual space as the original, plus custom inspect and reload animations. Nitro in action · 55:22"
+          }
+        ]
+      },
+      {
+        "key": "anniversary",
+        "subject": "event",
+        "aspect": "stream_preview",
+        "value": "다음 방송은 2월 9주년을 위해 계획되며 10년 차를 살펴볼 예정이라고 요약한다. 정확한 날짜는 없다.",
+        "statement": "다음 방송은 2월 9주년을 위해 계획되며 10년 차를 살펴볼 예정이라고 요약한다. 정확한 날짜는 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The next stream is planned for the ninth anniversary in February, with a look at Hunt’s tenth year. Players can share memories, videos, cosplay and art under #Hunt9th. Chapter 3 preview · 58:02"
+          }
+        ]
+      },
+      {
+        "key": "glint",
+        "subject": "update",
+        "aspect": "q_and_a",
+        "value": "스코프 반짝임은 당시 계획이 없고 Drops 검사 애니메이션은 2.10 이후 복귀 예상이라는 답변 요약.",
+        "statement": "스코프 반짝임은 당시 계획이 없고 Drops 검사 애니메이션은 2.10 이후 복귀 예상이라는 답변 요약.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Sniper glint and Twitch Drops. The team has no current plans for scope glint. The Drops inspect animations are expected back after 2.10. Glint and Drops answers · 1:06:48"
+          }
+        ]
+      },
+      {
+        "key": "replay",
+        "subject": "update",
+        "aspect": "q_and_a",
+        "value": "GeForce NOW 충돌 수정과 2D 리플레이는 확인하지 못했다는 답변 요약.",
+        "statement": "GeForce NOW 충돌 수정과 2D 리플레이는 확인하지 못했다는 답변 요약.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "GeForce NOW and 2D replay. The panel couldn’t confirm a fix for the reported crashes on the service. A 2D replay also remains unconfirmed. Question about crashes · 1:09:43"
+          }
+        ]
+      },
+      {
+        "key": "lobby15",
+        "subject": "update",
+        "aspect": "q_and_a",
+        "value": "15인 로비는 이전 시험 피드백을 먼저 처리한 뒤 복귀 희망이며 날짜는 없다는 답변 요약.",
+        "statement": "15인 로비는 이전 시험 피드백을 먼저 처리한 뒤 복귀 희망이며 날짜는 없다는 답변 요약.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "15-player lobbies. The team wants the format back but first needs to act on feedback from the previous test. There’s no date yet. 15-player lobbies · 1:10:20"
+          }
+        ]
+      },
+      {
+        "key": "badge",
+        "subject": "update",
+        "aspect": "q_and_a",
+        "value": "Chu Ko Nu 배지는 아직 작업하지 않았고 개발자 한 명이 생길 것으로 예상했다는 답변 요약.",
+        "statement": "Chu Ko Nu 배지는 아직 작업하지 않았고 개발자 한 명이 생길 것으로 예상했다는 답변 요약.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Chu Ko Nu badge. The team hasn’t got to it yet, but a developer expects there will be one. Badge question · 1:10:49"
+          }
+        ]
+      },
+      {
+        "key": "vulture-story",
+        "subject": "vulture",
+        "aspect": "story_preview",
+        "value": "방송 요약의 Battle Pass 이야기에서 Outlaw Nelly와 Quick Draw에게 배신당한 인물로 소개된다.",
+        "statement": "방송 요약의 Battle Pass 이야기에서 Outlaw Nelly와 Quick Draw에게 배신당한 인물로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "nelly-story",
+        "subject": "nelly",
+        "aspect": "story_preview",
+        "value": "방송 요약에서 Quick Draw와 함께 Vulture를 배신하고 DeSalle로 간 인물로 소개된다.",
+        "statement": "방송 요약에서 Quick Draw와 함께 Vulture를 배신하고 DeSalle로 간 인물로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "quick-story",
+        "subject": "quick",
+        "aspect": "story_preview",
+        "value": "방송 요약에서 Outlaw Nelly와 함께 Vulture를 배신하고 DeSalle로 간 인물로 소개된다.",
+        "statement": "방송 요약에서 Outlaw Nelly와 함께 Vulture를 배신하고 DeSalle로 간 인물로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "pearl-character-story",
+        "subject": "pearl-character",
+        "aspect": "story_preview",
+        "value": "방송 요약에서 농장을 되찾기 위해 몫을 조건으로 합류한 인물로 소개된다.",
+        "statement": "방송 요약에서 농장을 되찾기 위해 몫을 조건으로 합류한 인물로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "lawles-story",
+        "subject": "lawles",
+        "aspect": "story_preview",
+        "value": "무료 이야기 도전으로 다른 두 무법자의 관점에서 만남을 다룬다고 소개된다.",
+        "statement": "무료 이야기 도전으로 다른 두 무법자의 관점에서 만남을 다룬다고 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Battle Pass follows the Vulture, Outlaw Nelly and Quick Draw. The pair betrayed the Vulture and went to DeSalle after a haul he tipped them off to. Pearl wants her plantation back and joins them for a cut. Her DLC, Pearl of the Bayou, is due December 9. The free The Lawles Noon story challenge tells the encounter from another pair of outlaws’ perspective. Battle Pass story · 48:02"
+          }
+        ]
+      },
+      {
+        "key": "prosper-skin",
+        "subject": "prosper",
+        "aspect": "skin_preview",
+        "value": "Medical Pack용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Medical Pack용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Prosper for the Medical Pack and The Mallard for the 1865 Carbine."
+          }
+        ]
+      },
+      {
+        "key": "mallard-skin",
+        "subject": "mallard",
+        "aspect": "skin_preview",
+        "value": "1865 Carbine용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "1865 Carbine용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Prosper for the Medical Pack and The Mallard for the 1865 Carbine."
+          }
+        ]
+      },
+      {
+        "key": "cold-skin",
+        "subject": "cold",
+        "aspect": "skin_preview",
+        "value": "Recovery Shot용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Recovery Shot용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Out in the Cold for the Recovery Shot and Frosty Reception for the Sparks Sniper."
+          }
+        ]
+      },
+      {
+        "key": "frosty-skin",
+        "subject": "frosty",
+        "aspect": "skin_preview",
+        "value": "Sparks Sniper용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Sparks Sniper용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Out in the Cold for the Recovery Shot and Frosty Reception for the Sparks Sniper."
+          }
+        ]
+      },
+      {
+        "key": "sentry-skin",
+        "subject": "sentry",
+        "aspect": "skin_preview",
+        "value": "Bear Trap용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Bear Trap용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "tar-skin",
+        "subject": "tar",
+        "aspect": "skin_preview",
+        "value": "Uppercut용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Uppercut용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "silent-skin",
+        "subject": "silent",
+        "aspect": "skin_preview",
+        "value": "Krag Silencer용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "statement": "Krag Silencer용 Battle Pass 스킨으로 방송 요약에 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Scavengers Sentry for the Bear Trap, Tar and Feather for the Uppercut and Silent Scrutiny for the Krag Silencer. All seven skins on stream · 49:02"
+          }
+        ]
+      },
+      {
+        "key": "stocking-preview",
+        "subject": "stocking",
+        "aspect": "spawn_preview",
+        "value": "봉투 스폰에서 등장할 수 있고 일부는 폭발한다고 요약한다.",
+        "statement": "봉투 스폰에서 등장할 수 있고 일부는 폭발한다고 요약한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Five locations per map get holiday decorations. Extracting with the Coal Bearer’s crate earns rewards, but the bells give the carrier away from up to 20 metres. Krampus stockings can also turn up at envelope spawns, and some explode. Crate and stockings · 45:33"
+          }
+        ]
+      },
+      {
+        "key": "ursa-return",
+        "subject": "ursa",
+        "aspect": "return_preview",
+        "value": "방송 요약은 Murder Circus 귀환과 함께 Ursa Mortis의 재등장을 예고한다.",
+        "statement": "방송 요약은 Murder Circus 귀환과 함께 Ursa Mortis의 재등장을 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "striker-return",
+        "subject": "striker",
+        "aspect": "return_preview",
+        "value": "방송 요약은 Murder Circus 귀환과 함께 High Striker의 재등장을 예고한다.",
+        "statement": "방송 요약은 Murder Circus 귀환과 함께 High Striker의 재등장을 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "teller-return",
+        "subject": "teller",
+        "aspect": "return_preview",
+        "value": "방송 요약은 Murder Circus 귀환과 함께 Fortune Teller의 재등장을 예고한다.",
+        "statement": "방송 요약은 Murder Circus 귀환과 함께 Fortune Teller의 재등장을 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The Murder Circus returns with Ursa Mortis, the High Striker, the Fortune Teller and the balloons. The community event is The Third Act."
+          }
+        ]
+      },
+      {
+        "key": "music-release",
+        "subject": "music",
+        "aspect": "release_preview",
+        "value": "12월 7일 4곡 발매를 예고하며 트레일러에 쓰인 Follow Me to Hell 버전을 포함한다고 요약한다. 연도는 날짜 필드로 추정하지 않는다.",
+        "statement": "12월 7일 4곡 발매를 예고하며 트레일러에 쓰인 Follow Me to Hell 버전을 포함한다고 요약한다. 연도는 날짜 필드로 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Metelitsa, a hired killer who works for the bounty backers in Colorado, comes in Fury and Frost variants in a Blood Bond bundle. Port Sulphur Band’s four-track release is due December 7, including the version of Follow Me to Hell heard in the trailer. Metelitsa and the event music · 51:37"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "deus-nitro",
+        "from": "deus",
+        "to": "nitro",
+        "type": "part_of",
+        "statement": "Deus Sanguinis는 Nitro Express용 스킨으로 소개된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The dynamic Deus Sanguinis skin changes as you kill Hunters or AI enemies. It gives the Nitro Express a triangular sight which the developers say takes up the same visual space as the original, plus custom inspect and reload animations. Nitro in action · 55:22"
+          }
+        ]
+      },
+      {
+        "key": "lemat-update",
+        "from": "lemat",
+        "to": "update",
+        "type": "changed_by",
+        "statement": "2.10 밸런스 변경 예고 대상이다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "The LeMat remained strong after its 2.9 adjustment. In 2.10 its revolver rounds lose a little damage and muzzle velocity. For the shotgun barrel, the developers chose to cut spare ammo so that the shot itself stays reliable. The developers’ reasoning · 38:23"
+          }
+        ]
+      },
+      {
+        "key": "avtomat-update",
+        "from": "avtomat",
+        "to": "update",
+        "type": "changed_by",
+        "statement": "2.10 밸런스 변경 예고 대상이다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Moving the Avtomat and Nitro to five slots filled a standard loadout without improving their stats. To offset losing a second weapon, both get cheaper and the Nitro hits harder at range. Crytek didn’t give prices. Inventory cost · 39:50"
+          }
+        ]
+      },
+      {
+        "key": "nitro-update",
+        "from": "nitro",
+        "to": "update",
+        "type": "changed_by",
+        "statement": "2.10 밸런스 변경 예고 대상이다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-31a8e1086955b4e93c9f716b",
+            "quote": "Moving the Avtomat and Nitro to five slots filled a standard loadout without improving their stats. To offset losing a second weapon, both get cheaper and the Nitro hits harder at range. Crytek didn’t give prices. Inventory cost · 39:50"
+          }
+        ]
+      }
+    ]
+  }
+}

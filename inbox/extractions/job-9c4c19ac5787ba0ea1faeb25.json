@@ -1,0 +1,45 @@
+{
+  "jobId": "job-9c4c19ac5787ba0ea1faeb25",
+  "sourceHash": "4ba231a33f1548ce6db722135d67cd104ad90618716a8536cc6f915f361eba5f",
+  "extraction": {
+    "entities": [
+      {
+        "key": "event",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e60adfb64ca70da57910288a",
+            "quote": "Steam :: Hunt: Showdown 1896 :: Carrion's Call starts December 8th"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "start-preview",
+        "subject": "event",
+        "aspect": "announced_start",
+        "value": "Steam 공지 제목은 Carrion's Call이 12월 8일 시작한다고 예고한다. 수집된 본문에는 연도·종료일·실제 적용 확인이 없다.",
+        "statement": "Steam 공지 제목은 Carrion's Call이 12월 8일 시작한다고 예고한다. 수집된 본문에는 연도·종료일·실제 적용 확인이 없다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e60adfb64ca70da57910288a",
+            "quote": "Steam :: Hunt: Showdown 1896 :: Carrion's Call starts December 8th"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

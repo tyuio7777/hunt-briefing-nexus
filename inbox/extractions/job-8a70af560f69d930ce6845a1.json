@@ -1,0 +1,1506 @@
+{
+  "jobId": "job-8a70af560f69d930ce6845a1",
+  "sourceHash": "96e6384cb942d1e0559f4f8769a45777ae6eab68b5a9bb5b59c46dab751c5841",
+  "extraction": {
+    "entities": [
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Carrion's Call 개발자 방송에서 Crytek는 12월 8일 적용될 Update 2.10의 핵심을 공개했다. 우선순위가 높은 수정 116건, 약 20개 위치의 끼임·가시성 문제, 점프 사격 정확도·NPC·튜토리얼·수풀 모션 블러 수정이 예고됐다. 전체 수치는 정식 패치 노트에서 다시 확인해야 한다."
+          }
+        ]
+      },
+      {
+        "key": "event",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 Steam 공지는 Carrion's Call의 12월 8일 시작을 확정했고, 개발자 방송은 세 Chapter의 방향을 공개했다. Chapter 1은 DeSalle 강도극과 겨울 이벤트, Chapter 2는 Blood Syringe와 The Traitorous Moon, Chapter 3은 Murder Circus 귀환과 9주년 흐름으로 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "loot",
+        "label": "사망 Hunter 루팅",
+        "kind": "system",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "가장 큰 플레이 변화는 사망한 Hunter를 수색할 때 도구 충전 1회와 소모품 1개를 가져올 수 있다는 점이다. First Aid Kit 충전이나 Fire Bomb 같은 소모품이 실제로 이동하며, Tarot Card가 우선되고 Derringer 계열 탄약은 제외된다. 일반 수색에서 가져올 품목이 없으면 Hunt Dollars를 지급한다. Packmule은 별도의 추가 추첨을 제공하지만 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "pack",
+        "label": "Packmule",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "가장 큰 플레이 변화는 사망한 Hunter를 수색할 때 도구 충전 1회와 소모품 1개를 가져올 수 있다는 점이다. First Aid Kit 충전이나 Fire Bomb 같은 소모품이 실제로 이동하며, Tarot Card가 우선되고 Derringer 계열 탄약은 제외된다. 일반 수색에서 가져올 품목이 없으면 Hunt Dollars를 지급한다. Packmule은 별도의 추가 추첨을 제공하지만 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "CryID 친구 기능도 알파 단계로 들어간다. 플랫폼 이름으로 ID가 만들어지고 최근 매치 상대를 플랫폼 친구 추가 없이 초대할 수 있지만, PC와 콘솔의 매칭 풀은 계속 분리되며 크로스 진행은 없다."
+          }
+        ]
+      },
+      {
+        "key": "lemat",
+        "label": "LeMat Pistol",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Pistol",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 방송에서 LeMat Pistol은 리볼버 탄의 피해와 탄속이 낮아지고, 산탄 예비탄은 2발에서 1발로, Slug는 장전된 1발만 남는 방향이 제시됐다. LeMat Carbine은 같은 방식으로 바뀌지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "carbine",
+        "label": "LeMat Carbine",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Carbine",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 방송에서 LeMat Pistol은 리볼버 탄의 피해와 탄속이 낮아지고, 산탄 예비탄은 2발에서 1발로, Slug는 장전된 1발만 남는 방향이 제시됐다. LeMat Carbine은 같은 방식으로 바뀌지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "avtomat",
+        "label": "Avtomat",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "5슬롯 무기가 된 Avtomat과 Nitro Express는 가격이 내려간다. Nitro는 거리 피해 유지가 좋아지고 약 15m에서 팔 한 발 다운 가능성이 제시됐으며, Meathead 한 발 처치 안정성도 높아진다. 정확한 가격은 방송에서 공개되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "nitro",
+        "label": "Nitro Express",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "5슬롯 무기가 된 Avtomat과 Nitro Express는 가격이 내려간다. Nitro는 거리 피해 유지가 좋아지고 약 15m에서 팔 한 발 다운 가능성이 제시됐으며, Meathead 한 발 처치 안정성도 높아진다. 정확한 가격은 방송에서 공개되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "bayonet",
+        "label": "Bayonet",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "label": "Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "heavy",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "map",
+        "label": "Map Fragment",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Map Fragment는 전체 지도가 가려진 상황에서 봉투 스폰이나 Supply Point의 가방을 조사해 숨은 위치 하나를 드러낸다. Military Supply Point에는 희귀 특수탄 교환 상자 스폰 위치가 추가된다."
+          }
+        ]
+      },
+      {
+        "key": "supply",
+        "label": "Military Supply Point",
+        "kind": "location",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Map Fragment는 전체 지도가 가려진 상황에서 봉투 스폰이나 Supply Point의 가방을 조사해 숨은 위치 하나를 드러낸다. Military Supply Point에는 희귀 특수탄 교환 상자 스폰 위치가 추가된다."
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "group": "events",
+        "scope": "DLC · Carrion’s Call Chapter 1",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Carrion's Call 및 Update 2.10 적용은 12월 8일, Pearl of the Bayou DLC 출시는 12월 9일, Winter's Gift 시작은 12월 15일이다. Carrion's Call 전체 종료일은 아직 확정되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "winter",
+        "label": "Winter's Gift",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 1",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Chapter 1의 Winter's Gift 공동 이벤트는 12월 15일 시작한다. 화물 상자와 Krampus Stocking을 모아 다섯 단계를 진행하며, 무작위 Avatar·Charm·Frostflower Badge·Legendary Skin·Legendary Hunter 순으로 보상이 제시됐다."
+          }
+        ]
+      },
+      {
+        "key": "blood",
+        "label": "Blood Syringe",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 Steam 공지는 Carrion's Call의 12월 8일 시작을 확정했고, 개발자 방송은 세 Chapter의 방향을 공개했다. Chapter 1은 DeSalle 강도극과 겨울 이벤트, Chapter 2는 Blood Syringe와 The Traitorous Moon, Chapter 3은 Murder Circus 귀환과 9주년 흐름으로 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "moon",
+        "label": "The Traitorous Moon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 2 Chronicle",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 Steam 공지는 Carrion's Call의 12월 8일 시작을 확정했고, 개발자 방송은 세 Chapter의 방향을 공개했다. Chapter 1은 DeSalle 강도극과 겨울 이벤트, Chapter 2는 Blood Syringe와 The Traitorous Moon, Chapter 3은 Murder Circus 귀환과 9주년 흐름으로 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "circus",
+        "label": "Murder Circus",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 3 귀환",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 Steam 공지는 Carrion's Call의 12월 8일 시작을 확정했고, 개발자 방송은 세 Chapter의 방향을 공개했다. Chapter 1은 DeSalle 강도극과 겨울 이벤트, Chapter 2는 Blood Syringe와 The Traitorous Moon, Chapter 3은 Murder Circus 귀환과 9주년 흐름으로 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "water",
+        "label": "Thicker Than Water",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 2",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "January의 Thicker Than Water와 Chapter 3의 The Third Act도 방송에 등장했지만 월 단위·순서만 제시됐다. 정확한 개시일은 후속 발표를 기다려야 한다."
+          }
+        ]
+      },
+      {
+        "key": "act",
+        "label": "The Third Act",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 3",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "January의 Thicker Than Water와 Chapter 3의 The Third Act도 방송에 등장했지만 월 단위·순서만 제시됐다. 정확한 개시일은 후속 발표를 기다려야 한다."
+          }
+        ]
+      },
+      {
+        "key": "stage5",
+        "label": "Reap the Harvest Stage 5",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament · Stage 5",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayou Ledger 실시간 집계는 12월 5일 오전 브리핑 확인 시 468,218,816 / 500,000,000점, Stage 5 of 5, 94%를 표시했다. Random Legendary Skin까지 31,781,184점이 남아 있다."
+          }
+        ]
+      },
+      {
+        "key": "steamdb",
+        "label": "SteamDB 12월 4일 앱 변경 관측",
+        "kind": "topic",
+        "group": "rumors",
+        "scope": "2026-12-05 브리핑 · 본편 및 테스트 서버 별도 관측",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "SteamDB 패키지 내 앱 목록과 본편 앱 정보·테스트 서버 앱 정보는 Hunt 본편을 12월 4일 10:04:53 UTC(19:04:53 KST), 테스트 서버를 같은 날 09:48:54 UTC(18:48:54 KST)에 갱신된 것으로 표시한다. 패키지 자체의 갱신과 앱 레코드 변경은 서로 다르다. 12월 8일 Update 2.10 적용을 앞둔 시점과 맞지만, 이 기록만으로 live build 사전 배포를 확정할 수는 없다."
+          }
+        ]
+      },
+      {
+        "key": "lancaster",
+        "label": "Lancaster 계열 커뮤니티 평가",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "2026-12-05 브리핑에 인용된 토론",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "🇰🇷 한국 — Lancaster 장점 토론과 실전 비판 글은 Cleaver 해금 이후에도 연사력과 재장전 부담을 서로 다르게 평가한다."
+          }
+        ]
+      },
+      {
+        "key": "global",
+        "label": "Carrion's Call 방송 커뮤니티 반응",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "2026-12-05 브리핑에 인용된 토론",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "🇺🇸 북미 / 글로벌 — 개발자 방송 하이라이트 토론에서 루팅 개편·CryID·116개 수정·겨울 이벤트에 대한 기대와 우려가 함께 나타났다."
+          }
+        ]
+      },
+      {
+        "key": "psych-video",
+        "label": "Absolute insane plays and turning Fort Carmick into a GRAVEYARD - Solo Hunt Gameplay",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Psychoghost Gaming · 2026-11-27 KST 표기 영상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Psychoghost Gaming · 유튜브 최신/화제 동영상 — Absolute insane plays and turning Fort Carmick into a GRAVEYARD - Solo Hunt Gameplay · 2026-11-27 KST"
+          }
+        ]
+      },
+      {
+        "key": "rex-video",
+        "label": "THIS Is How You Make A FORTUNE After A Lobby Wipe!",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "REXNOR · 2026-11-25 KST 표기 영상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "REXNOR · 유튜브 최신/화제 동영상 — THIS Is How You Make A FORTUNE After A Lobby Wipe! | Hunt: Showdown 1896 · 2026-11-25 KST"
+          }
+        ]
+      },
+      {
+        "key": "toxic-video",
+        "label": "Crytek is spoiling us now..",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Toxic Pancake · 2026-11-26 KST 표기 영상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Toxic Pancake · 유튜브 최신/화제 동영상 — Crytek is spoiling us now.. · 2026-11-26 KST"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-blood-testament",
+        "label": "Blood Testament",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-blood-testament · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-blood-testament-chapter-3-start",
+        "label": "Blood Testament Chapter 3 적용",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-blood-testament-chapter-3-start · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-as-the-crow-carves-legacy-chronicle-launch",
+        "label": "As the Crow Carves 시작 (커뮤니티 기록)",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-as-the-crow-carves-legacy-chronicle-launch · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-start",
+        "label": "Reap the Harvest 개시 (공식 안내 기준)",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-reap-the-harvest-start · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-emergency-backend-maintenance-2026-11-20",
+        "label": "긴급 백엔드 점검",
+        "kind": "update",
+        "group": "events",
+        "scope": "hunt-emergency-backend-maintenance-2026-11-20 · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-2-lancaster-unlock",
+        "label": "Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-reap-the-harvest-stage-2-lancaster-unlock · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-3-reward-unlock",
+        "label": "Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-reap-the-harvest-stage-3-reward-unlock · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-steam-awards-labor-of-love-nomination-2026",
+        "label": "Steam Awards · Labor of Love 후보 추천 마감",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-steam-awards-labor-of-love-nomination-2026 · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-4-cleaver-unlock",
+        "label": "Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-reap-the-harvest-stage-4-cleaver-unlock · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-carrions-call-developer-livestream-2026-12-02",
+        "label": "Carrion's Call 개발자 방송",
+        "kind": "event",
+        "group": "events",
+        "scope": "hunt-carrions-call-developer-livestream-2026-12-02 · 2026년 회차",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "fixes",
+        "subject": "update",
+        "aspect": "fixes_preview",
+        "value": "브리핑은 116개 우선 수정과 약 20개 위치 문제 및 점프 사격·NPC·튜토리얼·수풀 모션 블러 수정을 예고했다고 전한다. 실제 적용 확인은 아니다.",
+        "statement": "브리핑은 116개 우선 수정과 약 20개 위치 문제 및 점프 사격·NPC·튜토리얼·수풀 모션 블러 수정을 예고했다고 전한다. 실제 적용 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Carrion's Call 개발자 방송에서 Crytek는 12월 8일 적용될 Update 2.10의 핵심을 공개했다. 우선순위가 높은 수정 116건, 약 20개 위치의 끼임·가시성 문제, 점프 사격 정확도·NPC·튜토리얼·수풀 모션 블러 수정이 예고됐다. 전체 수치는 정식 패치 노트에서 다시 확인해야 한다."
+          }
+        ]
+      },
+      {
+        "key": "chapters",
+        "subject": "event",
+        "aspect": "structure_preview",
+        "value": "브리핑은 Chapter 1의 DeSalle 강도극·겨울 이벤트, Chapter 2의 Blood Syringe·The Traitorous Moon, Chapter 3의 Murder Circus 귀환·9주년 흐름을 전한다.",
+        "statement": "브리핑은 Chapter 1의 DeSalle 강도극·겨울 이벤트, Chapter 2의 Blood Syringe·The Traitorous Moon, Chapter 3의 Murder Circus 귀환·9주년 흐름을 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 Steam 공지는 Carrion's Call의 12월 8일 시작을 확정했고, 개발자 방송은 세 Chapter의 방향을 공개했다. Chapter 1은 DeSalle 강도극과 겨울 이벤트, Chapter 2는 Blood Syringe와 The Traitorous Moon, Chapter 3은 Murder Circus 귀환과 9주년 흐름으로 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "loot-preview",
+        "subject": "loot",
+        "aspect": "mechanics_preview",
+        "value": "브리핑은 수색당 도구 충전 1회와 소모품 1개 이동, Tarot Card 우선, Derringer 탄약 제외, 일반 빈 수색의 Hunt Dollars 지급을 방송 예고로 전한다.",
+        "statement": "브리핑은 수색당 도구 충전 1회와 소모품 1개 이동, Tarot Card 우선, Derringer 탄약 제외, 일반 빈 수색의 Hunt Dollars 지급을 방송 예고로 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "가장 큰 플레이 변화는 사망한 Hunter를 수색할 때 도구 충전 1회와 소모품 1개를 가져올 수 있다는 점이다. First Aid Kit 충전이나 Fire Bomb 같은 소모품이 실제로 이동하며, Tarot Card가 우선되고 Derringer 계열 탄약은 제외된다. 일반 수색에서 가져올 품목이 없으면 Hunt Dollars를 지급한다. Packmule은 별도의 추가 추첨을 제공하지만 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "pack-preview",
+        "subject": "pack",
+        "aspect": "mechanics_preview",
+        "value": "별도 추가 추첨을 제공하되 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다는 방송 예고.",
+        "statement": "별도 추가 추첨을 제공하되 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다는 방송 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "가장 큰 플레이 변화는 사망한 Hunter를 수색할 때 도구 충전 1회와 소모품 1개를 가져올 수 있다는 점이다. First Aid Kit 충전이나 Fire Bomb 같은 소모품이 실제로 이동하며, Tarot Card가 우선되고 Derringer 계열 탄약은 제외된다. 일반 수색에서 가져올 품목이 없으면 Hunt Dollars를 지급한다. Packmule은 별도의 추가 추첨을 제공하지만 추가 추첨의 빈 결과에는 Hunt Dollars를 지급하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "cryid-preview",
+        "subject": "cryid",
+        "aspect": "alpha_preview",
+        "value": "플랫폼 이름 기반 ID와 최근 매치 상대 초대를 예고하며 PC·콘솔 매칭 풀 분리 및 크로스 진행 부재를 전한다.",
+        "statement": "플랫폼 이름 기반 ID와 최근 매치 상대 초대를 예고하며 PC·콘솔 매칭 풀 분리 및 크로스 진행 부재를 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "CryID 친구 기능도 알파 단계로 들어간다. 플랫폼 이름으로 ID가 만들어지고 최근 매치 상대를 플랫폼 친구 추가 없이 초대할 수 있지만, PC와 콘솔의 매칭 풀은 계속 분리되며 크로스 진행은 없다."
+          }
+        ]
+      },
+      {
+        "key": "lemat-preview",
+        "subject": "lemat",
+        "aspect": "balance_preview",
+        "value": "리볼버 피해·탄속 감소, 산탄 예비탄 2발에서 1발로 감소, Slug 장전 1발만 유지하는 방송 예고.",
+        "statement": "리볼버 피해·탄속 감소, 산탄 예비탄 2발에서 1발로 감소, Slug 장전 1발만 유지하는 방송 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 방송에서 LeMat Pistol은 리볼버 탄의 피해와 탄속이 낮아지고, 산탄 예비탄은 2발에서 1발로, Slug는 장전된 1발만 남는 방향이 제시됐다. LeMat Carbine은 같은 방식으로 바뀌지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "carbine-preview",
+        "subject": "carbine",
+        "aspect": "balance_preview",
+        "value": "LeMat Carbine은 Pistol과 같은 방식으로 바뀌지 않는다는 방송 예고.",
+        "statement": "LeMat Carbine은 Pistol과 같은 방식으로 바뀌지 않는다는 방송 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "공식 방송에서 LeMat Pistol은 리볼버 탄의 피해와 탄속이 낮아지고, 산탄 예비탄은 2발에서 1발로, Slug는 장전된 1발만 남는 방향이 제시됐다. LeMat Carbine은 같은 방식으로 바뀌지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "avtomat-preview",
+        "subject": "avtomat",
+        "aspect": "price_preview",
+        "value": "5슬롯 Avtomat 가격 인하가 예고됐으나 정확한 가격은 미공개라고 전한다.",
+        "statement": "5슬롯 Avtomat 가격 인하가 예고됐으나 정확한 가격은 미공개라고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "5슬롯 무기가 된 Avtomat과 Nitro Express는 가격이 내려간다. Nitro는 거리 피해 유지가 좋아지고 약 15m에서 팔 한 발 다운 가능성이 제시됐으며, Meathead 한 발 처치 안정성도 높아진다. 정확한 가격은 방송에서 공개되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "nitro-preview",
+        "subject": "nitro",
+        "aspect": "balance_preview",
+        "value": "가격 인하·거리 피해 유지 개선·약 15m 팔 한 발 다운 가능성·Meathead 한 발 처치 안정성 개선 예고이며 가격은 미공개.",
+        "statement": "가격 인하·거리 피해 유지 개선·약 15m 팔 한 발 다운 가능성·Meathead 한 발 처치 안정성 개선 예고이며 가격은 미공개.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "5슬롯 무기가 된 Avtomat과 Nitro Express는 가격이 내려간다. Nitro는 거리 피해 유지가 좋아지고 약 15m에서 팔 한 발 다운 가능성이 제시됐으며, Meathead 한 발 처치 안정성도 높아진다. 정확한 가격은 방송에서 공개되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "bayonet-preview",
+        "subject": "bayonet",
+        "aspect": "melee_preview",
+        "value": "피해·스태미나 조정과 Armored 약점 한 번 처치 방향이 소개됐다고 전한다.",
+        "statement": "피해·스태미나 조정과 Armored 약점 한 번 처치 방향이 소개됐다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "knife-preview",
+        "subject": "knife",
+        "aspect": "melee_preview",
+        "value": "피해·스태미나 조정과 가벼운 공격으로 Grunt 머리 한 번 처치 방향이 소개됐다고 전한다.",
+        "statement": "피해·스태미나 조정과 가벼운 공격으로 Grunt 머리 한 번 처치 방향이 소개됐다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "heavy-preview",
+        "subject": "heavy",
+        "aspect": "melee_preview",
+        "value": "피해·스태미나 조정 대상으로 소개됐다고 전한다.",
+        "statement": "피해·스태미나 조정 대상으로 소개됐다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayonet·Knife·Heavy Knife를 포함한 피해·스태미나 조정이 진행된다. 예시로 일반 Knife의 가벼운 공격이 Grunt 머리를 한 번에 처치하고, Bayonet은 Armored 약점을 한 번에 처리하는 방향이 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "map-preview",
+        "subject": "map",
+        "aspect": "mechanics_preview",
+        "value": "전체 지도가 가려졌을 때 봉투 스폰이나 Supply Point 가방을 조사해 숨은 위치 하나를 드러낸다는 예고.",
+        "statement": "전체 지도가 가려졌을 때 봉투 스폰이나 Supply Point 가방을 조사해 숨은 위치 하나를 드러낸다는 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Map Fragment는 전체 지도가 가려진 상황에서 봉투 스폰이나 Supply Point의 가방을 조사해 숨은 위치 하나를 드러낸다. Military Supply Point에는 희귀 특수탄 교환 상자 스폰 위치가 추가된다."
+          }
+        ]
+      },
+      {
+        "key": "supply-preview",
+        "subject": "supply",
+        "aspect": "spawn_preview",
+        "value": "희귀 특수탄 교환 상자 스폰 위치 추가 예고.",
+        "statement": "희귀 특수탄 교환 상자 스폰 위치 추가 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Map Fragment는 전체 지도가 가려진 상황에서 봉투 스폰이나 Supply Point의 가방을 조사해 숨은 위치 하나를 드러낸다. Military Supply Point에는 희귀 특수탄 교환 상자 스폰 위치가 추가된다."
+          }
+        ]
+      },
+      {
+        "key": "winter-preview",
+        "subject": "winter",
+        "aspect": "rewards_preview",
+        "value": "화물 상자와 Krampus Stocking을 모아 5단계를 진행하며 무작위 Avatar·Charm·Frostflower Badge·Legendary Skin·Legendary Hunter 순 보상 예고.",
+        "statement": "화물 상자와 Krampus Stocking을 모아 5단계를 진행하며 무작위 Avatar·Charm·Frostflower Badge·Legendary Skin·Legendary Hunter 순 보상 예고.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Chapter 1의 Winter's Gift 공동 이벤트는 12월 15일 시작한다. 화물 상자와 Krampus Stocking을 모아 다섯 단계를 진행하며, 무작위 Avatar·Charm·Frostflower Badge·Legendary Skin·Legendary Hunter 순으로 보상이 제시됐다."
+          }
+        ]
+      },
+      {
+        "key": "unknown-dates",
+        "subject": "event",
+        "aspect": "schedule_uncertainty",
+        "value": "브리핑 당시 Chapter 2·3의 정확한 시작일은 공개되지 않았다고 전한다.",
+        "statement": "브리핑 당시 Chapter 2·3의 정확한 시작일은 공개되지 않았다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Chapter 2와 Chapter 3의 정확한 시작일은 방송에서 공개되지 않았다. 1월 Thicker Than Water 공동 이벤트와 Murder Circus 귀환은 예고됐지만 세부 일정은 미정이다."
+          }
+        ]
+      },
+      {
+        "key": "unknown-end",
+        "subject": "event",
+        "aspect": "end_uncertainty",
+        "value": "브리핑 당시 Carrion's Call 전체 종료일은 확정되지 않았다고 전한다.",
+        "statement": "브리핑 당시 Carrion's Call 전체 종료일은 확정되지 않았다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Carrion's Call 및 Update 2.10 적용은 12월 8일, Pearl of the Bayou DLC 출시는 12월 9일, Winter's Gift 시작은 12월 15일이다. Carrion's Call 전체 종료일은 아직 확정되지 않았다."
+          }
+        ]
+      },
+      {
+        "key": "blood-arrival",
+        "subject": "blood",
+        "aspect": "introduction_preview",
+        "value": "Chapter 2 첫날 도입을 예고했지만 Chapter 2의 날짜는 공개되지 않았다고 전한다.",
+        "statement": "Chapter 2 첫날 도입을 예고했지만 Chapter 2의 날짜는 공개되지 않았다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "개발자 방송은 Carrion's Call의 세 Chapter를 소개했지만 Chapter 2와 Chapter 3의 정확한 시작일은 공개하지 않았다. Blood Syringe가 Chapter 2 첫날 들어오고 Chapter 3에서 Murder Circus가 돌아온다는 내용은 확인됐어도 날짜 계산 근거는 아니다."
+          }
+        ]
+      },
+      {
+        "key": "circus-return",
+        "subject": "circus",
+        "aspect": "return_preview",
+        "value": "Chapter 3에서의 귀환 예고이며 시작일은 공개되지 않았다고 전한다.",
+        "statement": "Chapter 3에서의 귀환 예고이며 시작일은 공개되지 않았다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "개발자 방송은 Carrion's Call의 세 Chapter를 소개했지만 Chapter 2와 Chapter 3의 정확한 시작일은 공개하지 않았다. Blood Syringe가 Chapter 2 첫날 들어오고 Chapter 3에서 Murder Circus가 돌아온다는 내용은 확인됐어도 날짜 계산 근거는 아니다."
+          }
+        ]
+      },
+      {
+        "key": "water-month",
+        "subject": "water",
+        "aspect": "schedule_preview",
+        "value": "1월 공동 이벤트로 소개됐으나 정확한 개시일은 미정이라고 전한다.",
+        "statement": "1월 공동 이벤트로 소개됐으나 정확한 개시일은 미정이라고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "January의 Thicker Than Water와 Chapter 3의 The Third Act도 방송에 등장했지만 월 단위·순서만 제시됐다. 정확한 개시일은 후속 발표를 기다려야 한다."
+          }
+        ]
+      },
+      {
+        "key": "act-order",
+        "subject": "act",
+        "aspect": "schedule_preview",
+        "value": "Chapter 3에 등장하지만 정확한 개시일은 미정이라고 전한다.",
+        "statement": "Chapter 3에 등장하지만 정확한 개시일은 미정이라고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "January의 Thicker Than Water와 Chapter 3의 The Third Act도 방송에 등장했지만 월 단위·순서만 제시됐다. 정확한 개시일은 후속 발표를 기다려야 한다."
+          }
+        ]
+      },
+      {
+        "key": "stage-observation",
+        "subject": "stage5",
+        "aspect": "progress_observation",
+        "value": "12월 5일 오전 브리핑 확인 시 Bayou Ledger가 468,218,816 / 500,000,000점·94%를 표시했고 Random Legendary Skin까지 31,781,184점이 남았다는 관측이다.",
+        "statement": "12월 5일 오전 브리핑 확인 시 Bayou Ledger가 468,218,816 / 500,000,000점·94%를 표시했고 Random Legendary Skin까지 31,781,184점이 남았다는 관측이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Bayou Ledger 실시간 집계는 12월 5일 오전 브리핑 확인 시 468,218,816 / 500,000,000점, Stage 5 of 5, 94%를 표시했다. Random Legendary Skin까지 31,781,184점이 남아 있다."
+          }
+        ]
+      },
+      {
+        "key": "stage-completion",
+        "subject": "stage5",
+        "aspect": "completion_uncertainty",
+        "value": "브리핑 당시 커뮤니티 위키의 Stage 5 완료일이 비어 있어 완료 날짜를 확인하지 못했다.",
+        "statement": "브리핑 당시 커뮤니티 위키의 Stage 5 완료일이 비어 있어 완료 날짜를 확인하지 못했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "커뮤니티 위키는 Stage 5 완료일을 아직 비워 두고 있다. 따라서 최종 보상 일정은 미완료 상태로 유지하며, 진행 속도로 완료 날짜를 미리 등록하지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "db-observation",
+        "subject": "steamdb",
+        "aspect": "metadata_observation",
+        "value": "브리핑은 12월 4일 본편 10:04:53 UTC와 테스트 서버 09:48:54 UTC 앱 레코드 갱신을 전한다. 이 기록으로 live build 사전 배포를 확정하지 않는다.",
+        "statement": "브리핑은 12월 4일 본편 10:04:53 UTC와 테스트 서버 09:48:54 UTC 앱 레코드 갱신을 전한다. 이 기록으로 live build 사전 배포를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "SteamDB 패키지 내 앱 목록과 본편 앱 정보·테스트 서버 앱 정보는 Hunt 본편을 12월 4일 10:04:53 UTC(19:04:53 KST), 테스트 서버를 같은 날 09:48:54 UTC(18:48:54 KST)에 갱신된 것으로 표시한다. 패키지 자체의 갱신과 앱 레코드 변경은 서로 다르다. 12월 8일 Update 2.10 적용을 앞둔 시점과 맞지만, 이 기록만으로 live build 사전 배포를 확정할 수는 없다."
+          }
+        ]
+      },
+      {
+        "key": "db-link",
+        "subject": "steamdb",
+        "aspect": "update_link_uncertain",
+        "value": "Update 2.10과 시점은 겹치지만 연관성과 원인은 미확정이다.",
+        "statement": "Update 2.10과 시점은 겹치지만 연관성과 원인은 미확정이다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Update 2.10과 시점이 겹치는 보조 관측 신호지만 연관성과 원인은 미확정이다. 12월 8일 공식 패치 노트와 depot 변경 시각을 대조해 승격 여부를 판단한다."
+          }
+        ]
+      },
+      {
+        "key": "db-test",
+        "subject": "steamdb",
+        "aspect": "test_opening_uncertain",
+        "value": "테스트 서버 항목 갱신만 관측됐고 공개 테스트 일정은 확인되지 않았다.",
+        "statement": "테스트 서버 항목 갱신만 관측됐고 공개 테스트 일정은 확인되지 않았다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Test Server 항목도 같은 날 갱신됐으나 공개 테스트 일정은 확인되지 않았다. 별도의 테스트 서버 개장 일정으로 만들지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "lancaster-opinion",
+        "subject": "lancaster",
+        "aspect": "community_opinion",
+        "value": "인용된 한국 토론은 Cleaver 해금 후에도 연사력과 재장전 부담을 서로 다르게 평가했다고 전한다. 전체 여론으로 일반화하지 않는다.",
+        "statement": "인용된 한국 토론은 Cleaver 해금 후에도 연사력과 재장전 부담을 서로 다르게 평가했다고 전한다. 전체 여론으로 일반화하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "🇰🇷 한국 — Lancaster 장점 토론과 실전 비판 글은 Cleaver 해금 이후에도 연사력과 재장전 부담을 서로 다르게 평가한다."
+          }
+        ]
+      },
+      {
+        "key": "global-opinion",
+        "subject": "global",
+        "aspect": "community_opinion",
+        "value": "인용된 글로벌 토론에서 루팅·CryID·116개 수정·겨울 이벤트에 기대와 우려가 함께 있었다고 전한다.",
+        "statement": "인용된 글로벌 토론에서 루팅·CryID·116개 수정·겨울 이벤트에 기대와 우려가 함께 있었다고 전한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "🇺🇸 북미 / 글로벌 — 개발자 방송 하이라이트 토론에서 루팅 개편·CryID·116개 수정·겨울 이벤트에 대한 기대와 우려가 함께 나타났다."
+          }
+        ]
+      },
+      {
+        "key": "psych-content",
+        "subject": "psych-video",
+        "aspect": "video_description",
+        "value": "브리핑은 Fort Carmick 솔로 플레이에서 위치 변경과 재교전 흐름을 보여주는 영상으로 소개한다.",
+        "statement": "브리핑은 Fort Carmick 솔로 플레이에서 위치 변경과 재교전 흐름을 보여주는 영상으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Fort Carmick을 무대로 한 솔로 플레이다. 여러 팀이 얽힌 상황에서 위치를 바꾸고 재교전하는 흐름을 길게 보여준다. Update 2.10 이전 전투 템포를 비교할 수 있는 최근 Hunt 영상이다."
+          }
+        ]
+      },
+      {
+        "key": "rex-content",
+        "subject": "rex-video",
+        "aspect": "video_description",
+        "value": "브리핑은 로비 정리 뒤 수익 회수와 경제 판단을 다루는 영상으로 소개한다.",
+        "statement": "브리핑은 로비 정리 뒤 수익 회수와 경제 판단을 다루는 영상으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "로비 정리 뒤의 수익 회수와 경제 판단을 다룬다. Stage 보상·가격 조정이 이어지는 시점에도 생존과 추출이 실제 자금 흐름을 결정하는 과정을 볼 수 있다."
+          }
+        ]
+      },
+      {
+        "key": "toxic-content",
+        "subject": "toxic-video",
+        "aspect": "creator_opinion",
+        "value": "Lancaster 계열과 최신 콘텐츠의 콘솔 체감에 관한 제작자의 긍정적인 개인 평가로 소개한다. 정식 밸런스 결과가 아니다.",
+        "statement": "Lancaster 계열과 최신 콘텐츠의 콘솔 체감에 관한 제작자의 긍정적인 개인 평가로 소개한다. 정식 밸런스 결과가 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "Lancaster 계열과 최신 콘텐츠의 콘솔 체감을 다룬다. 제작자의 긍정적 평가는 개인적 경험이며, Update 2.10의 정식 밸런스 결과와는 분리해서 본다."
+          }
+        ]
+      },
+      {
+        "key": "event-schedule",
+        "subject": "event",
+        "aspect": "announced_start",
+        "value": "2026-12-08",
+        "statement": "브리핑 일정표는 2026-12-08를 예정 시작·출시일로 기록한다. 실제 적용 완료 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-carrions-call-start\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271704309599181\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Carrion's Call 이벤트와 Update 2.10 적용이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.\", \"title\": \"Carrion's Call 시작\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-carrions-call-start\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271704309599181\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Carrion's Call 이벤트와 Update 2.10 적용이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.\", \"title\": \"Carrion's Call 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "update-schedule",
+        "subject": "update",
+        "aspect": "announced_start",
+        "value": "2026-12-08",
+        "statement": "브리핑 일정표는 2026-12-08를 예정 시작·출시일로 기록한다. 실제 적용 완료 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-release\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"루팅 개편, 밸런스 조정, CryID 친구 알파와 다수의 버그 수정이 포함된 Update 2.10 적용일입니다.\", \"title\": \"Update 2.10 적용\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-release\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"루팅 개편, 밸런스 조정, CryID 친구 알파와 다수의 버그 수정이 포함된 Update 2.10 적용일입니다.\", \"title\": \"Update 2.10 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "pearl-schedule",
+        "subject": "pearl",
+        "aspect": "announced_start",
+        "value": "2026-12-09",
+        "statement": "브리핑 일정표는 2026-12-09를 예정 시작·출시일로 기록한다. 실제 적용 완료 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-09",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-09\", \"event_id\": \"hunt-pearl-of-the-bayou-dlc-release\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-09\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.\", \"title\": \"Pearl of the Bayou DLC 출시\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-09\", \"event_id\": \"hunt-pearl-of-the-bayou-dlc-release\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-09\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.\", \"title\": \"Pearl of the Bayou DLC 출시\"}"
+          }
+        ]
+      },
+      {
+        "key": "winter-schedule",
+        "subject": "winter",
+        "aspect": "announced_start",
+        "value": "2026-12-15",
+        "statement": "브리핑 일정표는 2026-12-15를 예정 시작·출시일로 기록한다. 실제 적용 완료 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-15",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-15\", \"event_id\": \"hunt-carrions-call-winters-gift-start\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-15\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.\", \"title\": \"Winter's Gift 시작\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-15\", \"event_id\": \"hunt-carrions-call-winters-gift-start\", \"source_url\": \"https://www.youtube.com/watch?v=U9kmB2ztl3w\", \"start_date\": \"2026-12-15\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.\", \"title\": \"Winter's Gift 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-blood-testament-date",
+        "subject": "calendar-hunt-blood-testament",
+        "aspect": "reported_schedule",
+        "value": "Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.",
+        "statement": "브리핑 일정표의 기록: Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-09-08",
+        "effectiveTo": "2026-12-08",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-blood-testament-chapter-3-start-date",
+        "subject": "calendar-hunt-blood-testament-chapter-3-start",
+        "aspect": "reported_schedule",
+        "value": "Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.",
+        "statement": "브리핑 일정표의 기록: Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-as-the-crow-carves-legacy-chronicle-launch-date",
+        "subject": "calendar-hunt-as-the-crow-carves-legacy-chronicle-launch",
+        "aspect": "reported_schedule",
+        "value": "커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.",
+        "statement": "브리핑 일정표의 기록: 커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-start-date",
+        "subject": "calendar-hunt-reap-the-harvest-start",
+        "aspect": "reported_schedule",
+        "value": "Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.",
+        "statement": "브리핑 일정표의 기록: Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-17",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-emergency-backend-maintenance-2026-11-20-date",
+        "subject": "calendar-hunt-emergency-backend-maintenance-2026-11-20",
+        "aspect": "reported_schedule",
+        "value": "데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.",
+        "statement": "브리핑 일정표의 기록: 데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-20",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-2-lancaster-unlock-date",
+        "subject": "calendar-hunt-reap-the-harvest-stage-2-lancaster-unlock",
+        "aspect": "reported_schedule",
+        "value": "커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "statement": "브리핑 일정표의 기록: 커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-21",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-3-reward-unlock-date",
+        "subject": "calendar-hunt-reap-the-harvest-stage-3-reward-unlock",
+        "aspect": "reported_schedule",
+        "value": "커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.",
+        "statement": "브리핑 일정표의 기록: 커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-26",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-steam-awards-labor-of-love-nomination-2026-date",
+        "subject": "calendar-hunt-steam-awards-labor-of-love-nomination-2026",
+        "aspect": "announced_deadline",
+        "value": "Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.",
+        "statement": "브리핑 일정표의 기록: Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "2026-12-01T03:00:00+09:00",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-reap-the-harvest-stage-4-cleaver-unlock-date",
+        "subject": "calendar-hunt-reap-the-harvest-stage-4-cleaver-unlock",
+        "aspect": "reported_schedule",
+        "value": "커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "statement": "브리핑 일정표의 기록: 커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-29",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "calendar-hunt-carrions-call-developer-livestream-2026-12-02-date",
+        "subject": "calendar-hunt-carrions-call-developer-livestream-2026-12-02",
+        "aspect": "reported_schedule",
+        "value": "공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.",
+        "statement": "브리핑 일정표의 기록: 공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-03T02:00:00+09:00",
+        "effectiveTo": "2026-12-03T05:30:00+09:00",
+        "dateEvidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-65d0460f39e43be5cffedecb",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
