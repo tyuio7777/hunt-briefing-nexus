@@ -1,0 +1,123 @@
+{
+  "jobId": "job-dc0a8dee0ce3cc220e93a591",
+  "sourceHash": "8418f8e5a4aa2262fff14a8c3f3e66c9d7c045b422e8e6b0428706d1c911f89e",
+  "reviewedExtractionHash": "9b77b9f9c9834caa5954d0dbc5345542c90267b15d43653595a43466e5b571a2",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "페이지 표제의 The Bayou Roster와 catalog의 동일 명칭·system 범위가 일치한다. 게임 자체와 구별한다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "season",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "제목과 period=blood-testament URL이 시즌 통계 페이지를 지시한다. 이벤트 자체나 특정 연도로 병합하지 않는다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "화면에 Reap the Harvest Stage 5가 명시된다. 연도가 없어 다른 회차와 통합하지 않은 범위가 적절하다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "index",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "뉴스 목록에 The Bayou Index가 지식 베이스로 명시된다. Roster와 별개 대상으로 유지한다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "contractor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "후원 기능을 소개하는 문단에 Contractor와 Company 탭이 명시되어 있다. 게임 캐릭터로 분류하지 않았다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "banisher",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "후원 기능 문단의 Banisher를 topic으로 한정했다. 동명의 게임 대상과 병합하지 않았다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "stats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "페이지 제목과 열 머리글이 시즌별·전체 KDA 및 킬·사망·도움·현상금 표시를 뒷받침한다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "service",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Leaderboard and player stats라는 원문이 통계·순위표 서비스 설명을 뒷받침한다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 5 문맥과 482,822,458/500,000,000·97% 표시가 일치한다. 관측값에 한정하며 현재 상태나 완료를 주장하지 않는다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "remaining",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "46 hours left가 그대로 표시되지만 기준 시각은 없다. 종료일 환산 없이 상대시간 관측으로 남겼다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "rate",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "+32.1M/day 표시가 일치한다. 예측이나 공식 달성 일정으로 확대하지 않았다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "index-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "뉴스 목록의 knowledge base 설명과 일치하며 현재 서비스 이용 가능성을 추가하지 않았다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "sharing",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도전과제 및 유료 후원자와 팀원 사이 혜택 공유가 문단에 명시되어 있다. 게임 보상 시스템과 혼동하지 않았다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "company",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Contractor adds a Company tab to the dossier를 정확히 요약한다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "overlays",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Banisher의 up to five overlays와 15 art styles를 최대 5개·15종으로 보존했다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "languages",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "both sites read in Portuguese and Italian이라는 문구를 두 사이트의 언어 지원 설명으로 한정했다. 원문 의미 대조이며 독립적인 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
