@@ -1,0 +1,32 @@
+{
+  "jobId": "job-5c2f12e7faf03095444855f4",
+  "sourceHash": "9c4ef203d5690f6483e9c933b3d85dd2a3a79ce90788de69e6060d35c9ed049e",
+  "reviewedExtractionHash": "a1859d6927e076eaf426b662a293027a06be3ab44c5a8c1b37bfb055d9921368",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 '한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'커뮤니티 수령 경험'는 게시글 본문의 해당 설명과 일치하고 '한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'게시글 종료 안내'는 게시글 본문의 해당 설명과 일치하고 '한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

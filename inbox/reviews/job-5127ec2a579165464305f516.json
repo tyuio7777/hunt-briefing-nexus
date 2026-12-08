@@ -1,0 +1,88 @@
+{
+  "jobId": "job-5127ec2a579165464305f516",
+  "sourceHash": "e0583debf8875d1138a89f773c18b936768c3a9add7a2134f2e5364eb3e89d4e",
+  "reviewedExtractionHash": "edfcfd5e23694cf4f8c46201729f5b565b890bbe552c2626a38dea97fd0f9178",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 '소음기 + 아음속'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 '스팍스 + 르멧'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 '작은 주사'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 무장 비용'는 게시글 본문의 해당 설명과 일치하고 '소음기 + 아음속'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 조합'는 게시글 본문의 해당 설명과 일치하고 '소음기 + 아음속'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 운용'는 게시글 본문의 해당 설명과 일치하고 '소음기 + 아음속'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 무장 비용'는 게시글 본문의 해당 설명과 일치하고 '스팍스 + 르멧'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 운용'는 게시글 본문의 해당 설명과 일치하고 '스팍스 + 르멧'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 선호'는 게시글 본문의 해당 설명과 일치하고 '작은 주사'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "신호탄으로 시체를 태운다는 설명 자체는 본문에 있으나 subject=e3은 '작은 주사'이다. 서로 다른 도구의 설명이 잘못 연결되어 동일성 판정을 거부한다. 당시 개인 기록이라는 시간 한정은 적절하다. AI 의미 검토."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 수급 방식'는 게시글 본문의 해당 설명과 일치하고 '작은 주사'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

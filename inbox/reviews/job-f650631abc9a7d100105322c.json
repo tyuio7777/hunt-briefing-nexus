@@ -1,0 +1,53 @@
+{
+  "jobId": "job-f650631abc9a7d100105322c",
+  "sourceHash": "83dc368af7ffc1dd569b3e44373194cfec77d38ad42371eb651ca6c8fcfea3e3",
+  "reviewedExtractionHash": "79bfae0f7833cc114ee248c1358225e3c9bb204a8a870430405040c680cf3fbc",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 '랭커스터 좋은데?'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 피해 평가'는 게시글 본문의 해당 설명과 일치하고 '랭커스터 좋은데?'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 연사 평가'는 게시글 본문의 해당 설명과 일치하고 '랭커스터 좋은데?'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 조준 평가'는 게시글 본문의 해당 설명과 일치하고 '랭커스터 좋은데?'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 단점 평가'는 게시글 본문의 해당 설명과 일치하고 '랭커스터 좋은데?'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'작성자 조합 평가'는 게시글 본문의 해당 설명과 일치하고 '랭커스터 좋은데?'에 귀속된다. 작성 당시 경험·평가로 한정하며 현재 게임 상태로 확정하지 않는다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

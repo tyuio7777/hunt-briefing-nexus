@@ -1,0 +1,963 @@
+{
+  "jobId": "job-1798dc1aec678fcf732f9f11",
+  "sourceHash": "285ea324e37d701491e849fe2ee20004d41a86452a11fca2da07b917ef8396d6",
+  "reviewedExtractionHash": "8f3117bc01bc927890c73e4e72b562442ba45bd78c001eab7f8c26600297b7b4",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Harvest Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Headsman'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Scapula Romero 77 Hatchet Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Marwood Rival 78 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Executioner Combat Axe Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Skull Effigy Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'All Hallow's Eve Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Mama Maye'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Backbone Vetterli 71 Bayonet Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Skeleton Key Heavy Knife Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Boneshard Pax Claw Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Closed Casket Mosin Obrez Mace Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloody Red's Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloody Red: Hood'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloody Red: Wolf'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Wolfsbane Lebel 1886 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Wolfsbane: Aperture Lebel 1886 Aperture Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Wolfsbane: Marksman Lebel 1886 Marksman Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Wolfsbane: Talon Lebel 1886 Talon Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Cowboy Beetles Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Stalker Cowboy Beetle Stalker Beetle Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Fire Cowboy Beetle Fire Beetle Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Choke Cowboy Beetle Choke Beetle Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'In the Name of the Father Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Sister Tabitha'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Divine Submission Railroad Hammer Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Forsaken Contrition Slate Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Forsaken Contrition: Riposte Slate Riposte Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'On Hell's Wings Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Midnight's Shadow'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'To the Flame Auto-5 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'To the Flame: Shorty Auto-4 Shorty Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Grim Nectar 1890 Cavalry Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Underwing LeMat Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Underwing: Haymaker Haymaker Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Nightfall Hand Crossbow Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Hanged Man Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e38",
+        "supported": false,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "상점에 'The Hanged Man' 명칭은 있으나 제공 원문에서 캐릭터임을 식별할 설명이 부족하다. 번들·다른 상품과 구분되는 종류·동일성 확인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "e39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Short Drop Choke Bombs Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Indecision's End Centennial Shorty Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Indecision's End: Pointman Centennial Pointman Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Righteous Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hex Breaker'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Stormseer Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e53",
+        "supported": false,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "상점에 'Stormseer' 명칭은 있으나 제공 원문에서 캐릭터임을 식별할 설명이 부족하다. 번들·다른 상품과 구분되는 종류·동일성 확인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "e54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Vertebrae Marathon Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Vertebrae: Swift Marathon Swift Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Splintered Jaw Uppercut Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Splintered Jaw: Precision Uppercut Precision Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Splintered Jaw: Deadeye Uppercut Deadeye Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Web of the Empress Bundle'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e60",
+        "supported": false,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "상점에 'The Empress' 명칭은 있으나 제공 원문에서 캐릭터임을 식별할 설명이 부족하다. 번들·다른 상품과 구분되는 종류·동일성 확인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "e61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Argent Widow Conversion Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Argent Widow: Chain Pistol Conversion Chain Pistol Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom Vetterli 71 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom: Bayonet Vetterli 71 Bayonet Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom: Deadeye Vetterli 71 Deadeye Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom: Silencer Vetterli 71 Silencer Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom: Marksman Vetterli 71 Marksman Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Envenom: Cyclone Vetterli 71 Cyclone Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e69",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Burning Web Dynamite Stick Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e70",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Waxed Burning Web Waxed Dynamite Stick Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e71",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Black Silk Mosin-Nagant Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e72",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Black Silk: Bayonet Mosin-Nagant Bayonet Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e73",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Black Silk: Sniper Mosin-Nagant Sniper Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e74",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Black Silk: Avtomat Mosin-Nagant Avtomat Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e75",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Blood Garnet'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Harvest Bundle' 목록 행의 값 1875와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Headsman' 목록 행의 값 1500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Scapula Romero 77 Hatchet Skin' 목록 행의 값 700와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Marwood Rival 78 Skin' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Executioner Combat Axe Skin' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Skull Effigy Weapon Charm' 목록 행의 값 350와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallow's Eve Bundle' 목록 행의 값 2000와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Mama Maye' 목록 행의 값 1200와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Backbone Vetterli 71 Bayonet Skin' 목록 행의 값 800와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Skeleton Key Heavy Knife Skin' 목록 행의 값 700와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Boneshard Pax Claw Skin' 목록 행의 값 700와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Closed Casket Mosin Obrez Mace Skin' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloody Red's Bundle' 목록 행의 값 1870와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloody Red: Hood' 목록 행의 값 1000와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloody Red: Wolf' 목록 행의 값 1000와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Wolfsbane Lebel 1886 Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Wolfsbane: Aperture Lebel 1886 Aperture Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Wolfsbane: Marksman Lebel 1886 Marksman Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Wolfsbane: Talon Lebel 1886 Talon Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Cowboy Beetles Bundle' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Stalker Cowboy Beetle Stalker Beetle Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Fire Cowboy Beetle Fire Beetle Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Choke Cowboy Beetle Choke Beetle Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'In the Name of the Father Bundle' 목록 행의 값 1920와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Sister Tabitha' 목록 행의 값 1500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Divine Submission Railroad Hammer Skin' 목록 행의 값 700와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Forsaken Contrition Slate Skin' 목록 행의 값 500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Forsaken Contrition: Riposte Slate Riposte Skin' 목록 행의 값 500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'On Hell's Wings Bundle' 목록 행의 값 1900와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Midnight's Shadow' 목록 행의 값 1000와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'To the Flame Auto-5 Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'To the Flame: Shorty Auto-4 Shorty Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Grim Nectar 1890 Cavalry Skin' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Underwing LeMat Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Underwing: Haymaker Haymaker Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Nightfall Hand Crossbow Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Hanged Man Bundle' 목록 행의 값 1440와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a38",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "'The Hanged Man - 900' 행과 과거 기록은 맞지만 연결된 개체를 캐릭터로 특정할 문맥이 부족하다. 개체 종류·동일성 확인 전 승인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "a39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Short Drop Choke Bombs Skin' 목록 행의 값 600와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Indecision's End Centennial Shorty Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Indecision's End: Pointman Centennial Pointman Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Indecision's End: Shorty Silencer Centennial Shorty Silencer Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Righteous Bundle' 목록 행의 값 2300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hex Breaker' 목록 행의 값 1000와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Stormseer Bundle' 목록 행의 값 1500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a53",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "'Stormseer - 800' 행과 과거 기록은 맞지만 연결된 개체를 캐릭터로 특정할 문맥이 부족하다. 개체 종류·동일성 확인 전 승인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "a54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Vertebrae Marathon Skin' 목록 행의 값 500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Vertebrae: Swift Marathon Swift Skin' 목록 행의 값 500와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Splintered Jaw Uppercut Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Splintered Jaw: Precision Uppercut Precision Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Splintered Jaw: Deadeye Uppercut Deadeye Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Web of the Empress Bundle' 목록 행의 값 2100와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a60",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "'The Empress - 1000' 행과 과거 기록은 맞지만 연결된 개체를 캐릭터로 특정할 문맥이 부족하다. 개체 종류·동일성 확인 전 승인을 보류한다. AI 의미 검토."
+      },
+      {
+        "key": "a61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Argent Widow Conversion Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Argent Widow: Chain Pistol Conversion Chain Pistol Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom Vetterli 71 Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom: Bayonet Vetterli 71 Bayonet Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom: Deadeye Vetterli 71 Deadeye Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom: Silencer Vetterli 71 Silencer Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom: Marksman Vetterli 71 Marksman Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Envenom: Cyclone Vetterli 71 Cyclone Skin' 목록 행의 값 300와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a69",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Burning Web Dynamite Stick Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a70",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Waxed Burning Web Waxed Dynamite Stick Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a71",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Black Silk Mosin-Nagant Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a72",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Black Silk: Bayonet Mosin-Nagant Bayonet Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a73",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Black Silk: Sniper Mosin-Nagant Sniper Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a74",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Black Silk: Avtomat Mosin-Nagant Avtomat Skin' 목록 행의 값 400와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a75",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Garnet' 목록 행의 값 595와 일치한다. 통화 단위와 현재 판매 여부를 추정하지 않고 당시 위키 기록으로 한정했다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

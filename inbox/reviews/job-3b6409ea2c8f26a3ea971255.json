@@ -1,0 +1,1544 @@
+{
+  "jobId": "job-3b6409ea2c8f26a3ea971255",
+  "sourceHash": "285ea324e37d701491e849fe2ee20004d41a86452a11fca2da07b917ef8396d6",
+  "reviewedExtractionHash": "d04e9a177b4ca15a1e264e477dad32f86f3950abc0e987395cc444c37de31369",
+  "review": {
+    "decisions": [
+      {
+        "key": "e1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Blood Testament'과 event 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Burgess'과 weapon 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloodskin'과 monster 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloodweavers'과 monster 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Long Derringer'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lancaster'과 weapon 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lancaster Cleaver'과 weapon 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Pledge Marks'과 system 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Blood Wells'과 system 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Siphon'과 trait 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Chupacabra'과 trait 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Dark Friar'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Death's Head First Aid Kit Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Blood Moon Rising (Tier 1) Player Profile Badge'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Rise Up First Aid Kit Equipment Animation'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Proboscis Pax Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Unholy Prayer Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Dark Friar Player Profile Frame'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Old Testament Centennial Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Winged Penance Rival 78 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Malignant Future Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Old Testament: Trauma Centennial Trauma Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'The Dark Friar Player Profile Avatar'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Winged Penance: Trauma Rival 78 Trauma Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Burgess Weapon Unlock'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hell's Jaw Sticky Bomb Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Conviction's Soul Player Profile Badge'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Proboscis: Claw Pax Claw Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Dawn Flight Maynard Sniper Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Proboscis: Trueshot Pax Trueshot Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Righteous Player Profile Title'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Winged Penance: Shorty Rival 78 Shorty Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Splintered Dignity Throwing Knives Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Burgess Bayonet Weapon Unlock'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Spine Tooth Katana Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Fidget Blade Throwing Knives Animation'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Rib Cage Crossbow Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hell's Profiteer'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Winged Penance: Mace Rival 78 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lock and Load Burgess Animation'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hell's Profiteer Player Profile Frame'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hunter Gatherer Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Dawn Flight: Silencer Maynard Sniper Silencer Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Burgess Trauma Weapon Unlock'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e45",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Hell's Profiteer Player Profile Avatar'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e46",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Grave Light Fusees Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e47",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Macabre Compulsion Auto-5 Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e48",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Rib Cage Crossbow Deadeye Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e49",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'A Closer Look Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e50",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloodthirsty Player Profile Title'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e51",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Sterling Sacrament Derringer Pennyshot Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Spin Draw Derringer Animation'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e53",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Agony's Muse: Weak Vitality Shot (Weak) Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lynch Player Profile Frame'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Final Invocation Knife Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Divine Intervention Officer Carbine Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Forsaken Desire Scottfield Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Corruption's Cup Player Profile Badge'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Divine Intervention: Deadeye Officer Carbine Deadeye Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e60",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Agony's Muse Vitality Shot Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lynch Player Profile Avatar'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Purgatory's Ward Cavalry Saber skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Bloody Covenant Krag Skin'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Lynch'과 character 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Calyptra Weapon Charm'과 topic 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Make Them Bleed'과 event 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'All Hallows' Cleave'과 event 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "e68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명칭 'Reap the Harvest'과 event 대상의 원문 문맥·scope를 대조했다. 변형·회차를 합치지 않았으며 현재 상태를 추가하지 않았다. AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '위키 개최 기간'를 해당 장·보상표·단계 문맥과 대조했다. 값 '9월 8일–12월 8일'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '서사 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Lynch의 혈청'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Burgess'의 '이벤트 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Chapter 1'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloodskin'의 '이벤트 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Make Them Bleed'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloodweavers'의 '이벤트 등장 조건'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Blood Moon 시간대'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Long Derringer'의 '이벤트 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Chapter 2'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lancaster'의 '이벤트 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Chapter 3'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lancaster Cleaver'의 '이벤트 도입'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Chapter 3 변형'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 'Chapter 2 재등장'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Inferno·Firefighter Supply'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 'Chapter 3 재등장'를 해당 장·보상표·단계 문맥과 대조했다. 값 '기존 감염 거점 20곳'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Killing Hellhounds'를 해당 장·보상표·단계 문맥과 대조했다. 값 '1 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Killing Hives and Armoreds'를 해당 장·보상표·단계 문맥과 대조했다. 값 '2 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Killing Immolators and Firebreathers'를 해당 장·보상표·단계 문맥과 대조했다. 값 '3 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Killing Meatheads and Brutes'를 해당 장·보상표·단계 문맥과 대조했다. 값 '5 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Revealing Hidden Extractions and Locations'를 해당 장·보상표·단계 문맥과 대조했다. 값 '3 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Investigating Clues or Rifts'를 해당 장·보상표·단계 문맥과 대조했다. 값 '8 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Looting Hunter Corpses'를 해당 장·보상표·단계 문맥과 대조했다. 값 '10 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Killing a Target, or Activating the Wellspring'를 해당 장·보상표·단계 문맥과 대조했다. 값 '20 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Extracting with a Bounty or becoming the Soul Survivor'를 해당 장·보상표·단계 문맥과 대조했다. 값 '30 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Complete Challenges'를 해당 장·보상표·단계 문맥과 대조했다. 값 '750-1500 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Testament'의 '이벤트 포인트 · Each Daily Milestone of Dark Tribute'를 해당 장·보상표·단계 문맥과 대조했다. 값 '75 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Pledge Marks'의 '용도·보유 한도'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Pledge Seals·Event Traits, 최대 6개'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Wells'의 '이벤트 기능'를 해당 장·보상표·단계 문맥과 대조했다. 값 '체력 소모로 Siphon 획득'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Siphon'의 '이벤트 기능'를 해당 장·보상표·단계 문맥과 대조했다. 값 '희소 특성 교환 약탈'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Chupacabra'의 '이벤트 기능'를 해당 장·보상표·단계 문맥과 대조했다. 값 '동물 상호작용으로 체력 청크 1개 회복'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Chupacabra'의 '이벤트 비용'를 해당 장·보상표·단계 문맥과 대조했다. 값 'Upgrade Points 2'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Dark Friar'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '0 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Death's Head First Aid Kit Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '1000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Blood Moon Rising (Tier 1) Player Profile Badge'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '2000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Rise Up First Aid Kit Equipment Animation'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '3000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Proboscis Pax Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '4000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Unholy Prayer Weapon Charm'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '5000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Dark Friar Player Profile Frame'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '7000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Old Testament Centennial Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '8000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Winged Penance Rival 78 Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '9000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Malignant Future Weapon Charm'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '10,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Old Testament: Trauma Centennial Trauma Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '11,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'The Dark Friar Player Profile Avatar'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '12,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Winged Penance: Trauma Rival 78 Trauma Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '14,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Burgess Weapon Unlock'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '15,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hell's Jaw Sticky Bomb Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '16,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Conviction's Soul Player Profile Badge'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '17,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Proboscis: Claw Pax Claw Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '18,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Dawn Flight Maynard Sniper Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '19,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a45",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Proboscis: Trueshot Pax Trueshot Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '20,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a46",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Righteous Player Profile Title'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '21,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a47",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Winged Penance: Shorty Rival 78 Shorty Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '22,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a48",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Splintered Dignity Throwing Knives Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '23,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a49",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Burgess Bayonet Weapon Unlock'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '25,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a50",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Spine Tooth Katana Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '26,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a51",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Fidget Blade Throwing Knives Animation'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '27,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Rib Cage Crossbow Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '28,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a53",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hell's Profiteer'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '29,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Winged Penance: Mace Rival 78 Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '30,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lock and Load Burgess Animation'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '31,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a56",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hell's Profiteer Player Profile Frame'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '32,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a57",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hunter Gatherer Weapon Charm'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '33,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a58",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Dawn Flight: Silencer Maynard Sniper Silencer Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '34,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a59",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Burgess Trauma Weapon Unlock'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '35,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a60",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Hell's Profiteer Player Profile Avatar'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '37,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a61",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Grave Light Fusees Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '38,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a62",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Macabre Compulsion Auto-5 Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '39,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a63",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Rib Cage Crossbow Deadeye Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '40,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a64",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'A Closer Look Weapon Charm'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '41,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a65",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloodthirsty Player Profile Title'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '42,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a66",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Sterling Sacrament Derringer Pennyshot Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '43,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a67",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Spin Draw Derringer Animation'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '45,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a68",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Agony's Muse: Weak Vitality Shot (Weak) Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '46,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a69",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lynch Player Profile Frame'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '47,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a70",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Final Invocation Knife Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '48,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a71",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Divine Intervention Officer Carbine Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '49,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a72",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Forsaken Desire Scottfield Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '50,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a73",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Corruption's Cup Player Profile Badge'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '51,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a74",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Divine Intervention: Deadeye Officer Carbine Deadeye Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '52,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a75",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Agony's Muse Vitality Shot Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '53,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a76",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lynch Player Profile Avatar'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '54,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a77",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Purgatory's Ward Cavalry Saber skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '56,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a78",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Bloody Covenant Krag Skin'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '57,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a79",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Lynch'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '58,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a80",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Calyptra Weapon Charm'의 'Blood Testament 보상 단계'를 해당 장·보상표·단계 문맥과 대조했다. 값 '73,000 EP'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a81",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Make Them Bleed'의 '위키 이벤트 개요'를 해당 장·보상표·단계 문맥과 대조했다. 값 '본 이벤트와 동시 시작'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a82",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Make Them Bleed'의 '단계 I 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '40,000,000 Points · Blood Moon time of day · September 9th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a83",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Make Them Bleed'의 '단계 II 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '90,000,000 Points · Chupacabra Burn Trait · September 10th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a84",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Make Them Bleed'의 '단계 III 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '150,000,000 Points · Bloodskin Boss Target · September 11th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a85",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '위키 이벤트 개요'를 해당 장·보상표·단계 문맥과 대조했다. 값 '10월 13일 시작·20일'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a86",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '단계 I 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '50,000,000 Points · The Atlas Tarot Card · October 17th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a87",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '단계 II 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '125,000,000 Points · 5000 · 1000 EP · October 19th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a88",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '단계 III 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '225,000,000 Points · The Temperance Tarot Card · October 22nd'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a89",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '단계 IV 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '350,000,000 Points · 10,000 · 2500 EP · October 24th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a90",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'All Hallows' Cleave'의 '단계 V 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '500,000,000 Points · Long Derringer · October 27th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a91",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '위키 이벤트 개요'를 해당 장·보상표·단계 문맥과 대조했다. 값 '11월 17일 시작·20일'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a92",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '단계 I 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '50,000,000 Points · 5000 · 1000 EP · November 19th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a93",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '단계 II 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '125,000,000 Points · Lancaster · November 21st'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a94",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '단계 III 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '225,000,000 Points · 10000 · 2500 EP · November 26th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a95",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '단계 IV 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '350,000,000 Points · Lancaster Cleaver · November 29th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "a96",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "'Reap the Harvest'의 '단계 V 완료 기록'를 해당 장·보상표·단계 문맥과 대조했다. 값 '500,000,000 Points · Random Legendary Skin · December 5th'이 뒷받침되며 historical/attributed로 한정하고 불명확한 연도·시간대를 날짜 필드에 넣지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Wells 상호작용으로 Siphon을 얻는다는 기능 문장이 직접 관계를 뒷받침한다. 당시 위키 문맥으로 한정하고 적용 날짜·현재 유효성을 추가하지 않았다. AI 의미 검토."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'The Dark Friar'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Death's Head First Aid Kit Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Blood Moon Rising (Tier 1) Player Profile Badge'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Rise Up First Aid Kit Equipment Animation'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Proboscis Pax Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Unholy Prayer Weapon Charm'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'The Dark Friar Player Profile Frame'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Old Testament Centennial Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Winged Penance Rival 78 Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Malignant Future Weapon Charm'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Old Testament: Trauma Centennial Trauma Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'The Dark Friar Player Profile Avatar'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Winged Penance: Trauma Rival 78 Trauma Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Burgess Weapon Unlock'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Hell's Jaw Sticky Bomb Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Conviction's Soul Player Profile Badge'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Proboscis: Claw Pax Claw Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Dawn Flight Maynard Sniper Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Proboscis: Trueshot Pax Trueshot Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Righteous Player Profile Title'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Winged Penance: Shorty Rival 78 Shorty Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r23",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Splintered Dignity Throwing Knives Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r24",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Burgess Bayonet Weapon Unlock'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r25",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Spine Tooth Katana Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r26",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Fidget Blade Throwing Knives Animation'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Rib Cage Crossbow Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Hell's Profiteer'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Winged Penance: Mace Rival 78 Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r30",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Lock and Load Burgess Animation'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r31",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Hell's Profiteer Player Profile Frame'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r32",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Hunter Gatherer Weapon Charm'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r33",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Dawn Flight: Silencer Maynard Sniper Silencer Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r34",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Burgess Trauma Weapon Unlock'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r35",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Hell's Profiteer Player Profile Avatar'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r36",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Grave Light Fusees Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r37",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Macabre Compulsion Auto-5 Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r38",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Rib Cage Crossbow Deadeye Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r39",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'A Closer Look Weapon Charm'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r40",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Bloodthirsty Player Profile Title'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r41",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Sterling Sacrament Derringer Pennyshot Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r42",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Spin Draw Derringer Animation'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r43",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Agony's Muse: Weak Vitality Shot (Weak) Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r44",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Lynch Player Profile Frame'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r45",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Final Invocation Knife Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r46",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Divine Intervention Officer Carbine Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r47",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Forsaken Desire Scottfield Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r48",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Corruption's Cup Player Profile Badge'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r49",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Divine Intervention: Deadeye Officer Carbine Deadeye Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r50",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Agony's Muse Vitality Shot Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r51",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Lynch Player Profile Avatar'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r52",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Purgatory's Ward Cavalry Saber skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r53",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Bloody Covenant Krag Skin'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r54",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Lynch'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      },
+      {
+        "key": "r55",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 Battle Pass & Rewards 표에서 'Calyptra Weapon Charm'이 해당 EP 단계 보상으로 직접 연결된다. 단순 동시 언급이 아니며 해당 위키 회차의 기록만 승인한다. 현재 수령 가능·무료 지급을 의미하지 않는다. AI 의미 검토."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
