@@ -1,0 +1,208 @@
+{
+  "jobId": "job-5127ec2a579165464305f516",
+  "sourceHash": "e0583debf8875d1138a89f773c18b936768c3a9add7a2134f2e5364eb3e89d4e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "소음기 + 아음속",
+        "kind": "topic",
+        "scope": "DCInside 57951 · 2026-11-12 게시글",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "1. 소음기 + 아음속 (무장값 102원)"
+          }
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "스팍스 + 르멧",
+        "kind": "topic",
+        "scope": "DCInside 57951 · 2026-11-12 게시글",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "2. 스팍스 + 르멧 (무장값 263원)"
+          }
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "작은 주사",
+        "kind": "topic",
+        "scope": "DCInside 57951 · 2026-11-12 게시글",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "그리고 나는 빠르게 피 채우고 다시 붙어서 교전하는 편이라 큰 주사 하나 보다는 작은 주사로 여러 개 챙기는 편"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "e1",
+        "aspect": "작성자 무장 비용",
+        "value": "102원",
+        "statement": "작성자는 소음기·아음속 조합의 무장값을 102원이라고 적었다. 개인 로드아웃 기록이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "1. 소음기 + 아음속 (무장값 102원)"
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "작성자 조합",
+        "value": "프론티어 소음기와 밴달",
+        "statement": "작성자는 주로 프론티어 소음기를 쓰며 탄약 확보와 레버링 공유를 위해 밴달을 함께 든다고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음"
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "e1",
+        "aspect": "작성자 운용",
+        "value": "근거리 레버링·중거리 조준",
+        "statement": "작성자는 근거리에서 레버링으로 싸우고 중거리에서는 조준해 헤드샷을 노린다고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "근거리에서는 레버링으로 싸우고 중거리 정도되면 줌 키고 헤드 따기 함"
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e2",
+        "aspect": "작성자 무장 비용",
+        "value": "263원",
+        "statement": "작성자는 스팍스·르멧 조합의 무장값을 263원이라고 적었다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "2. 스팍스 + 르멧 (무장값 263원)"
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "e2",
+        "aspect": "작성자 운용",
+        "value": "중거리 스팍스·근접 르멧 샷건",
+        "statement": "작성자는 스팍스로 중거리를 커버하고, 상대가 숨으면 르멧으로 월샷을 하며, 근접에서는 르멧 샷건을 사용한다고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "스팍스로 중거리 커버하고 피 감으려고 숨으면 르멧으로 월샷 때리고\n근접으로 붙었다고 하면 르멧 샷건 쓰는 편임"
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "e3",
+        "aspect": "작성자 선호",
+        "value": "작은 주사 여러 개",
+        "statement": "작성자는 빠르게 회복하고 다시 교전하기 위해 큰 주사 하나보다 작은 주사 여러 개를 선호한다고 적었다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "그리고 나는 빠르게 피 채우고 다시 붙어서 교전하는 편이라 큰 주사 하나 보다는 작은 주사로 여러 개 챙기는 편"
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "e3",
+        "aspect": "작성자 신호탄 용도",
+        "value": "시체 태우기",
+        "statement": "작성자는 신호탄을 시체 태우기 용도로 챙긴다고 적었다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "교란용 신관은 활용도가 높아서 챙기고, 신호탄은 시체 태우기 용으로 매번 챙기고,"
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "e3",
+        "aspect": "작성자 수급 방식",
+        "value": "무료 헌터에서 작은 주사 확보",
+        "statement": "작성자는 무료 헌터에서 작은 주사를 확보하고 사용하지 않는 헌터에게 보관한다고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d864c9f5d03fccd6f0713f5c",
+            "quote": "그래서 매판 끝나거나 거의 매번 무료헌터 들어가서 작은 주사만 챙기고 헌터 삭제함\n그리고 주사기를 내 인벤 창에 있는 안쓰는 헌터들한테 넣어 놓음 창고처럼"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

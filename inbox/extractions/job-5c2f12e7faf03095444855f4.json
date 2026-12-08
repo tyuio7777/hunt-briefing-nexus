@@ -1,0 +1,64 @@
+{
+  "jobId": "job-5c2f12e7faf03095444855f4",
+  "sourceHash": "9c4ef203d5690f6483e9c933b3d85dd2a3a79ce90788de69e6060d35c9ed049e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법",
+        "kind": "topic",
+        "scope": "DCInside 57666 · 2026-10-28 게시글",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c9a2965c92eb256bd6af63eb",
+            "quote": "[팁/정보] 한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "e1",
+        "aspect": "커뮤니티 수령 경험",
+        "value": "구독 후 보상 확인 주장",
+        "statement": "작성자는 구독 후 드랍스 페이지에서 헤드 테이커·헤드 터너 획득을 확인하는 방법과 자신의 수령 경험을 소개했다. 현재 수령 가능 여부는 확인되지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c9a2965c92eb256bd6af63eb",
+            "quote": "더 확실한건 드랍스 페이지 가서 헤드 테이커/헤드 터너 획득됐는지 확인해보는 거."
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "게시글 종료 안내",
+        "value": "10월 30일 오후 11시 59분",
+        "statement": "게시글은 구독 드랍스가 캠페인 1주차 종료 시점인 10월 30일 오후 11시 59분에 끝난다고 안내했다. 시간대는 명시하지 않았다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c9a2965c92eb256bd6af63eb",
+            "quote": "구독 드랍스는 10월 30일 금요일 오후 11시 59분, 드랍스 캠페인 1주차 끝날때 종료되니 만약 얻고 싶은 훈따들 있으면 꼭꼭꼭 미리 해놔라"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

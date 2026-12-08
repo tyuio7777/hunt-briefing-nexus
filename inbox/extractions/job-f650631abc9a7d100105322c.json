@@ -1,0 +1,121 @@
+{
+  "jobId": "job-f650631abc9a7d100105322c",
+  "sourceHash": "83dc368af7ffc1dd569b3e44373194cfec77d38ad42371eb651ca6c8fcfea3e3",
+  "extraction": {
+    "entities": [
+      {
+        "key": "e1",
+        "label": "랭커스터 좋은데?",
+        "kind": "topic",
+        "scope": "DCInside 58094 · 2026-11-22 게시글",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "[잡담] 랭커스터 좋은데?모바일에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "e1",
+        "aspect": "작성자 피해 평가",
+        "value": "중거리 두 발 처치 평가",
+        "statement": "작성자는 웬만한 중거리에서 두 발을 맞히면 처치할 수 있는 피해량이라고 평가했다. 개인 사용 평가이며 검증된 무기 수치로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "장점:웬만한 중거리안에서 투탭나면 바로 죽는 데미지"
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "e1",
+        "aspect": "작성자 연사 평가",
+        "value": "스핏파이어보다 빠르다는 평가",
+        "statement": "작성자는 연사력이 스핏파이어보다 꽤 빠르다고 평가했다. 개인 사용 평가이며 검증된 무기 수치로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "스핏파이어보다 꽤 빠른 연사력"
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "e1",
+        "aspect": "작성자 조준 평가",
+        "value": "가늠좌 호평",
+        "statement": "작성자는 가늠좌가 쏘기 좋다고 평가했다. 개인 사용 평가이며 검증된 무기 수치로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "쏘기좋은 가늠좌"
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "e1",
+        "aspect": "작성자 단점 평가",
+        "value": "탄 버리기·4발",
+        "statement": "작성자는 탄을 버리는 점과 4발이라는 점을 단점으로 꼽았다. 개인 사용 평가이며 검증된 무기 수치로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "대신에 이만큼 메리트준만큼 탄버리기, 4발짜리 단점준듯"
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "e1",
+        "aspect": "작성자 조합 평가",
+        "value": "센테리얼과의 궁합 호평",
+        "statement": "작성자는 센테리얼과의 궁합이 괜찮다고 평가했다. 개인 사용 평가이며 검증된 무기 수치로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-c071ca80c047247496d930c6",
+            "quote": "개인적으로는 충분히 쓸만한듯. 특히 센테리얼하고 궁합이 ㄱㅊ은듯"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
