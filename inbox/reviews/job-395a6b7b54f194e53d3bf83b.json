@@ -1,0 +1,193 @@
+{
+  "jobId": "job-395a6b7b54f194e53d3bf83b",
+  "sourceHash": "c9d258169bba7fec039cc652d195665838d67ff13b49eb6eee3e3f695c7c1880",
+  "reviewedExtractionHash": "ae74120e230fda97e909dff67b6b2c2c3fcfee2f254bddad43bceee18fdd6d8d",
+  "review": {
+    "decisions": [
+      {
+        "key": "summary0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "summary12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Answer the Carrion's Call의 원문 명칭·종류·범위(공식 뉴스 · 2026-12-07)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "An Update from the Fair Play Task Force의 원문 명칭·종류·범위(공식 뉴스 · 2026-11-03)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Twitch Drops are back!의 원문 명칭·종류·범위(공식 뉴스 · 2026-10-23)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Welcome new Hunters!의 원문 명칭·종류·범위(공식 뉴스 · 2026-10-06 · PlayStation Plus)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Story of Blood Testament Continues의 원문 명칭·종류·범위(공식 뉴스 · 2026-10-06)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Biggest, Bloodiest Update to Hunt: Showdown 1896 is Almost Here의 원문 명칭·종류·범위(공식 뉴스 · 2026-08-24)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament Has Arrived의 원문 명칭·종류·범위(공식 뉴스 · 2026-08-24)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Developer Insight: Behind the Design and History of Road to Hell의 원문 명칭·종류·범위(공식 뉴스 · 2026-08-11)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunt: Showdown 1896 Descends Upon Gamescom의 원문 명칭·종류·범위(공식 뉴스 · 2026-08-05)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Chapter 3 of Road to Hell unfolds의 원문 명칭·종류·범위(공식 뉴스 · 2026-08-05)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Twitch Drops are back for 2026!의 원문 명칭·종류·범위(공식 뉴스 · 2026-07-21)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Take to new heights in Chapter 2 of Road to Hell!의 원문 명칭·종류·범위(공식 뉴스 · 2026-07-02)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "article12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Player Profile Customization의 원문 명칭·종류·범위(공식 뉴스 · 2026-06-30)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

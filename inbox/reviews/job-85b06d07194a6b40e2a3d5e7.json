@@ -1,0 +1,277 @@
+{
+  "jobId": "job-85b06d07194a6b40e2a3d5e7",
+  "sourceHash": "4b0ec57442610089630b2e3731520598dff3a79fd1af256a0412828a7573171f",
+  "reviewedExtractionHash": "e55d6fdb3cc6aa16539f2f86f05cc373a438f771317ba729fbe8b80d9233dde9",
+  "review": {
+    "decisions": [
+      {
+        "key": "dlc-release",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll-beta",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "event-live",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "vulture-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "solo-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "trials-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "ledger-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "replay-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "주장의 범위가 원문 설명과 일치하며 과거 공지·목록·브리핑에 귀속된다. 현재 상태를 새로 확정하지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crash-report",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이용자 보고 또는 잠정 기록의 한계를 보존하며 확정 사실로 올리지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "match-report",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이용자 보고 또는 잠정 기록의 한계를 보존하며 확정 사실로 올리지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "eac-report",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "이용자 보고 또는 잠정 기록의 한계를 보존하며 확정 사실로 올리지 않았다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou의 원문 명칭·종류·범위(DLC)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 원문 명칭·종류·범위(Legendary Hunter)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Keystone의 원문 명칭·종류·범위(Marathon Skin)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose의 원문 명칭·종류·범위(New Army Skin)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose: Swift의 원문 명칭·종류·범위(New Army Swift Skin)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Noxious Emerald의 원문 명칭·종류·범위(Poison Bomb Skin)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 원문 명칭·종류·범위(Player Profile Avatar)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 원문 명칭·종류·범위(Player Profile Frame)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLL의 원문 명칭·종류·범위(Steam 차단 DLL 대응 · 2.10)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call의 원문 명칭·종류·범위(hunt-carrions-call-start · 2026년 회차)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "vulture",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Vulture의 원문 명칭·종류·범위(character)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 원문 명칭·종류·범위(update)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "solo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Casual Solo의 원문 명칭·종류·범위(Steam 가이드 · CHOO CHOO)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "trials",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Испытания Луизианы의 원문 명칭·종류·범위(Steam 가이드 · Nuclominus)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "ledger",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayou Ledger의 원문 명칭·종류·범위(system)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "replay",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "HuntReplay Studio의 원문 명칭·종류·범위(공개 가이드가 연결한 Mlovo/HuntOpenHighlights)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Crash to desktop의 원문 명칭·종류·범위(Steam 공개 토론 · Herr Schlong)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "match",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "match mmr 2 stars, got duos with 4 stars, solo with 5 stars의 원문 명칭·종류·범위(Steam 공개 토론 · PixiDust)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "eac",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Easy Anti Cheat wont work !의 원문 명칭·종류·범위(Steam 공개 토론 · Gyurkill)를 대조했다. 동명 장식·변형·회차와 구별한다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "includes-frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "구성품 목록이 관계 방향을 직접 뒷받침한다. 단순 동시 언급이 아니다. 원문 대조 AI 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

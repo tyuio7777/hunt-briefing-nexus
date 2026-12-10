@@ -1,0 +1,642 @@
+{
+  "jobId": "job-b40c91872b144aa72717aa36",
+  "sourceHash": "2056f04af4c5a6cb388d29830a207071c9b029c3ba091b6fb91c8024dce98035",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "evidence": [
+          {
+            "quote": "Your CryID Friends List\nTo ensure a smooth transition, the CryID Friends List retains familiar social functionality while bringing your platform and CryID friends together within Hunt.\nYour Friends List is organized into three categories: Online, Offline, and Blocked.\nFriends currently playing Hunt appear at the top of your Friends List.\nFriends who are online but not playing Hunt, or who are unavailable for cross-platform play, appear further down the list.\nSearch functionality allows you to quickly find players within your Friends List and invitations.\nSteam players can continue to search using custom nicknames assigned to their Steam friends.\nPlayer Status and Notifications\nStay informed about your friends' availability and social interactions directly within Hunt.\nView your friends' online status and availability.\nIdentify friends who are playing Hunt and those who are unavailable.\nO",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t1-cryid",
+        "kind": "system",
+        "label": "CryID",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Improved MMR Star Rating Display\nPersonal star rating shown in post-Mission team details screen are now shown as half stars.\nThis adds extra granularity and clarity to personal, team, and opponent skill.\nMMR itself is unchanged.\nStar rating brackets are now defined as a percentage of the active player base.\nAs an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population.\nThis makes the star ratings more representative of skill, moving away from a system where we have a fixed threshold for ratings, e.g. for 6-star it used to be anything above xxx MMR = 6 stars.\nThese percentages are calculated and updated periodically.\nThis will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "updates",
+        "key": "t1-mmr",
+        "kind": "system",
+        "label": "MMR",
+        "scope": "별 표시 · Update 2.10"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix0",
+        "kind": "weapon",
+        "label": "Drilling",
+        "scope": "기본형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix1",
+        "kind": "weapon",
+        "label": "LeMat Carbine Marksman",
+        "scope": "Marksman 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix2",
+        "kind": "weapon",
+        "label": "Bomb Lance",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix3",
+        "kind": "weapon",
+        "label": "Krag Silencer",
+        "scope": "Silencer 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix4",
+        "kind": "topic",
+        "label": "Tarot Cards",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t1-fix5",
+        "kind": "topic",
+        "label": "First Aid Kits",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t1-fix6",
+        "kind": "monster",
+        "label": "Bileweavers",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t1-fix7",
+        "kind": "monster",
+        "label": "Meatheads",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t1-fix8",
+        "kind": "monster",
+        "label": "Bloodskin",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t1-fix9",
+        "kind": "character",
+        "label": "The Archaeologist",
+        "scope": ""
+      },
+      {
+        "key": "new1",
+        "label": "Fidget Blade",
+        "kind": "topic",
+        "scope": "Throwing Knives Equipment Animation",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives."
+          }
+        ]
+      },
+      {
+        "key": "new2",
+        "label": "Necrosis",
+        "kind": "topic",
+        "scope": "Hive Bomb Skin",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "new3",
+        "label": "Bone Broth",
+        "kind": "topic",
+        "scope": "Hive Bomb Skin",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "new4",
+        "label": "Divine Submission",
+        "kind": "topic",
+        "scope": "Railroad Hammer Skin",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer."
+          }
+        ]
+      },
+      {
+        "key": "new5",
+        "label": "Desperado's Dance",
+        "kind": "topic",
+        "scope": "Equipment Animation",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed a bug where the “Desperado's Dance” Equipment Animation's inspect audio did not stop correctly when the animation was triggered again."
+          }
+        ]
+      },
+      {
+        "key": "new10",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "CryID Friends List does not introduce crossplay between PC and console. Existing crossplay compatibility and team size restrictions remain unchanged."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "2.10 알파 개인정보 설정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Prefer to keep your in-game online status private? You can select Appear Offline from your player profile.\nControl whether other Hunters can find you through player search. You can hide yourself from search results through your privacy settings, preventing other players from finding and sending you friend requests through player search.\nBlock individual players to prevent them from sending you in-game friend requests or game invitations.\nManage your blocked players through your Friends List.\nReport inappropriate player behavior using the available in-game reporting functionality.\nIn-game privacy and blocking functionality operates alongside existing platform-level privacy and safety features.\nPlease note: Blocking a player does not prevent you from being matched with them through random matchmaking.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a1",
+        "statement": "2.10 문서는 오프라인 표시와 검색 숨김·차단을 설명하며, 차단해도 무작위 매칭에서 만나지 않는다는 보장은 없다고 명시한다.",
+        "subject": "t1-cryid",
+        "supersedes": [],
+        "value": "Appear Offline · 검색 숨김 · 차단"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 알파 제한",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "As part of the Alpha release, there are some limitations to be aware of:\nSelf-service CryID changes and account management are not yet available.\nCertain player information and presence details may be limited by platform permissions and privacy settings.\nCross-platform social functionality does not change existing crossplay compatibility.\nSome social actions remain managed through your native platform.\nFuture updates will include dedicated CryID account management functionality, giving players greater control over their in-game identity.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a2",
+        "statement": "알파 안내 당시 셀프 CryID 변경과 계정 관리가 아직 제공되지 않으며 기존 크로스플레이 호환성도 바뀌지 않는다고 설명한다.",
+        "subject": "t1-cryid",
+        "supersedes": [],
+        "value": "셀프 ID 변경·계정 관리 미제공"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 표시 방식",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Improved MMR Star Rating Display\nPersonal star rating shown in post-Mission team details screen are now shown as half stars.\nThis adds extra granularity and clarity to personal, team, and opponent skill.\nMMR itself is unchanged.\nStar rating brackets are now defined as a percentage of the active player base.\nAs an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population.\nThis makes the star ratings more representative of skill, moving away from a system where we have a fixed threshold for ratings, e.g. for 6-star it used to be anything above xxx MMR = 6 stars.\nThese percentages are calculated and updated periodically.\nThis will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a3",
+        "statement": "개인 별 표시가 반별로 바뀌고 주기적으로 계산되는 활성 인구 백분위 구간을 사용한다. 안내 예시는 6성 상위 3%, 5.5성 상위 3–7%이며 실제 MMR은 그대로다.",
+        "subject": "t1-mmr",
+        "supersedes": [],
+        "value": "반별 표시 · 활성 인구 백분위 · 실제 MMR 불변"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a4",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 점프 사격 정확도 100% 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix0",
+        "supersedes": [],
+        "value": "점프 사격 정확도 100% 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a5",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 고속탄에 FMJ 속성이 적용되는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix1",
+        "supersedes": [],
+        "value": "고속탄에 FMJ 속성이 적용되는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a6",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix2",
+        "supersedes": [],
+        "value": "Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a7",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 아음속탄 장착 시 Blast Sense 감지 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix3",
+        "supersedes": [],
+        "value": "아음속탄 장착 시 Blast Sense 감지 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a8",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 특정 행동 뒤 효과 없이 소비되는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix4",
+        "supersedes": [],
+        "value": "특정 행동 뒤 효과 없이 소비되는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a9",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 깊은 물의 팀원 치유 불가 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix5",
+        "supersedes": [],
+        "value": "깊은 물의 팀원 치유 불가 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a10",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 고체 장애물을 통과하는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix6",
+        "supersedes": [],
+        "value": "고체 장애물을 통과하는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a11",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: Soul Survivor에서 사망 시 Trait 미드롭 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix7",
+        "supersedes": [],
+        "value": "Soul Survivor에서 사망 시 Trait 미드롭 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a12",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix8",
+        "supersedes": [],
+        "value": "죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t1-a13",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 반지 텍스처 시각 문제 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "t1-fix9",
+        "supersedes": [],
+        "value": "반지 텍스처 시각 문제 수정"
+      },
+      {
+        "key": "new1-claim",
+        "subject": "new1",
+        "aspect": "수정 기록",
+        "value": "일부 Throwing Knives 스킨에서 장비 애니메이션 미작동 수정",
+        "statement": "2.10 패치 노트에 기재된 일부 Throwing Knives 스킨에서 장비 애니메이션 미작동 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives."
+          }
+        ]
+      },
+      {
+        "key": "new2-claim",
+        "subject": "new2",
+        "aspect": "수정 기록",
+        "value": "곤충이 유리를 뚫고 보이는 시각 문제 수정",
+        "statement": "2.10 패치 노트에 기재된 곤충이 유리를 뚫고 보이는 시각 문제 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "new3-claim",
+        "subject": "new3",
+        "aspect": "수정 기록",
+        "value": "곤충이 유리를 뚫고 보이는 시각 문제 수정",
+        "statement": "2.10 패치 노트에 기재된 곤충이 유리를 뚫고 보이는 시각 문제 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "new4-claim",
+        "subject": "new4",
+        "aspect": "수정 기록",
+        "value": "부착 Charm의 겹침 문제 수정",
+        "statement": "2.10 패치 노트에 기재된 부착 Charm의 겹침 문제 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer."
+          }
+        ]
+      },
+      {
+        "key": "new5-claim",
+        "subject": "new5",
+        "aspect": "수정 기록",
+        "value": "애니메이션 재실행 시 inspect 음성 미정지 수정",
+        "statement": "2.10 패치 노트에 기재된 애니메이션 재실행 시 inspect 음성 미정지 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Fixed a bug where the “Desperado's Dance” Equipment Animation's inspect audio did not stop correctly when the animation was triggered again."
+          }
+        ]
+      },
+      {
+        "key": "new10-claim",
+        "subject": "new10",
+        "aspect": "호환성 제한",
+        "value": "PC·콘솔 크로스플레이를 도입하지 않으며 기존 호환성·팀 규모 제한 유지",
+        "statement": "2.10 패치 노트에 기재된 PC·콘솔 크로스플레이를 도입하지 않으며 기존 호환성·팀 규모 제한 유지 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "CryID Friends List does not introduce crossplay between PC and console. Existing crossplay compatibility and team size restrictions remain unchanged."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

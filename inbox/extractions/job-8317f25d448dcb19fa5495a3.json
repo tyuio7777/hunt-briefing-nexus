@@ -1,0 +1,1148 @@
+{
+  "jobId": "job-8317f25d448dcb19fa5495a3",
+  "sourceHash": "2056f04af4c5a6cb388d29830a207071c9b029c3ba091b6fb91c8024dce98035",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Community Event: Winter’s Gift\nWith Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nPast limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "events",
+        "key": "t0-winter",
+        "kind": "event",
+        "label": "Winter’s Gift",
+        "scope": "Carrion's Call · 2026년 12월 공동 이벤트"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "events",
+        "key": "t0-lawless",
+        "kind": "event",
+        "label": "Lawless Noon",
+        "scope": "Carrion's Call · Story Challenge"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-antonia",
+        "kind": "character",
+        "label": "Antonia Higuera: Bandito",
+        "scope": "Lawless Noon 보상 · Antonia Higuera: Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-oliver",
+        "kind": "character",
+        "label": "Oliver Whitman: Bandito",
+        "scope": "Lawless Noon 보상 · Oliver Whitman: Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-partners",
+        "kind": "topic",
+        "label": "Partners In Crime",
+        "scope": "Lawless Noon 보상 · Partners In Crime"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-widower",
+        "kind": "topic",
+        "label": "Widower",
+        "scope": "Lawless Noon 보상 · Widower"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-bandito",
+        "kind": "topic",
+        "label": "Bandito",
+        "scope": "Lawless Noon 보상 · Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-heavy",
+        "kind": "weapon",
+        "label": "Heavy Knife",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-b371e646211b98d958dcca3a",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-cleaver",
+        "kind": "weapon",
+        "label": "Lancaster Cleaver",
+        "scope": "Cleaver 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-67254d3df73a09e50e1aff2f",
+        "evidence": [
+          {
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-knife",
+        "kind": "weapon",
+        "label": "Knife",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "evidence": [
+          {
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-bomb",
+        "kind": "weapon",
+        "label": "Bomb Lance",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-0971ed2a3381278291a8f7ac",
+        "evidence": [
+          {
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-lemat",
+        "kind": "weapon",
+        "label": "LeMat Pistol",
+        "scope": "Pistol"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-230333cedea62d5b5a5177c1",
+        "evidence": [
+          {
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-nitro",
+        "kind": "weapon",
+        "label": "Nitro Express",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-avtomat",
+        "kind": "weapon",
+        "label": "Mosin-Nagant M1891 Avtomat",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-a3aae05280b9ff6a7e3a3fc6",
+        "evidence": [
+          {
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-beetle",
+        "kind": "topic",
+        "label": "Stalker Beetle",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter’s Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\nYou will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-looting",
+        "kind": "system",
+        "label": "Looting",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-leap",
+        "kind": "trait",
+        "label": "Shadow Leap",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-f4bda4527c25fc3c0119c667",
+        "evidence": [
+          {
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-catalyst",
+        "kind": "trait",
+        "label": "Catalyst",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\nThere is a subtle audio effect for Hunters with a helmet or full mask.\nEvery Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-voices",
+        "kind": "system",
+        "label": "Hunter Voices",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-ffbc034f050cd10714df041f",
+        "evidence": [
+          {
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-fragment",
+        "kind": "system",
+        "label": "Map Fragment",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "evidence": [
+          {
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-cryid",
+        "kind": "system",
+        "label": "CryID",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-dlc",
+        "kind": "topic",
+        "label": "Pearl of the Bayou",
+        "scope": "DLC"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "world",
+        "key": "t0-pearl",
+        "kind": "character",
+        "label": "Mourning Pearl",
+        "scope": "Legendary Hunter"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-keystone",
+        "kind": "topic",
+        "label": "The Keystone",
+        "scope": "Marathon Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-rose",
+        "kind": "topic",
+        "label": "Plantation Rose",
+        "scope": "New Army Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-swift",
+        "kind": "topic",
+        "label": "Plantation Rose: Swift",
+        "scope": "New Army Swift Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "equipment",
+        "key": "t0-emerald",
+        "kind": "topic",
+        "label": "Noxious Emerald",
+        "scope": "Poison Bomb Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "group": "updates",
+        "key": "t0-dll",
+        "kind": "topic",
+        "label": "DLL",
+        "scope": "Steam 차단 DLL 대응 · 2.10"
+      },
+      {
+        "key": "t0-bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "group": "world",
+        "scope": "신규 플레이어 미션",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15\nFrom Bloodline Rank 16 until 50, players will now load into mixed lobbies\nMixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams.\nIf no second player team with a fitting Bloodline Rank can be found, it will be replaced by another Hunter bot team.\nAmount, size, and strength of Hunter bot teams increase with higher Bloodline Rank.\nWhen in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions.\nIf a player at 2-Star MMR or lower is in a team with a player up to Bloodline Rank 15, they will load into a Hunter bot Mission."
+          }
+        ]
+      },
+      {
+        "key": "t0-hive",
+        "label": "Hive",
+        "kind": "monster",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "The Hive has now a fire death animation."
+          }
+        ]
+      },
+      {
+        "key": "new8",
+        "label": "Military Supply",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Every Military Supply contains two guaranteed Scarce Ammo swap boxes."
+          }
+        ]
+      },
+      {
+        "key": "new9",
+        "label": "Destiny’s Dial",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "The Destiny’s Dial reward of Hunt Dollars has been adjusted to match that of a normal cash register."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "시작 예고",
+        "certainty": "attributed",
+        "dateEvidence": [
+          {
+            "quote": "New Community Event: Winter’s Gift\nWith Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nPast limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "effectiveFrom": "2026-12-15",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Community Event: Winter’s Gift\nWith Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nPast limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a1",
+        "statement": "2.10 패치 노트는 Winter’s Gift를 2026-12-15에 시작할 예정이라고 안내한다.",
+        "subject": "t0-winter",
+        "supersedes": [],
+        "value": "2026-12-15"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "보상 구조 및 수령 조건",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Community Event: Winter’s Gift\nWith Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nPast limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a2",
+        "statement": "패치 노트는 무작위 Avatar, Charm, Frostflower Badge, Legendary Skin, Legendary Hunter 순서와 Blood Bond 상점 콘텐츠 한정 추첨, Mythics·Bad Hand·Union Suit 제외, 완료 단계 보상의 이벤트 종료 전 로그인 조건을 안내한다.",
+        "subject": "t0-winter",
+        "supersedes": [],
+        "value": "5단계 · Blood Bond 상점 풀 · 종료 전 로그인"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "도입 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a3",
+        "statement": "2.10 패치 노트는 Lawless Noon을 업데이트 시작부터 무료로 이용 가능한 영구 Story Challenge로 소개한다. 이후 현재 상태의 독립 확인은 아니다.",
+        "subject": "t0-lawless",
+        "supersedes": [],
+        "value": "영구 · 무료 · 3 Chapters · 5 rewards"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 강공격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a4",
+        "statement": "2.10 패치 노트에서 Heavy Knife 강공격 스태미나 소모가 25에서 20으로 줄고 최대 5회 공격으로 바뀌었다.",
+        "subject": "t0-heavy",
+        "supersedes": [],
+        "value": "stamina 25 → 20"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 강공격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a5",
+        "statement": "2.10 패치 노트에서 Lancaster Cleaver 강공격 스태미나 소모가 25에서 20으로 줄고 최대 5회 공격으로 바뀌었다.",
+        "subject": "t0-cleaver",
+        "supersedes": [],
+        "value": "stamina 25 → 20"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 약공격 수치",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a6",
+        "statement": "패치 노트의 Knife 약공격 소모·피해 수치이다. 같은 문단의 최대 공격 횟수 문구는 소모량 방향과 모순되어 확정하지 않는다.",
+        "subject": "t0-knife",
+        "supersedes": [],
+        "value": "stamina 20 → 13; damage 52 → 59"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a7",
+        "statement": "2.10 패치 노트는 Bomb Lance의 근접 피해 증가, 강공격 소모 감소와 산포 감소를 명시한다.",
+        "subject": "t0-bomb",
+        "supersedes": [],
+        "value": "light damage 180 → 225; heavy 360 → 450; stamina 50 → 25; spread 37.5 → 25"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 탄종별 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a8",
+        "statement": "2.10의 LeMat Pistol 수치이다. 기본 탄속 375→345, FMJ 335→305, HV 450→420; 기본 산탄·Dragonbreath·Starshell 1/2→1/1, Slug 1/1→1/0. Carbine 수치로 일반화하지 않는다.",
+        "subject": "t0-lemat",
+        "supersedes": [],
+        "value": "기본·FMJ 피해 97 → 87; HV 92 → 81; 산탄 예비탄 감소"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a9",
+        "statement": "패치 노트는 15m까지 팔 명중 Hunter 처치, 40m 초과 가슴 최소 76·팔 최소 35 피해, Meathead 팔/몸통·Brute 몸통 즉사와 가격 감소를 설명한다.",
+        "subject": "t0-nitro",
+        "supersedes": [],
+        "value": "가격 1015 → 715 Hunt Dollars"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 가격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a10",
+        "statement": "2.10 패치 노트에 기록된 Avtomat 가격 감소이다.",
+        "subject": "t0-avtomat",
+        "supersedes": [],
+        "value": "1250 → 850 Hunt Dollars"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 피해 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a11",
+        "statement": "2.10 패치 노트에 기록된 Stalker Beetle 피해 감소이다.",
+        "subject": "t0-beetle",
+        "supersedes": [],
+        "value": "50 → 35"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수색 규칙",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter’s Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\nYou will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a12",
+        "statement": "기본 수색은 가능한 경우 쓰러진 Hunter의 도구 1회분과 소모품 1개를 이전하며 피해자 소지분도 줄어든다. Derringer·Flare Pistol 같은 도구 탄약은 수색할 수 없다.",
+        "subject": "t0-looting",
+        "supersedes": [],
+        "value": "도구 1회분 + 소모품 1개 이전"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 Catalyst 조합",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a13",
+        "statement": "2.10 패치 노트는 Shadow Leap과 Catalyst를 함께 장착하면 이 몬스터들로 도약할 수 있다고 설명한다.",
+        "subject": "t0-leap",
+        "supersedes": [],
+        "value": "Meatheads · Brutes · Ursa Mortises"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 음성 추가",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\nThere is a subtle audio effect for Hunters with a helmet or full mask.\nEvery Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a14",
+        "statement": "남성·여성 각 2개 음성이 추가되었고 원본 음성만 듣도록 설정할 수 있다는 2.10 안내이다.",
+        "subject": "t0-voices",
+        "supersedes": [],
+        "value": "4종 추가 · 총 6종"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "도입 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a15",
+        "statement": "2.10 패치 노트는 Map Fragment 상호작용당 팀별 1회 사용과 Supply Point 지도 테이블·Envelope 위치 출현을 안내한다.",
+        "subject": "t0-fragment",
+        "supersedes": [],
+        "value": "팀 전체 숨은 위치 1곳 공개"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "도입 단계",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-a16",
+        "statement": "2.10 패치 노트는 플랫폼 친구와 게임 내 친구를 통합하여 직접 찾기·추가·초대하는 CryID Friends List를 알파로 소개한다.",
+        "subject": "t0-cryid",
+        "supersedes": [],
+        "value": "Friends List Alpha"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "출시 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-dlcReleased",
+        "statement": "Steam 공지는 Pearl of the Bayou DLC를 출시된 콘텐츠로 소개한다. 수집 메타데이터의 9월 날짜를 출시일로 사용하지 않는다.",
+        "subject": "t0-dlc",
+        "supersedes": [],
+        "value": "available now"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "수정 빌드 배포 예고",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "key": "t0-dllfix",
+        "statement": "갱신된 Steam 공지는 DLL 문제 수정이 포함된 9.1MB 빌드를 배포할 예정이라고 안내한다. 실제 수신·문제 해결 완료는 확정하지 않는다.",
+        "subject": "t0-dll",
+        "supersedes": [],
+        "value": "9.1MB"
+      },
+      {
+        "key": "t0-bots-ranks",
+        "subject": "t0-bots",
+        "aspect": "2.10 신규 플레이어 미션",
+        "value": "Rank 15까지 봇 미션 · Rank 16–50 혼합 로비",
+        "statement": "2.10 안내는 봇 미션을 Bloodline Rank 15까지 확대하고 Rank 16–50에 상대 플레이어 2팀과 봇 팀으로 구성된 혼합 로비를 안내한다. 적절한 두 번째 플레이어 팀을 찾지 못하면 봇 팀으로 대체한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15\nFrom Bloodline Rank 16 until 50, players will now load into mixed lobbies\nMixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams.\nIf no second player team with a fitting Bloodline Rank can be found, it will be replaced by another Hunter bot team.\nAmount, size, and strength of Hunter bot teams increase with higher Bloodline Rank.\nWhen in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions.\nIf a player at 2-Star MMR or lower is in a team with a player up to Bloodline Rank 15, they will load into a Hunter bot Mission."
+          }
+        ]
+      },
+      {
+        "key": "t0-bots-team",
+        "subject": "t0-bots",
+        "aspect": "2.10 팀 구성 예외",
+        "value": "Rank 50 초과 동료는 일반 미션 · 낮은 MMR 예외",
+        "statement": "Rank 50 초과 플레이어와 팀이면 일반 미션에 들어가며, MMR 2성 이하 플레이어가 Rank 15 이하 플레이어와 팀이면 봇 미션에 들어간다는 안내이다. 경기 결과의 익명 표기만으로 봇을 판별하는 규칙은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15\nFrom Bloodline Rank 16 until 50, players will now load into mixed lobbies\nMixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams.\nIf no second player team with a fitting Bloodline Rank can be found, it will be replaced by another Hunter bot team.\nAmount, size, and strength of Hunter bot teams increase with higher Bloodline Rank.\nWhen in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions.\nIf a player at 2-Star MMR or lower is in a team with a player up to Bloodline Rank 15, they will load into a Hunter bot Mission."
+          }
+        ]
+      },
+      {
+        "key": "t0-hive-animation",
+        "subject": "t0-hive",
+        "aspect": "2.10 애니메이션 추가",
+        "value": "화염 사망 애니메이션",
+        "statement": "2.10 패치 노트가 Hive의 화염 사망 애니메이션 추가를 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "The Hive has now a fire death animation."
+          }
+        ]
+      },
+      {
+        "key": "t0-cryid-recent",
+        "subject": "t0-cryid",
+        "aspect": "2.10 최근 만난 플레이어 목록",
+        "value": "최근 30명 · 시간 기반 만료 없음",
+        "statement": "최근 만난 플레이어 목록은 최근 30명을 유지하고 새 만남으로 오래된 항목을 교체하며 시간 기준 만료는 없다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Your 30 most recent player encounters are stored, with older entries automatically replaced as you encounter new players.\nThere is no time-based expiration for players within your Recently Played list."
+          }
+        ]
+      },
+      {
+        "key": "t0-dll-beta",
+        "subject": "t0-dll",
+        "aspect": "임시 빌드 안내",
+        "value": "Steam public beta current · 진행도 상호 유지",
+        "statement": "DLL 차단 대응 안내에는 Steam의 current 공개 베타 임시 빌드가 있으며 재다운로드가 필요하고 정식 버전과 진행도를 공유한다고 적혀 있다. 현재의 사용 필요성이나 안전성을 재검증한 안내는 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "For the Hunters playing on PC who have been experiencing issues due to DLLs being blocked:\nWe have set up a temporary build on Steam so you can continue to play Carrion's Call while we investigate further.\nTo access it:\n- On Steam, right click on Hunt: Showdown 1896, then Properties, then Game Versions & Betas\n- Select the public beta named current\nBe aware that this will require you to download the game again. Plan accordingly.\nYour progress on the live version carries over into the public beta and vice versa.\n"
+          }
+        ]
+      },
+      {
+        "key": "new8-claim",
+        "subject": "new8",
+        "aspect": "2.10 변경 안내",
+        "value": "Scarce Ammo 교환 상자 2개 보장",
+        "statement": "2.10 패치 노트에 기재된 Scarce Ammo 교환 상자 2개 보장 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "Every Military Supply contains two guaranteed Scarce Ammo swap boxes."
+          }
+        ]
+      },
+      {
+        "key": "new9-claim",
+        "subject": "new9",
+        "aspect": "2.10 변경 안내",
+        "value": "Hunt Dollar 보상이 일반 금전등록기와 같도록 조정",
+        "statement": "2.10 패치 노트에 기재된 Hunt Dollar 보상이 일반 금전등록기와 같도록 조정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b2d380a0b957dc0afccea995",
+            "quote": "The Destiny’s Dial reward of Hunt Dollars has been adjusted to match that of a normal cash register."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-lawless",
+        "key": "t0-r1",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "t0-antonia",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-lawless",
+        "key": "t0-r2",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "t0-oliver",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-lawless",
+        "key": "t0-r3",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "t0-partners",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-lawless",
+        "key": "t0-r4",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "t0-widower",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...”\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-lawless",
+        "key": "t0-r5",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "t0-bandito",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-leap",
+        "key": "t0-r15",
+        "statement": "패치 노트는 두 Trait를 함께 장착하는 명시적인 시너지를 설명한다.",
+        "to": "t0-catalyst",
+        "type": "related_to"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-pearl",
+        "key": "t0-dlc-pearl",
+        "statement": "Steam 공지가 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "to": "t0-dlc",
+        "type": "part_of"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-keystone",
+        "key": "t0-dlc-keystone",
+        "statement": "Steam 공지가 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "to": "t0-dlc",
+        "type": "part_of"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-rose",
+        "key": "t0-dlc-rose",
+        "statement": "Steam 공지가 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "to": "t0-dlc",
+        "type": "part_of"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-swift",
+        "key": "t0-dlc-swift",
+        "statement": "Steam 공지가 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "to": "t0-dlc",
+        "type": "part_of"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)",
+            "sourceId": "source-b2d380a0b957dc0afccea995"
+          }
+        ],
+        "from": "t0-emerald",
+        "key": "t0-dlc-emerald",
+        "statement": "Steam 공지가 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "to": "t0-dlc",
+        "type": "part_of"
+      }
+    ]
+  }
+}
