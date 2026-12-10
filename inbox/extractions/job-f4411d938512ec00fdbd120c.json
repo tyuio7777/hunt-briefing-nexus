@@ -1,0 +1,572 @@
+{
+  "jobId": "job-f4411d938512ec00fdbd120c",
+  "sourceHash": "70efffbd2f0b10d5dfafe7de798cde6d3b3da49f85bff8d88ef21823e83ce7b5",
+  "extraction": {
+    "entities": [
+      {
+        "key": "event",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "quick",
+        "label": "The Quick Draw",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "vulture",
+        "label": "The Vulture",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "nelly",
+        "label": "Outlaw Nelly",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "maiden",
+        "label": "The Maiden's Embrace",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Berthier Riposte Skin",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "A community creation has also made it in the game. The Maiden's Embrace Berthier Riposte, a weapon skin designed by Elijah Mugrage for the Community Skin Contest, is available to all players for free in the in-game Store."
+          }
+        ]
+      },
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "DLC",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Marathon Skin",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Skin",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Swift Skin",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Poison Bomb Skin",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "CryID Friends List (Alpha): Find, add and invite Hunters directly in-game, including players on other platforms, using a new CryID. No separate account is needed. The CryID Friends List does not add crossplay between PC and console however; existing crossplay rules are unchanged."
+          }
+        ]
+      },
+      {
+        "key": "lawless",
+        "label": "Lawless Noon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion's Call · Story Challenge",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Lawless Noon: A free Story Challenge following Antonia Higuera and Oliver Whitman as they turn bandit, with five rewards."
+          }
+        ]
+      },
+      {
+        "key": "storm",
+        "label": "Weather the Storm",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Blood Bond Bundle",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Weather the Storm: A Blood Bond Bundle that features icy equipment and two versions of the new Legendary Hunter whose name means \"blizzard,\" Metelitsa: Fury and Metelitsa: Frost."
+          }
+        ]
+      },
+      {
+        "key": "fury",
+        "label": "Metelitsa: Fury",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter version",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Weather the Storm: A Blood Bond Bundle that features icy equipment and two versions of the new Legendary Hunter whose name means \"blizzard,\" Metelitsa: Fury and Metelitsa: Frost."
+          }
+        ]
+      },
+      {
+        "key": "frost",
+        "label": "Metelitsa: Frost",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter version",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Weather the Storm: A Blood Bond Bundle that features icy equipment and two versions of the new Legendary Hunter whose name means \"blizzard,\" Metelitsa: Fury and Metelitsa: Frost."
+          }
+        ]
+      },
+      {
+        "key": "winter",
+        "label": "Winter's Gift",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion’s Call Chapter 1",
+        "entityId": "entity-376ce9042973d8759f6bc59f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "“Winter's Gift\" Community Event: The season of giving comes to the bayou. From December 15, Hunters band together through the long winter nights to unwrap five stages of gifts that are waiting under the tree, from the wintry Frostflower (Player Profile Badge) to a random Legendary Hunter for your Roster."
+          }
+        ]
+      },
+      {
+        "key": "frostflower",
+        "label": "Frostflower",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Badge",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "“Winter's Gift\" Community Event: The season of giving comes to the bayou. From December 15, Hunters band together through the long winter nights to unwrap five stages of gifts that are waiting under the tree, from the wintry Frostflower (Player Profile Badge) to a random Legendary Hunter for your Roster."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "event",
+        "aspect": "발표된 Battle Pass",
+        "value": "55 rewards · 3 Legendary Hunters",
+        "statement": "공식 소개 글은 55개 보상과 3명 Legendary Hunter가 있는 Battle Pass를 설명한다. 글의 게시일·today 표현만으로 실제 적용 날짜를 정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "maiden",
+        "aspect": "공식 글의 무료 상점 안내",
+        "value": "Community Skin Contest 제작물",
+        "statement": "공식 소개 글은 Elijah Mugrage가 공모전에서 디자인한 Berthier Riposte 스킨을 게임 내 상점에서 무료 제공한다고 설명한다. 현재 제공 지속 여부의 독립 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "A community creation has also made it in the game. The Maiden's Embrace Berthier Riposte, a weapon skin designed by Elijah Mugrage for the Community Skin Contest, is available to all players for free in the in-game Store."
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "dlc",
+        "aspect": "공식 글의 출시·가격 안내",
+        "value": "$9.99 · tomorrow",
+        "statement": "본문은 $9.99 및 tomorrow 출시라고 안내한다. 게시일과 수집 메타데이터가 엇갈리므로 이 상대 표현을 절대 출시 날짜로 변환하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "cryid",
+        "aspect": "알파 기능 및 범위",
+        "value": "게임 내 친구 추가·초대; PC–콘솔 크로스플레이 미추가",
+        "statement": "공식 소개 글은 별도 계정 없이 다른 플랫폼 플레이어를 찾아 추가·초대할 수 있지만 기존 PC–콘솔 크로스플레이 규칙은 바뀌지 않는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "CryID Friends List (Alpha): Find, add and invite Hunters directly in-game, including players on other platforms, using a new CryID. No separate account is needed. The CryID Friends List does not add crossplay between PC and console however; existing crossplay rules are unchanged."
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "lawless",
+        "aspect": "Story Challenge 소개",
+        "value": "무료 · 5 rewards",
+        "statement": "공식 글은 Antonia Higuera와 Oliver Whitman이 bandit가 되는 이야기를 따르는 무료 Story Challenge와 5개 보상을 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Lawless Noon: A free Story Challenge following Antonia Higuera and Oliver Whitman as they turn bandit, with five rewards."
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "winter",
+        "aspect": "공동 이벤트 예고",
+        "value": "December 15 · five stages",
+        "statement": "공식 글은 12월 15일부터 진행할 5단계 선물을 소개한다. 이 문장은 이벤트 시작 완료나 각 단계 달성을 입증하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "“Winter's Gift\" Community Event: The season of giving comes to the bayou. From December 15, Hunters band together through the long winter nights to unwrap five stages of gifts that are waiting under the tree, from the wintry Frostflower (Player Profile Badge) to a random Legendary Hunter for your Roster."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "r1",
+        "from": "event",
+        "to": "quick",
+        "type": "rewards",
+        "statement": "Carrion's Call Battle Pass의 Legendary Hunter 보상으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "r2",
+        "from": "event",
+        "to": "vulture",
+        "type": "rewards",
+        "statement": "Carrion's Call Battle Pass의 Legendary Hunter 보상으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "r3",
+        "from": "event",
+        "to": "nelly",
+        "type": "rewards",
+        "statement": "Carrion's Call Battle Pass의 Legendary Hunter 보상으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Carrion's Call Battle Pass offers 55 rewards, headlined by three new Legendary Hunters: The Quick Draw, The Vulture, and Outlaw Nelly."
+          }
+        ]
+      },
+      {
+        "key": "r4",
+        "from": "pearl",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Pearl of the Bayou DLC의 구성품으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "r5",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Pearl of the Bayou DLC의 구성품으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "r6",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Pearl of the Bayou DLC의 구성품으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "r7",
+        "from": "swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Pearl of the Bayou DLC의 구성품으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "r8",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Pearl of the Bayou DLC의 구성품으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "The Pearl of the Bayou DLC ($9.99) is comes out tomorrow. It includes Mourning Pearl (Legendary Hunter), The Keystone (Marathon), Plantation Rose (New Army), Plantation Rose: Swift (New Army Swift), Noxious Emerald (Poison Bomb), and a matching Player Profile Avatar and Frame."
+          }
+        ]
+      },
+      {
+        "key": "r9",
+        "from": "fury",
+        "to": "storm",
+        "type": "part_of",
+        "statement": "Weather the Storm 번들에 포함된 별도의 Hunter 버전이다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Weather the Storm: A Blood Bond Bundle that features icy equipment and two versions of the new Legendary Hunter whose name means \"blizzard,\" Metelitsa: Fury and Metelitsa: Frost."
+          }
+        ]
+      },
+      {
+        "key": "r10",
+        "from": "frost",
+        "to": "storm",
+        "type": "part_of",
+        "statement": "Weather the Storm 번들에 포함된 별도의 Hunter 버전이다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "Weather the Storm: A Blood Bond Bundle that features icy equipment and two versions of the new Legendary Hunter whose name means \"blizzard,\" Metelitsa: Fury and Metelitsa: Frost."
+          }
+        ]
+      },
+      {
+        "key": "r11",
+        "from": "winter",
+        "to": "frostflower",
+        "type": "rewards",
+        "statement": "Winter's Gift 선물로 Frostflower Player Profile Badge가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-1dc8e1b03e0dcaa3f1ea5f2e",
+            "quote": "“Winter's Gift\" Community Event: The season of giving comes to the bayou. From December 15, Hunters band together through the long winter nights to unwrap five stages of gifts that are waiting under the tree, from the wintry Frostflower (Player Profile Badge) to a random Legendary Hunter for your Roster."
+          }
+        ]
+      }
+    ]
+  }
+}

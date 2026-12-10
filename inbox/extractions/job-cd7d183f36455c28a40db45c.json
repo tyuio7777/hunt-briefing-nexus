@@ -1,0 +1,574 @@
+{
+  "jobId": "job-cd7d183f36455c28a40db45c",
+  "sourceHash": "c4ccbdeb7789ceb759b537a37cca5549f8cfaf3480e0a7580b26388857d28943",
+  "extraction": {
+    "entities": [
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "hanged",
+        "label": "The Hanged Man",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Tarot Card",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "devil",
+        "label": "The Devil",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Tarot Card",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "lancaster",
+        "label": "Lancaster",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "기본형",
+        "entityId": "entity-c746b1e0cbd212f3a80e121c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition."
+          }
+        ]
+      },
+      {
+        "key": "bane",
+        "label": "Demon’s Bane",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight."
+          }
+        ]
+      },
+      {
+        "key": "crimson",
+        "label": "Among Crimson Shadows",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Starter Pack",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "crow",
+        "label": "The Crow's Calling",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Starter Pack",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "cleaver",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Cleaver 변형",
+        "entityId": "entity-b371e646211b98d958dcca3a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "fair",
+        "label": "Fair Play Follow Up",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-0774dfb5f5ebebb5d7666e4a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned\nHigh ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "ping",
+        "label": "High ping queue",
+        "kind": "system",
+        "group": "world",
+        "scope": "유럽 · Blood Testament Chapter 3 임시 시험",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned\nHigh ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "reap",
+        "label": "Reap the Harvest",
+        "kind": "event",
+        "group": "events",
+        "scope": "Blood Testament Chapter 3",
+        "entityId": "entity-7c4e47e47103471ec512ef0a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches.\nCommunity Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "chronicle",
+        "label": "As the Crow Carves",
+        "kind": "event",
+        "group": "events",
+        "scope": "Legacy Chronicle · Blood Testament",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      },
+      {
+        "key": "doctor",
+        "label": "The Plague Doctor",
+        "kind": "character",
+        "group": "world",
+        "scope": "",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      },
+      {
+        "key": "surgeon",
+        "label": "The Plague Surgeon",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter rendition",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      },
+      {
+        "key": "bloodskin",
+        "label": "Bloodskin",
+        "kind": "monster",
+        "group": "world",
+        "scope": "",
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "cryid",
+        "aspect": "2.10 당시 미해결 문제",
+        "value": "친구 패널 닫기 시 로그아웃·중복 친구 가능",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 친구 패널 닫기 시 로그아웃·중복 친구 가능. 이후 현재 상태는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "a2",
+        "subject": "cryid",
+        "aspect": "2.10 당시 차단 기능 예외",
+        "value": "플랫폼 친구의 초대 가능",
+        "statement": "패치 노트는 차단 상대가 Steam·Xbox 등 플랫폼 친구로 남아 있으면 초대를 보낼 수 있는 미해결 문제를 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Blocked players may still be able to send game invites to the blocker if they are still friends on their Platforms (like Steam or XBOX)."
+          }
+        ]
+      },
+      {
+        "key": "a3",
+        "subject": "hanged",
+        "aspect": "2.10 당시 미해결 문제",
+        "value": "두 번째 사용 시 검은 화면으로 적 관전 불가 가능",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 두 번째 사용 시 검은 화면으로 적 관전 불가 가능. 이후 현재 상태는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "a4",
+        "subject": "devil",
+        "aspect": "2.10 당시 미해결 문제",
+        "value": "특정 무기에서 sway·spread 감소 미작동",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 특정 무기에서 sway·spread 감소 미작동. 이후 현재 상태는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "a5",
+        "subject": "lancaster",
+        "aspect": "2.10 당시 미해결 문제",
+        "value": "고속탄이 기본 탄약과 같은 풀 공유",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 고속탄이 기본 탄약과 같은 풀 공유. 이후 현재 상태는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition."
+          }
+        ]
+      },
+      {
+        "key": "a6",
+        "subject": "bane",
+        "aspect": "2.10 당시 미해결 문제",
+        "value": "손의 푸른 불꽃이 Death Screen에서 누락되고 일부 상호작용에서 불일치",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 손의 푸른 불꽃이 Death Screen에서 누락되고 일부 상호작용에서 불일치. 이후 현재 상태는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight."
+          }
+        ]
+      },
+      {
+        "key": "a7",
+        "subject": "crimson",
+        "aspect": "상점 판매 종료 안내",
+        "value": "2026-12-08부터 구매 불가",
+        "statement": "패치 노트는 이 Starter Pack을 2026-12-08부터 상점에서 제거한다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "a8",
+        "subject": "crow",
+        "aspect": "상점 판매 종료 안내",
+        "value": "2026-12-08부터 구매 불가",
+        "statement": "패치 노트는 이 Starter Pack을 2026-12-08부터 상점에서 제거한다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "a9",
+        "subject": "lancaster",
+        "aspect": "Chapter 3 도입 사양",
+        "value": "4총열 · 중형탄 · 전체 탄 배출",
+        "statement": "Chapter 3 패치 노트는 4총열 회전 격침 중형탄 권총으로 소개한다. 기본·독탄 4/12, 고속탄 4/8이며 쌍수 사용이 가능하고 break-action 개방 시 모든 탄을 배출한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Weapon: Lancaster\nA four barreled, medium ammo pistol with a rotating firing pin which allows for a high fire rate. Favored by Hunters on safari as a self-defense weapon due to its superior reliability and stopping power. Opening the break-action will always eject all rounds.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a10",
+        "subject": "cleaver",
+        "aspect": "Chapter 3 도입 사양",
+        "value": "하부 칼날 · Heavy Knife 유사 공격",
+        "statement": "기본·독탄 4/12, 고속탄 4/8, 쌍수 가능; 하부 칼날이 Heavy Knife 유사 패턴과 피해로 근접 공격을 바꾸는 변형이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "a11",
+        "subject": "fair",
+        "aspect": "Chapter 3 도입",
+        "value": "신고 후 제재 알림 · Hunt Dollar 환급",
+        "statement": "신고한 플레이어의 제재 후 알림과, 제재된 플레이어에게 사망한 경우 Hunt Dollar 환급을 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned\nHigh ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "a12",
+        "subject": "ping",
+        "aspect": "시험 적용 범위",
+        "value": "유럽 · Chapter 3 기간 한정",
+        "statement": "임계치를 넘는 ping의 별도 대기열이며 매치를 찾지 못하면 일반 대기열로 복귀하는 임시 유럽 시험이다. 영구·전 지역 적용으로 일반화하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "Fair Play Follow Up\nPlayers get a follow up notification when a player they reported was banned\nPlayers get a Hunt Dollar refund when they get killed by a player who was banned\nHigh ping queue (Temporary test in Europe for the duration of Chapter 3)\nPlayers get matchmade into a separate queue if their ping is above a threshold. The goal is to reduce exposure to high-latency gameplay. Should they not be able to find a match, they rejoin the regular matchmaking queue."
+          }
+        ]
+      },
+      {
+        "key": "a13",
+        "subject": "reap",
+        "aspect": "Chapter 3 당시 예고 보상",
+        "value": "5단계 공동 이벤트",
+        "statement": "Chapter 3 후반 시작을 예고하며 5K Hunt Dollars+1K EP, Lancaster, 10K Hunt Dollars+2.5K EP, Lancaster Cleaver, 무작위 Legendary Skin 순서의 보상을 안내한다. 이 문구는 단계 완료 증거가 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches.\nCommunity Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "r1",
+        "from": "cleaver",
+        "to": "lancaster",
+        "type": "related_to",
+        "statement": "Lancaster Cleaver는 Lancaster의 총열 하부 칼날 변형이라고 명시되어 있다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Variant: Lancaster Cleaver\nA variant of the Lancaster with an under-barrel blade, changing its melee attacks to be similar to a Heavy Knife in both swing pattern and damage.\nBasic - 4/12\nHigh Velocity - 4/8\nPoison - 4/12\nCan be dual-wielded."
+          }
+        ]
+      },
+      {
+        "key": "r2",
+        "from": "reap",
+        "to": "lancaster",
+        "type": "rewards",
+        "statement": "Stage 2 보상은 Lancaster로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches.\nCommunity Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "r3",
+        "from": "reap",
+        "to": "cleaver",
+        "type": "rewards",
+        "statement": "Stage 4 보상은 Lancaster Cleaver로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "New Community Event: “Reap the Harvest”\n“Reap the Harvest” is a new Community Event that is planned to start later in Chapter 3. The Community Event will consist of 5 Stages, each offering a reward to the whole of the community. Players will progress the Community Event by earning Community Event Points which is done by completing objectives in matches.\nCommunity Event Stage Rewards\nStage 1: 5K Hunt Dollars & 1K Event Points\nStage 2: Lancaster (New Weapon)\nStage 3: 10K Hunt Dollars & 2.5K Event Points\nStage 4: Lancaster Cleaver (New Weapon)\nStage 5: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "r4",
+        "from": "chronicle",
+        "to": "surgeon",
+        "type": "rewards",
+        "statement": "챌린지를 완료해 얻는 보상에 The Plague Surgeon이 포함된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      },
+      {
+        "key": "r5",
+        "from": "doctor",
+        "to": "bloodskin",
+        "type": "related_to",
+        "statement": "Legacy Chronicle 소개는 The Plague Doctor가 Bloodskin 탄생에 관여했다고 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-ea33fbc687e941caf4baf021",
+            "quote": "As the Crow Carves - Legacy Chronicle\nHunt: Showdown 1896\nDiscover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves.\nComplete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon.\n🐦‍⬛ Available now! 🐦‍⬛"
+          }
+        ]
+      }
+    ]
+  }
+}

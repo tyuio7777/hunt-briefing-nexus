@@ -1,0 +1,45 @@
+{
+  "jobId": "job-4e3d26237cfcc0553b737ebf",
+  "sourceHash": "fe87a7a9fb15aef9656608a5a16a96900307a9d325a636955197f2c0ddbb2234",
+  "extraction": {
+    "entities": [
+      {
+        "key": "banner",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "Crytek Store 배너 · 9월 8일–3월 22일 표기 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-acfb942ec0486d49f8d1f600",
+            "quote": "Carrion's Call Event\nLive Now!\n8 September - 22 March"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "a1",
+        "subject": "banner",
+        "aspect": "스토어 배너 표기",
+        "value": "Live Now! · 8 September - 22 March",
+        "statement": "수집된 스토어 배너의 문구이다. 연도가 없고 다른 개시 공지와 일치하지 않으므로 실제 기간 또는 현재 이용 가능 여부를 확정하지 않는다.",
+        "applicability": "unknown",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-acfb942ec0486d49f8d1f600",
+            "quote": "Carrion's Call Event\nLive Now!\n8 September - 22 March"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
