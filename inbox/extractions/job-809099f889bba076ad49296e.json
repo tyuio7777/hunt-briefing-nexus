@@ -1,0 +1,419 @@
+{
+  "jobId": "job-809099f889bba076ad49296e",
+  "sourceHash": "3178f869558896a3c0032da9073f6b644f3d4262d325c411ac7403e29a1bcc09",
+  "extraction": {
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "2.10 표시 방식",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Improved MMR Star Rating Display\nPersonal star rating shown in post-Mission team details screen are now shown as half stars.\nThis adds extra granularity and clarity to personal, team, and opponent skill.\nMMR itself is unchanged.\nStar rating brackets are now defined as a percentage of the active player base.\nAs an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population.\nThis makes the star ratings more representative of skill, moving away from a system where we have a fixed threshold for ratings, e.g. for 6-star it used to be anything above xxx MMR = 6 stars.\nThese percentages are calculated and updated periodically.\nThis will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a3",
+        "statement": "개인 별 표시가 반별로 바뀌고 주기적으로 계산되는 활성 인구 백분위 구간을 사용한다. 안내 예시는 6성 상위 3%, 5.5성 상위 3–7%이며 실제 MMR은 그대로다.",
+        "subject": "mmr",
+        "supersedes": [],
+        "value": "반별 표시 · 활성 인구 백분위 · 실제 MMR 불변"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a4",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 점프 사격 정확도 100% 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix0",
+        "supersedes": [],
+        "value": "점프 사격 정확도 100% 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a5",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 고속탄에 FMJ 속성이 적용되는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix1",
+        "supersedes": [],
+        "value": "고속탄에 FMJ 속성이 적용되는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a6",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix2",
+        "supersedes": [],
+        "value": "Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense\" Trait.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a7",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 아음속탄 장착 시 Blast Sense 감지 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix3",
+        "supersedes": [],
+        "value": "아음속탄 장착 시 Blast Sense 감지 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a8",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 특정 행동 뒤 효과 없이 소비되는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix4",
+        "supersedes": [],
+        "value": "특정 행동 뒤 효과 없이 소비되는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a9",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 깊은 물의 팀원 치유 불가 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix5",
+        "supersedes": [],
+        "value": "깊은 물의 팀원 치유 불가 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a10",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 고체 장애물을 통과하는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix6",
+        "supersedes": [],
+        "value": "고체 장애물을 통과하는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a11",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: Soul Survivor에서 사망 시 Trait 미드롭 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix7",
+        "supersedes": [],
+        "value": "Soul Survivor에서 사망 시 Trait 미드롭 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a12",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix8",
+        "supersedes": [],
+        "value": "죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a13",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: 반지 텍스처 시각 문제 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix9",
+        "supersedes": [],
+        "value": "반지 텍스처 시각 문제 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a14",
+        "statement": "해당 구간의 패치 노트가 기록한 수정 사항: Blood Well 상호작용이 Chapter III 챌린지에 집계되지 않는 버그 수정. 현재 재발 여부는 확인하지 않았다.",
+        "subject": "fix10",
+        "supersedes": [],
+        "value": "Blood Well 상호작용이 Chapter III 챌린지에 집계되지 않는 버그 수정"
+      }
+    ],
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Improved MMR Star Rating Display\nPersonal star rating shown in post-Mission team details screen are now shown as half stars.\nThis adds extra granularity and clarity to personal, team, and opponent skill.\nMMR itself is unchanged.\nStar rating brackets are now defined as a percentage of the active player base.\nAs an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population.\nThis makes the star ratings more representative of skill, moving away from a system where we have a fixed threshold for ratings, e.g. for 6-star it used to be anything above xxx MMR = 6 stars.\nThese percentages are calculated and updated periodically.\nThis will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "updates",
+        "key": "mmr",
+        "kind": "system",
+        "label": "MMR",
+        "scope": "별 표시 · Update 2.10"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix0",
+        "kind": "weapon",
+        "label": "Drilling",
+        "scope": "기본형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix1",
+        "kind": "weapon",
+        "label": "LeMat Carbine Marksman",
+        "scope": "Marksman 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix2",
+        "kind": "weapon",
+        "label": "Bomb Lance",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense\" Trait.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix3",
+        "kind": "weapon",
+        "label": "Krag Silencer",
+        "scope": "Silencer 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix4",
+        "kind": "topic",
+        "label": "Tarot Cards",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "fix5",
+        "kind": "topic",
+        "label": "First Aid Kits",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "fix6",
+        "kind": "monster",
+        "label": "Bileweavers",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "fix7",
+        "kind": "monster",
+        "label": "Meatheads",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "fix8",
+        "kind": "monster",
+        "label": "Bloodskin",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "fix9",
+        "kind": "character",
+        "label": "The Archaeologist",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "events",
+        "key": "fix10",
+        "kind": "event",
+        "label": "The Traitorous Moon",
+        "scope": "Chapter III Challenge · 2.10 수정 기록"
+      }
+    ],
+    "relations": []
+  }
+}

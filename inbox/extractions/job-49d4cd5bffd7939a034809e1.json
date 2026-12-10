@@ -1,0 +1,746 @@
+{
+  "jobId": "job-49d4cd5bffd7939a034809e1",
+  "sourceHash": "3178f869558896a3c0032da9073f6b644f3d4262d325c411ac7403e29a1bcc09",
+  "extraction": {
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "도입 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a3",
+        "statement": "2.10 패치 노트는 Lawless Noon을 업데이트 시작부터 무료로 이용 가능한 영구 Story Challenge로 소개한다. 이후 현재 상태의 독립 확인은 아니다.",
+        "subject": "lawless",
+        "supersedes": [],
+        "value": "영구 · 무료 · 3 Chapters · 5 rewards"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 강공격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a4",
+        "statement": "2.10 패치 노트에서 Heavy Knife 강공격 스태미나 소모가 25에서 20으로 줄고 최대 5회 공격으로 바뀌었다.",
+        "subject": "heavy",
+        "supersedes": [],
+        "value": "stamina 25 → 20"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 강공격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a5",
+        "statement": "2.10 패치 노트에서 Lancaster Cleaver 강공격 스태미나 소모가 25에서 20으로 줄고 최대 5회 공격으로 바뀌었다.",
+        "subject": "cleaver",
+        "supersedes": [],
+        "value": "stamina 25 → 20"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 약공격 수치",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a6",
+        "statement": "패치 노트의 Knife 약공격 소모·피해 수치이다. 같은 문단의 최대 공격 횟수 문구는 소모량 방향과 모순되어 확정하지 않는다.",
+        "subject": "knife",
+        "supersedes": [],
+        "value": "stamina 20 → 13; damage 52 → 59"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a7",
+        "statement": "2.10 패치 노트는 Bomb Lance의 근접 피해 증가, 강공격 소모 감소와 산포 감소를 명시한다.",
+        "subject": "bomb",
+        "supersedes": [],
+        "value": "light damage 180 → 225; heavy 360 → 450; stamina 50 → 25; spread 37.5 → 25"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 탄종별 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a8",
+        "statement": "2.10의 LeMat Pistol 수치이다. 기본 탄속 375→345, FMJ 335→305, HV 450→420; 기본 산탄·Dragonbreath·Starshell 1/2→1/1, Slug 1/1→1/0. Carbine 수치로 일반화하지 않는다.",
+        "subject": "lemat",
+        "supersedes": [],
+        "value": "기본·FMJ 피해 97 → 87; HV 92 → 81; 산탄 예비탄 감소"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a9",
+        "statement": "패치 노트는 15m까지 팔 명중 Hunter 처치, 40m 초과 가슴 최소 76·팔 최소 35 피해, Meathead 팔/몸통·Brute 몸통 즉사와 가격 감소를 설명한다.",
+        "subject": "nitro",
+        "supersedes": [],
+        "value": "가격 1015 → 715 Hunt Dollars"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 가격 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a10",
+        "statement": "2.10 패치 노트에 기록된 Avtomat 가격 감소이다.",
+        "subject": "avtomat",
+        "supersedes": [],
+        "value": "1250 → 850 Hunt Dollars"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 피해 변경",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a11",
+        "statement": "2.10 패치 노트에 기록된 Stalker Beetle 피해 감소이다.",
+        "subject": "beetle",
+        "supersedes": [],
+        "value": "50 → 35"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수색 규칙",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter's Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\nYou will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule\" Trait, you will loot 1 additional Tool or Consumable (if possible).",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a12",
+        "statement": "기본 수색은 가능한 경우 쓰러진 Hunter의 도구 1회분과 소모품 1개를 이전하며 피해자 소지분도 줄어든다. Derringer·Flare Pistol 같은 도구 탄약은 수색할 수 없다.",
+        "subject": "looting",
+        "supersedes": [],
+        "value": "도구 1회분 + 소모품 1개 이전"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 Catalyst 조합",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap's Catalyst Effect\nThe “Shadow Leap\" Trait can now synergize with the “Catalyst\" Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a13",
+        "statement": "2.10 패치 노트는 Shadow Leap과 Catalyst를 함께 장착하면 이 몬스터들로 도약할 수 있다고 설명한다.",
+        "subject": "leap",
+        "supersedes": [],
+        "value": "Meatheads · Brutes · Ursa Mortises"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 음성 추가",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\nThere is a subtle audio effect for Hunters with a helmet or full mask.\nEvery Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a14",
+        "statement": "남성·여성 각 2개 음성이 추가되었고 원본 음성만 듣도록 설정할 수 있다는 2.10 안내이다.",
+        "subject": "voices",
+        "supersedes": [],
+        "value": "4종 추가 · 총 6종"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "도입 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a15",
+        "statement": "2.10 패치 노트는 Map Fragment 상호작용당 팀별 1회 사용과 Supply Point 지도 테이블·Envelope 위치 출현을 안내한다.",
+        "subject": "fragment",
+        "supersedes": [],
+        "value": "팀 전체 숨은 위치 1곳 공개"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "도입 단계",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "key": "a16",
+        "statement": "2.10 패치 노트는 플랫폼 친구와 게임 내 친구를 통합하여 직접 찾기·추가·초대하는 CryID Friends List를 알파로 소개한다.",
+        "subject": "cryid",
+        "supersedes": [],
+        "value": "Friends List Alpha"
+      },
+      {
+        "key": "winter-plan",
+        "subject": "winter",
+        "aspect": "시작 예고",
+        "value": "2026-12-15",
+        "statement": "공식 2.10 원문은 Winter's Gift를 December 15th, 2026에 시작할 예정이라고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-445588881a355c831a1b56fd",
+            "quote": "New Community Event: Winter's Gift\nWith Update 2.10 releasing in December, we'll be adding to the festive ambiance with a brand-new Community Event! Winter's Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nNew 2.10 BB Content, past limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      },
+      {
+        "key": "winter-pool",
+        "subject": "winter",
+        "aspect": "무작위 보상 풀 제한",
+        "value": "새 2.10 BB 콘텐츠·Mythics·특수 기능 보상 제외",
+        "statement": "공식 원문은 Blood Bond 상점 구매 가능 콘텐츠 중 새 2.10 BB 콘텐츠, 과거 기간 한정 Mythics 및 Bad Hand·Union Suit 같은 특수 기능 콘텐츠를 제외한다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-445588881a355c831a1b56fd",
+            "quote": "New Community Event: Winter's Gift\nWith Update 2.10 releasing in December, we'll be adding to the festive ambiance with a brand-new Community Event! Winter's Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nNew 2.10 BB Content, past limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      },
+      {
+        "key": "winter-rewards",
+        "subject": "winter",
+        "aspect": "보상 단계·수령",
+        "value": "5단계 및 종료 전 로그인",
+        "statement": "무작위 Avatar, Charm, Frostflower Badge, Legendary Skin, Legendary Hunter 순서이며 공동체가 완료한 단계의 보상을 받으려면 이벤트 종료 전 로그인해야 한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-445588881a355c831a1b56fd",
+            "quote": "New Community Event: Winter's Gift\nWith Update 2.10 releasing in December, we'll be adding to the festive ambiance with a brand-new Community Event! Winter's Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nNew 2.10 BB Content, past limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "events",
+        "key": "lawless",
+        "kind": "event",
+        "label": "Lawless Noon",
+        "scope": "Carrion's Call · Story Challenge"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "antonia",
+        "kind": "character",
+        "label": "Antonia Higuera: Bandito",
+        "scope": "Lawless Noon 보상 · Antonia Higuera: Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "oliver",
+        "kind": "character",
+        "label": "Oliver Whitman: Bandito",
+        "scope": "Lawless Noon 보상 · Oliver Whitman: Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "partners",
+        "kind": "topic",
+        "label": "Partners In Crime",
+        "scope": "Lawless Noon 보상 · Partners In Crime"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "widower",
+        "kind": "topic",
+        "label": "Widower",
+        "scope": "Lawless Noon 보상 · Widower"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "bandito",
+        "kind": "topic",
+        "label": "Bandito",
+        "scope": "Lawless Noon 보상 · Bandito"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "heavy",
+        "kind": "weapon",
+        "label": "Heavy Knife",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-b371e646211b98d958dcca3a",
+        "evidence": [
+          {
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "cleaver",
+        "kind": "weapon",
+        "label": "Lancaster Cleaver",
+        "scope": "Cleaver 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-67254d3df73a09e50e1aff2f",
+        "evidence": [
+          {
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "knife",
+        "kind": "weapon",
+        "label": "Knife",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "evidence": [
+          {
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "bomb",
+        "kind": "weapon",
+        "label": "Bomb Lance",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-0971ed2a3381278291a8f7ac",
+        "evidence": [
+          {
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "lemat",
+        "kind": "weapon",
+        "label": "LeMat Pistol",
+        "scope": "Pistol"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-230333cedea62d5b5a5177c1",
+        "evidence": [
+          {
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "nitro",
+        "kind": "weapon",
+        "label": "Nitro Express",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "avtomat",
+        "kind": "weapon",
+        "label": "Mosin-Nagant M1891 Avtomat",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-a3aae05280b9ff6a7e3a3fc6",
+        "evidence": [
+          {
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "beetle",
+        "kind": "topic",
+        "label": "Stalker Beetle",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter's Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\nYou will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule\" Trait, you will loot 1 additional Tool or Consumable (if possible).",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "looting",
+        "kind": "system",
+        "label": "Looting",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap's Catalyst Effect\nThe “Shadow Leap\" Trait can now synergize with the “Catalyst\" Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "leap",
+        "kind": "trait",
+        "label": "Shadow Leap",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-f4bda4527c25fc3c0119c667",
+        "evidence": [
+          {
+            "quote": "Shadow Leap's Catalyst Effect\nThe “Shadow Leap\" Trait can now synergize with the “Catalyst\" Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "equipment",
+        "key": "catalyst",
+        "kind": "trait",
+        "label": "Catalyst",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\nThere is a subtle audio effect for Hunters with a helmet or full mask.\nEvery Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "voices",
+        "kind": "system",
+        "label": "Hunter Voices",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-ffbc034f050cd10714df041f",
+        "evidence": [
+          {
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "fragment",
+        "kind": "system",
+        "label": "Map Fragment",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "evidence": [
+          {
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "group": "world",
+        "key": "cryid",
+        "kind": "system",
+        "label": "CryID",
+        "scope": ""
+      },
+      {
+        "key": "winter",
+        "label": "Winter's Gift",
+        "kind": "event",
+        "scope": "Carrion’s Call Chapter 1",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-445588881a355c831a1b56fd",
+            "quote": "New Community Event: Winter's Gift\nWith Update 2.10 releasing in December, we'll be adding to the festive ambiance with a brand-new Community Event! Winter's Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community.\nRewards Overview\nStage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\nAdditional Notes\nRandom Rewards\nThe draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nNew 2.10 BB Content, past limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\nEarning Rewards\nIn order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "lawless",
+        "key": "r1",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "antonia",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "lawless",
+        "key": "r2",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "oliver",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "lawless",
+        "key": "r3",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "partners",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "lawless",
+        "key": "r4",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "widower",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "New Story Challenge: Lawless Noon (Free)\n“The menacing man from the bank called out from the road, calm and low, inviting them to die. Oliver inched his pistol up, ready to fire a shot and then run...\"\nLawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10.\nStructure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "lawless",
+        "key": "r5",
+        "statement": "Lawless Noon의 보상 목록에 포함된다.",
+        "to": "bandito",
+        "type": "rewards"
+      },
+      {
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Shadow Leap's Catalyst Effect\nThe “Shadow Leap\" Trait can now synergize with the “Catalyst\" Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.",
+            "sourceId": "source-445588881a355c831a1b56fd"
+          }
+        ],
+        "from": "leap",
+        "key": "r15",
+        "statement": "패치 노트는 두 Trait를 함께 장착하는 명시적인 시너지를 설명한다.",
+        "to": "catalyst",
+        "type": "related_to"
+      }
+    ]
+  }
+}

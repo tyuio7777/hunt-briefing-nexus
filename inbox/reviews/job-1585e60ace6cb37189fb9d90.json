@@ -1,0 +1,403 @@
+{
+  "jobId": "job-1585e60ace6cb37189fb9d90",
+  "sourceHash": "c4ccbdeb7789ceb759b537a37cca5549f8cfaf3480e0a7580b26388857d28943",
+  "reviewedExtractionHash": "6dac1b0174ebb444d165f5a50ef7d4298aa92dc2d9eaf71e7f1b1ff042459227",
+  "review": {
+    "decisions": [
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "시작 예고: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "보상 구조 및 수령 조건: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도입 안내: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 강공격 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 강공격 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 약공격 수치: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 탄종별 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 가격 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 피해 변경: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수색 규칙: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 Catalyst 조합: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 음성 추가: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도입 기능: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도입 단계: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "patch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 2.10 Carrion's Call Patch Notes 명칭과 Steam 패치 노트 · Update 2.10 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Winter’s Gift 명칭과 Carrion's Call · 2026년 12월 공동 이벤트 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Lawless Noon 명칭과 Carrion's Call · Story Challenge 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "antonia",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Antonia Higuera: Bandito 명칭과 Lawless Noon 보상 · Antonia Higuera: Bandito 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "oliver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Oliver Whitman: Bandito 명칭과 Lawless Noon 보상 · Oliver Whitman: Bandito 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Partners In Crime 명칭과 Lawless Noon 보상 · Partners In Crime 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Widower 명칭과 Lawless Noon 보상 · Widower 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Bandito 명칭과 Lawless Noon 보상 · Bandito 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Heavy Knife 명칭과 weapon 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Lancaster Cleaver 명칭과 Cleaver 변형 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Knife 명칭과 weapon 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "bomb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Bomb Lance 명칭과 weapon 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 LeMat Pistol 명칭과 Pistol 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Nitro Express 명칭과 weapon 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Mosin-Nagant M1891 Avtomat 명칭과 weapon 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Stalker Beetle 명칭과 topic 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Looting 명칭과 system 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Shadow Leap 명칭과 trait 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Catalyst 명칭과 trait 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Hunter Voices 명칭과 system 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "fragment",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Map Fragment 명칭과 system 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 CryID 명칭과 system 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lawless Noon와 Antonia Higuera: Bandito의 rewards 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lawless Noon와 Oliver Whitman: Bandito의 rewards 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lawless Noon와 Partners In Crime의 rewards 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lawless Noon와 Widower의 rewards 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lawless Noon와 Bandito의 rewards 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Heavy Knife와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Lancaster Cleaver와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Knife와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Bomb Lance와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 LeMat Pistol와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Nitro Express와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Mosin-Nagant M1891 Avtomat와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Stalker Beetle와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Looting와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Shadow Leap와 Catalyst의 related_to 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Hunter Voices와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 Map Fragment와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      },
+      {
+        "key": "r18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에 CryID와 2.10 Carrion's Call Patch Notes의 changed_by 관계가 명시되어 있다. 단순 동시 언급으로 연결하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

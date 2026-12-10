@@ -1,0 +1,284 @@
+{
+  "jobId": "job-48236066ae39e35d86b552a3",
+  "sourceHash": "f0ee9f0fe7d3443ec7e378dae38349d4d724fed554ae4bd3c6c223ee97c3ea08",
+  "reviewedExtractionHash": "f1e8ce751f629f6e126fb1c52c184980a2a49dff04ba313bb6f96a72ced6078a",
+  "review": {
+    "decisions": [
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": false,
+        "reason": "추천 마감 03:00은 인용되지만 effectiveFrom의 당일 시작은 추천 시작 시각의 근거가 아니다. 마감 사건을 임의 구간으로 표현해 보류한다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력의 개시일: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력의 잠정 종료일: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "브리핑 달력에 기록된 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 명시 날짜의 사건 범위를 확인했다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stage 5 집계 관측: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a17",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용은 방송 예고와 정식 패치 노트 구분만 설명한다. value의 116개 수정·루팅 변경을 이 인용이 뒷받침하지 않아 보류한다."
+      },
+      {
+        "key": "a18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "배포 연관성: 인용의 설명과 값을 대조했으며 미확인·잠정 상태를 유지한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "방송 예고 Chapter 구조: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "a20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "후속 Chapter 일정: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "calendar0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Blood Testament 명칭과 hunt-blood-testament · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Blood Testament Chapter 3 적용 명칭과 hunt-blood-testament-chapter-3-start · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 As the Crow Carves 시작 (커뮤니티 기록) 명칭과 hunt-as-the-crow-carves-legacy-chronicle-launch · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Reap the Harvest 개시 (공식 안내 기준) 명칭과 hunt-reap-the-harvest-start · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 긴급 백엔드 점검 명칭과 hunt-emergency-backend-maintenance-2026-11-20 · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록) 명칭과 hunt-reap-the-harvest-stage-2-lancaster-unlock · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록) 명칭과 hunt-reap-the-harvest-stage-3-reward-unlock · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Steam Awards · Labor of Love 후보 추천 마감 명칭과 hunt-steam-awards-labor-of-love-nomination-2026 · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록) 명칭과 hunt-reap-the-harvest-stage-4-cleaver-unlock · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Carrion's Call 명칭과 hunt-carrions-call-start · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.10 적용 명칭과 hunt-update-2-10-release · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Pearl of the Bayou DLC 출시 명칭과 hunt-pearl-of-the-bayou-dlc-release · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Winter's Gift 시작 명칭과 hunt-carrions-call-winters-gift-start · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "calendar13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Carrion's Call 개발자 방송 명칭과 hunt-carrions-call-developer-livestream-2026-12-02 · 2026년 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "reap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Reap the Harvest 명칭과 Blood Testament Chapter 3 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.10 명칭과 update 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Lancaster Cleaver 명칭과 Cleaver 변형 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "signal",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 12월 4일 SteamDB 변경의 Update 2.10 연관설 명칭과 2026-12-05 브리핑 · 원인 미확인 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      },
+      {
+        "key": "chapters",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Carrion's Call 명칭과 12월 8일 시작 예고 회차 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

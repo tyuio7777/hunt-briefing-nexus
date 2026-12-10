@@ -1,0 +1,45 @@
+{
+  "jobId": "job-08e34a900c30615a4bcb2715",
+  "sourceHash": "6ccc3a5949f58d43947a61658db8364dc77a692e9469dd206abeda444c4dac8e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "bot-question",
+        "label": "겜 끝나고 봇인지는 알수있음?",
+        "kind": "topic",
+        "scope": "DC 공개 게시글 58401 · 질문",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-560ad18fa85d3384cae9fd62",
+            "quote": "[잡담] 겜 끝나고 봇인지는 알수있음?앱에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "bot-claim",
+        "subject": "bot-question",
+        "aspect": "커뮤니티 질문",
+        "value": "알수없는 플레이어 표시와 봇 여부",
+        "statement": "작성자는 낮은 MMR 친구와의 트리오가 쉽게 느껴진다며 경기 후 알수없는 플레이어 표시가 봇인지 질문한다. 본문에는 이를 판정하는 답이나 확인 근거가 없다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-560ad18fa85d3384cae9fd62",
+            "quote": "뉴비 트리오로 돌리는데 한친구가 mmr이 좀 낮아서 그친구끼면 먼가 겜이 쉬운데 매치끝나고 알수없는 플레이어?로 뜨면 봇아니지? 걍 궁굼해서"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

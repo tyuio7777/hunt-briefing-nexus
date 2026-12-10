@@ -1,0 +1,25 @@
+{
+  "jobId": "job-4e3d26237cfcc0553b737ebf",
+  "sourceHash": "fe87a7a9fb15aef9656608a5a16a96900307a9d325a636955197f2c0ddbb2234",
+  "reviewedExtractionHash": "415fc300c19f29d18686bf70c44c0c88ed49a539eef9ba59f18ec4dc8d527701",
+  "review": {
+    "decisions": [
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "스토어 배너 표기: 인용의 설명과 값을 대조했으며 출처에 귀속된 기록으로 한정한다. 현재 적용이나 절대 날짜를 추가하지 않았다. 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "banner",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Carrion's Call 명칭과 Crytek Store 배너 · 9월 8일–3월 22일 표기 · 연도 미상 문맥을 대조했다. 다른 변형·보상 명칭을 별칭으로 합치지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
