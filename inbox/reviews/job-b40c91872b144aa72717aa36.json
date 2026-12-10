@@ -1,0 +1,270 @@
+{
+  "jobId": "job-b40c91872b144aa72717aa36",
+  "sourceHash": "2056f04af4c5a6cb388d29830a207071c9b029c3ba091b6fb91c8024dce98035",
+  "reviewedExtractionHash": "aa553d4ab4d3e28ee900977908e04423bcae639117d7f67011b2f28767109d95",
+  "review": {
+    "decisions": [
+      {
+        "key": "t1-a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "오프라인 표시·검색 숨김·차단 및 무작위 매칭 예외가 명시되어 있다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "알파의 셀프 ID 변경·계정 관리 미제공과 호환성 불변을 정확히 한정한다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "반별 표시·활성 인구 백분위 예시·실제 MMR 불변을 구별한다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '점프 사격 정확도 100% 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '고속탄에 FMJ 속성이 적용되는 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 'Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '아음속탄 장착 시 Blast Sense 감지 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '특정 행동 뒤 효과 없이 소비되는 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '깊은 물의 팀원 치유 불가 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '고체 장애물을 통과하는 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 'Soul Survivor에서 사망 시 Trait 미드롭 버그 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 Bug Fixes 절의 '반지 텍스처 시각 문제 수정'와 일치한다. 해당 변형의 당시 수정 기록으로 한정했다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new1-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '일부 Throwing Knives 스킨에서 장비 애니메이션 미작동 수정'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new2-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '곤충이 유리를 뚫고 보이는 시각 문제 수정'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new3-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '곤충이 유리를 뚫고 보이는 시각 문제 수정'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new4-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '부착 Charm의 겹침 문제 수정'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new5-claim",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문은 inspect audio라고만 하며 사람의 음성인지 효과음인지 특정하지 않는다. 후보가 이를 '음성'으로 한정하므로 의미 근거가 부족하다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 'PC·콘솔 크로스플레이를 도입하지 않으며 기존 호환성·팀 규모 제한 유지'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 CryID을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 MMR을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Drilling을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 LeMat Carbine Marksman을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Bomb Lance을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Krag Silencer을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Tarot Cards을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 First Aid Kits을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Bileweavers을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Meatheads을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Bloodskin을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 The Archaeologist을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Fidget Blade을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Necrosis을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Bone Broth을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Divine Submission을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Desperado's Dance을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 CryID을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

@@ -1,0 +1,158 @@
+{
+  "jobId": "job-606db82cc9c61e175ebaef50",
+  "sourceHash": "1b2a5d15b0959bee18947a365d4f87b41f4866db382ba30d199cfe3064968c95",
+  "reviewedExtractionHash": "3c9fbfdadedf9d836e730c75d468607c31ba006201d48dcab148006ca4f4e682",
+  "review": {
+    "decisions": [
+      {
+        "key": "t2-a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "미해결 절의 패널 닫기 로그아웃·중복 친구 문제를 당시 기록으로 한정한다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "플랫폼 친구로 남은 차단 상대의 초대 가능 예외가 미해결 목록에 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Hanged Man 두 번째 사용 시 검은 화면 가능성이 미해결 목록에 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Devil의 일부 무기 sway·spread 감소 미작동이 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster 고속탄의 기본 탄약 풀 공유 문제가 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Demon’s Bane 손 불꽃의 Death Screen 누락과 상호작용 시 불일치가 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Starter Pack 판매 종료가 December 8th, 2026으로 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "별도 Starter Pack의 판매 종료가 December 8th, 2026으로 명시된다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '이름이 현지화 자리표시자로 표시되는 버그 수정'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new6-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '일부 현지화 버전에서 Introduction 제목이 영어로 표시됨'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new7-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "인용의 '공유 챌린지 진행 오류'와 주체가 일치한다. 수정·미해결·호환성 문맥을 유지하고 현재 적용을 단정하지 않았다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 CryID을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 The Hanged Man을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 The Devil을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Lancaster을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-bane",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Demon’s Bane을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Among Crimson Shadows을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 The Crow's Calling을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Sea Wolf을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 An Acquired Taste을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문이 Kill Crows, Ducks, or Horses을 명시하며 후보의 종류·변형·범위와 부합한다. 별칭이나 다른 회차 통합은 없다. AI 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

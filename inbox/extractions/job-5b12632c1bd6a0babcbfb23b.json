@@ -1,0 +1,516 @@
+{
+  "jobId": "job-5b12632c1bd6a0babcbfb23b",
+  "sourceHash": "91a8dbdc835ae805c544dc59eba36cade15be7cba1de6f2e540369fde3a9dd95",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "evidence": [
+          {
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "world",
+        "key": "t2-cryid",
+        "kind": "system",
+        "label": "CryID",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-a7b55e180da7bc6c53fd3ad8",
+        "evidence": [
+          {
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "equipment",
+        "key": "t2-hanged",
+        "kind": "topic",
+        "label": "The Hanged Man",
+        "scope": "Tarot Card"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-88f60473b3d79838b5e34910",
+        "evidence": [
+          {
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "equipment",
+        "key": "t2-devil",
+        "kind": "topic",
+        "label": "The Devil",
+        "scope": "Tarot Card"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-c746b1e0cbd212f3a80e121c",
+        "evidence": [
+          {
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "equipment",
+        "key": "t2-lancaster",
+        "kind": "weapon",
+        "label": "Lancaster",
+        "scope": "기본형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-d702bc532a9043293e91f153",
+        "evidence": [
+          {
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "world",
+        "key": "t2-bane",
+        "kind": "character",
+        "label": "Demon’s Bane",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-0d2850d0c50e315a12014f1f",
+        "evidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "equipment",
+        "key": "t2-crimson",
+        "kind": "topic",
+        "label": "Among Crimson Shadows",
+        "scope": "Starter Pack"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-5d9cb52ba5fc2afb52184df5",
+        "evidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "equipment",
+        "key": "t2-crow",
+        "kind": "topic",
+        "label": "The Crow's Calling",
+        "scope": "Starter Pack"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the “Sea Wolf” Hunter’s name could display a localization placeholder.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "world",
+        "key": "new0",
+        "kind": "character",
+        "label": "Sea Wolf",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "The “Introduction” heading for the “An Acquired Taste” Story Challenge is displayed in English in some localized versions.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "events",
+        "key": "new6",
+        "kind": "event",
+        "label": "An Acquired Taste",
+        "scope": "Story Challenge"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Shared challenge progress does not work correctly for the “Kill Crows, Ducks, or Horses” challenge.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "group": "events",
+        "key": "new7",
+        "kind": "topic",
+        "label": "Kill Crows, Ducks, or Horses",
+        "scope": "Shared Challenge"
+      },
+      {
+        "key": "traitor",
+        "label": "The Traitorous Moon",
+        "kind": "event",
+        "scope": "Chapter III Challenge · 2.10 수정 기록",
+        "group": "events",
+        "entityId": "entity-3671e234c5a94092d248236c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "backend",
+        "label": "Ongoing emergency backend maintenance",
+        "kind": "topic",
+        "scope": "Steam 공지 목록 · Nov 20 표기 · 연도 미상",
+        "group": "updates",
+        "entityId": "entity-2072abf92670101a726e8cd1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Ongoing emergency backend maintenance\n11 月 20 日\n⚠️Heads up, Hunters!\nWe know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly.\nThe work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up.\nThank you for your patience, and we'll continue to monitor the situation."
+          }
+        ]
+      },
+      {
+        "key": "carrion",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "scope": "12월 8일 시작 예고 회차",
+        "group": "events",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "chronicle-cn",
+        "label": "如鸦刻痕",
+        "kind": "event",
+        "scope": "Steam 11月6日 공지 · 传承纪事 · 연도 미상",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "全新传承纪事「如鸦刻痕」，为你揭开昔日瘟疫医生，在血魔诞生过程中那段可怖的过往。\n完成挑战解锁完整故事与丰厚奖励，其中包含大家熟悉的传奇猎人全新重绘版本 —— 瘟疫外科医生。"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a1",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 친구 패널 닫기 시 로그아웃·중복 친구 가능. 이후 현재 상태는 확인하지 않았다.",
+        "subject": "t2-cryid",
+        "supersedes": [],
+        "value": "친구 패널 닫기 시 로그아웃·중복 친구 가능"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 차단 기능 예외",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Blocked players may still be able to send game invites to the blocker if they are still friends on their Platforms (like Steam or XBOX).",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a2",
+        "statement": "패치 노트는 차단 상대가 Steam·Xbox 등 플랫폼 친구로 남아 있으면 초대를 보낼 수 있는 미해결 문제를 명시한다.",
+        "subject": "t2-cryid",
+        "supersedes": [],
+        "value": "플랫폼 친구의 초대 가능"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a3",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 두 번째 사용 시 검은 화면으로 적 관전 불가 가능. 이후 현재 상태는 확인하지 않았다.",
+        "subject": "t2-hanged",
+        "supersedes": [],
+        "value": "두 번째 사용 시 검은 화면으로 적 관전 불가 가능"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a4",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 특정 무기에서 sway·spread 감소 미작동. 이후 현재 상태는 확인하지 않았다.",
+        "subject": "t2-devil",
+        "supersedes": [],
+        "value": "특정 무기에서 sway·spread 감소 미작동"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a5",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 고속탄이 기본 탄약과 같은 풀 공유. 이후 현재 상태는 확인하지 않았다.",
+        "subject": "t2-lancaster",
+        "supersedes": [],
+        "value": "고속탄이 기본 탄약과 같은 풀 공유"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a6",
+        "statement": "패치 노트가 미해결로 기재한 당시 문제: 손의 푸른 불꽃이 Death Screen에서 누락되고 일부 상호작용에서 불일치. 이후 현재 상태는 확인하지 않았다.",
+        "subject": "t2-bane",
+        "supersedes": [],
+        "value": "손의 푸른 불꽃이 Death Screen에서 누락되고 일부 상호작용에서 불일치"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "상점 판매 종료 안내",
+        "certainty": "attributed",
+        "dateEvidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a7",
+        "statement": "패치 노트는 이 Starter Pack을 2026-12-08부터 상점에서 제거한다고 안내한다.",
+        "subject": "t2-crimson",
+        "supersedes": [],
+        "value": "2026-12-08부터 구매 불가"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "상점 판매 종료 안내",
+        "certainty": "attributed",
+        "dateEvidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "t2-a8",
+        "statement": "패치 노트는 이 Starter Pack을 2026-12-08부터 상점에서 제거한다고 안내한다.",
+        "subject": "t2-crow",
+        "supersedes": [],
+        "value": "2026-12-08부터 구매 불가"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "수정 기록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the “Sea Wolf” Hunter’s name could display a localization placeholder.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "new0-claim",
+        "statement": "2.10 패치 노트에 기재된 이름이 현지화 자리표시자로 표시되는 버그 수정 내용이다. 당시 변경·수정 안내이며 현재 상태의 독립 확인은 아니다.",
+        "subject": "new0",
+        "supersedes": [],
+        "value": "이름이 현지화 자리표시자로 표시되는 버그 수정"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The “Introduction” heading for the “An Acquired Taste” Story Challenge is displayed in English in some localized versions.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "new6-claim",
+        "statement": "2.10 패치 노트에 기재된 일부 현지화 버전에서 Introduction 제목이 영어로 표시됨 내용이다. 미해결 항목으로 남아 있던 기록이며 현재 상태의 독립 확인은 아니다.",
+        "subject": "new6",
+        "supersedes": [],
+        "value": "일부 현지화 버전에서 Introduction 제목이 영어로 표시됨"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "당시 미해결 문제",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Shared challenge progress does not work correctly for the “Kill Crows, Ducks, or Horses” challenge.",
+            "sourceId": "source-98a2e507e9504ed2f088ead8"
+          }
+        ],
+        "key": "new7-claim",
+        "statement": "2.10 패치 노트에 기재된 공유 챌린지 진행 오류 내용이다. 미해결 항목으로 남아 있던 기록이며 현재 상태의 독립 확인은 아니다.",
+        "subject": "new7",
+        "supersedes": [],
+        "value": "공유 챌린지 진행 오류"
+      },
+      {
+        "key": "traitor-claim",
+        "subject": "traitor",
+        "aspect": "2.10 수정 기록",
+        "value": "Blood Wells 상호작용의 Chapter III 집계 누락 수정",
+        "statement": "2.10 패치 노트는 The Traitorous Moon의 Chapter III Challenge에서 Blood Wells 상호작용이 집계되지 않던 버그를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "backend-claim",
+        "subject": "backend",
+        "aspect": "당시 긴급 점검 상태",
+        "value": "거의 완료 단계 · 완료 확정 아님",
+        "statement": "공지에는 데이터센터 제공자의 예상치 못한 긴급 점검으로 지역 변경과 패킷 손실 문제가 생겼고 작업이 거의 끝났다고 적혀 있다. 실제 종료 시각이나 완료를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Ongoing emergency backend maintenance\n11 月 20 日\n⚠️Heads up, Hunters!\nWe know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly.\nThe work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up.\nThank you for your patience, and we'll continue to monitor the situation."
+          }
+        ]
+      },
+      {
+        "key": "carrion-claim",
+        "subject": "carrion",
+        "aspect": "시작 예고",
+        "value": "12월 8일",
+        "statement": "Steam 목록은 Carrion's Call의 12월 8일 시작을 예고한다. 인용에 연도가 없어 적용일을 생성하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "chronicle-cn-claim",
+        "subject": "chronicle-cn",
+        "aspect": "소개 및 보상 안내",
+        "value": "도전 완료로 이야기와 보상 해금",
+        "statement": "중국어 공지는 如鸦刻痕을 전승 연대기로 소개하고 도전 완료 보상에 전설 헌터의 새로운 버전인 瘟疫外科医生가 포함된다고 안내한다. 다른 언어의 명칭과 동일 개체로 통합하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-98a2e507e9504ed2f088ead8",
+            "quote": "全新传承纪事「如鸦刻痕」，为你揭开昔日瘟疫医生，在血魔诞生过程中那段可怖的过往。\n完成挑战解锁完整故事与丰厚奖励，其中包含大家熟悉的传奇猎人全新重绘版本 —— 瘟疫外科医生。"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
