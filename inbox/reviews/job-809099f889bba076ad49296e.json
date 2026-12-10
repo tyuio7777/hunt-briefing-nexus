@@ -1,0 +1,179 @@
+{
+  "jobId": "job-809099f889bba076ad49296e",
+  "sourceHash": "3178f869558896a3c0032da9073f6b644f3d4262d325c411ac7403e29a1bcc09",
+  "reviewedExtractionHash": "457a49eb899287dfc8cd9c54c736b7813f2a49d4d730256deb961b9b8c239b86",
+  "review": {
+    "decisions": [
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: MMR의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Drilling의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: LeMat Carbine Marksman의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bomb Lance의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Krag Silencer의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Tarot Cards의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: First Aid Kits의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bileweavers의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Meatheads의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bloodskin의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Archaeologist의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fix10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Traitorous Moon의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 반별·활성 인구 백분위 표시 변경과 실제 MMR 불변을 구분했다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 점프 사격 정확도 100% 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 고속탄에 FMJ 속성이 적용되는 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 아음속탄 장착 시 Blast Sense 감지 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 특정 행동 뒤 효과 없이 소비되는 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 깊은 물의 팀원 치유 불가 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 고체 장애물을 통과하는 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Soul Survivor에서 사망 시 Trait 미드롭 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 반지 텍스처 시각 문제 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Blood Well 상호작용이 Chapter III 챌린지에 집계되지 않는 버그 수정: 해당 대상의 수정 기록과 일치하며 현재 재발 여부로 확대하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

@@ -1,0 +1,116 @@
+{
+  "jobId": "job-444ae6d6a4d4210c4082ce49",
+  "sourceHash": "c00bb1a4a65993e437d9997039ba5cdb841d5affb3fd8b6382e0baa6e99c158e",
+  "reviewedExtractionHash": "12da0926ce2022e5555fecbc916458e5fad4cd53238a2697c2c25a9a56c6c345",
+  "review": {
+    "decisions": [
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: CryID의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Hanged Man의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Devil의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Lancaster의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "bane",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Demon’s Bane의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Among Crimson Shadows의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Crow's Calling의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 CryID 알파 기능·제한 또는 당시 미해결 문제와 주장·대상이 일치한다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Starter Pack 대상과 December 8th, 2026부터의 판매 종료 안내가 일치한다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Starter Pack 대상과 December 8th, 2026부터의 판매 종료 안내가 일치한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

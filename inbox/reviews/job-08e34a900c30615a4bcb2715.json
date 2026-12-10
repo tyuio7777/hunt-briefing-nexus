@@ -1,0 +1,25 @@
+{
+  "jobId": "job-08e34a900c30615a4bcb2715",
+  "sourceHash": "6ccc3a5949f58d43947a61658db8364dc77a692e9469dd206abeda444c4dac8e",
+  "reviewedExtractionHash": "b137712e191a114334235fb0ee85998e6bfbf7ca3b361fd9f7e93b3c248d9019",
+  "review": {
+    "decisions": [
+      {
+        "key": "bot-question",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 본문은 봇·MMR에 관한 공개 질문이다. 후보를 equipment로 분류할 근거가 없어 주제 분류와 연결 주장을 보류한다."
+      },
+      {
+        "key": "bot-claim",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 본문은 봇·MMR에 관한 공개 질문이다. 후보를 equipment로 분류할 근거가 없어 주제 분류와 연결 주장을 보류한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

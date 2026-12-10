@@ -1,0 +1,410 @@
+{
+  "jobId": "job-6f4e2bcf248f9639a4fbf705",
+  "sourceHash": "c00bb1a4a65993e437d9997039ba5cdb841d5affb3fd8b6382e0baa6e99c158e",
+  "reviewedExtractionHash": "19413f4a6072642a6a3e1cf01553c35eb09271780f9054a10b1bb0d7486ffd67",
+  "review": {
+    "decisions": [
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Winter’s Gift의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Lawless Noon의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "antonia",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Antonia Higuera: Bandito의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "oliver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Oliver Whitman: Bandito의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Partners In Crime의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Widower의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bandito의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Heavy Knife의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Lancaster Cleaver의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Knife의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "bomb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bomb Lance의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: LeMat Pistol의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Nitro Express의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Mosin-Nagant M1891 Avtomat의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Stalker Beetle의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Looting의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Shadow Leap의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Catalyst의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Hunter Voices의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "fragment",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Map Fragment의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: CryID의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Pearl of the Bayou의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Mourning Pearl의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: The Keystone의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Plantation Rose의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Plantation Rose: Swift의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Noxious Emerald의 명칭·종류·변형 범위를 인용과 대조했다."
+      },
+      {
+        "key": "dll",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: DLL 차단 대응은 장비가 아닌 소프트웨어 업데이트 문제다. 주제의 equipment 분류를 재검토해야 한다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 인용의 시작 예정일을 예고로 한정했고 실제 개시로 단정하지 않았다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 단계별 보상과 추첨 제외·로그인 조건을 원문과 대조했다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 무료·영구 Story Challenge 도입 안내 및 3개 장·5개 보상을 대조했다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Heavy Knife 강공격 소모 25→20 및 5회가 명시돼 있다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Lancaster Cleaver 변형의 강공격 수치가 명시돼 있다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Knife 수치만 보존했고 모순되는 횟수는 확정하지 않았다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Bomb Lance 근접 피해·스태미나·산포 수치와 변경 방향이 일치한다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: LeMat Pistol 탄종 수치를 대조했고 Carbine으로 확대하지 않았다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Nitro의 거리별 피해 조건과 1015→715 가격이 일치한다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Avtomat 1250→850 가격 변경 기록과 일치한다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: Stalker Beetle 피해 50→35 기록과 일치한다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 가능한 도구·소모품의 이전 및 도구 탄약 제외 조건이 일치한다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 두 Trait 동시 장착과 대상 몬스터가 명시돼 있다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 남녀 각 2종 추가 및 기존 음성 선택 안내와 일치한다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 숨은 위치 공개·팀별 1회·출현 장소가 명시돼 있다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: CryID 친구 목록의 알파 도입 안내에 한정한다."
+      },
+      {
+        "key": "dlcReleased",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: 구성품을 포함한 출시 안내에 귀속했고 메타데이터를 출시일로 만들지 않았다."
+      },
+      {
+        "key": "dllfix",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: DLL 차단 대응은 장비가 아닌 소프트웨어 업데이트 문제다. 주제의 equipment 분류를 재검토해야 한다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: rewards 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: rewards 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: rewards 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: rewards 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: rewards 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "r15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: related_to 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "dlc-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: part_of 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "dlc-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: part_of 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "dlc-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: part_of 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "dlc-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: part_of 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      },
+      {
+        "key": "dlc-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 의미 대조: part_of 관계는 보상·구성품 목록 또는 두 Trait 시너지에 명시돼 있다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

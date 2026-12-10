@@ -1,0 +1,351 @@
+{
+  "jobId": "job-74933b38db84f212c9f70ac0",
+  "sourceHash": "f8dac02fd6dcdafdfe69296e5e71bca9f69e1d534eb869b59a52b70472856e9e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "DLC",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "Title: Hunt: Showdown 1896 – Pearl of the Bayou\nGenre: Action"
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Marathon Skin",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Skin",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Swift Skin",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Poison Bomb Skin",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Avatar",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Frame",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "base",
+        "label": "Hunt: Showdown 1896",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "Steam 기본 게임",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This content requires the base game Hunt: Showdown 1896 on Steam in order to play."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "dlc-list",
+        "subject": "dlc",
+        "aspect": "상점 구성 안내",
+        "value": "Hunter 1 · Weapons 3 · Consumable 1 · Avatar 1 · Frame 1",
+        "statement": "상점은 일곱 구성 항목을 안내하며 같은 Mourning Pearl 이름의 Hunter·Avatar·Frame을 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "dlc-plan",
+        "subject": "dlc",
+        "aspect": "상점 저장본의 출시 예정 표시",
+        "value": "2026-12-09 예정 · 저장 당시 미출시 표시",
+        "statement": "상점 저장본에는 2026-12-09 예정일과 아직 이용 불가·약 2시간 뒤 해금 표시가 함께 남아 있다. 다른 출시 공지와 구분하며 현재 상태 또는 정확한 해금 시각을 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This content is not yet available on Steam\nPlanned Release Date:\nDec 9, 2026\nThis content plans to unlock in approximately 2 hours"
+          }
+        ]
+      },
+      {
+        "key": "cosmetic",
+        "subject": "dlc",
+        "aspect": "콘텐츠 성격",
+        "value": "cosmetic-only DLC",
+        "statement": "개발사 설명은 이 DLC를 외형 전용 콘텐츠로 규정한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "While this cosmetic-only DLC does not contain mature content, please note that the base game, Hunt: Showdown 1896, features depictions of violence during gameplay."
+          }
+        ]
+      },
+      {
+        "key": "pearl-lore",
+        "subject": "pearl",
+        "aspect": "DLC 인물 설정",
+        "value": "Pearl Plantation의 미망인",
+        "statement": "DLC 소개의 허구 설정은 Mourning Pearl을 Pearl Plantation의 미망인으로 묘사한다. 남편에게 일어난 일은 알려지지 않았다고 서술하므로 살해 주체는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "Baptized in the same Pearl river that she was named after, the widow of Pearl Plantation haunts the grounds of her former glory as though she’s guarding a twisted secret. And maybe she is...nobody ever found out exactly what happened to her husband."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "includes-pearl",
+        "from": "pearl",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-keystone",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-rose",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-swift",
+        "from": "swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-emerald",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-avatar",
+        "from": "avatar",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-frame",
+        "from": "frame",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점의 DLC 구성 목록에 개별 콘텐츠로 명시된다. Hunter·Avatar·Frame 및 무기 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "requires-base",
+        "from": "dlc",
+        "to": "base",
+        "type": "requires",
+        "statement": "상점은 이 DLC를 플레이하려면 Steam 기본 게임 Hunt: Showdown 1896이 필요하다고 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-6ad3c81c144be8521522c82d",
+            "quote": "This content requires the base game Hunt: Showdown 1896 on Steam in order to play."
+          }
+        ]
+      }
+    ]
+  }
+}
