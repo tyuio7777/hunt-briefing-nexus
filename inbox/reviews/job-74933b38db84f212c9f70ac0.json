@@ -1,0 +1,158 @@
+{
+  "jobId": "job-74933b38db84f212c9f70ac0",
+  "sourceHash": "f8dac02fd6dcdafdfe69296e5e71bca9f69e1d534eb869b59a52b70472856e9e",
+  "reviewedExtractionHash": "7169f9004a950e2df44b90ba5e317ad0e5866c848fc802bf7e53268d37ab1a20",
+  "review": {
+    "decisions": [
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Pearl of the Bayou 명칭과 DLC 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭과 Legendary Hunter 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Keystone 명칭과 Marathon Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose 명칭과 New Army Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose: Swift 명칭과 New Army Swift Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Noxious Emerald 명칭과 Poison Bomb Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭과 Player Profile Avatar 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭과 Player Profile Frame 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "base",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hunt: Showdown 1896 명칭과 Steam 기본 게임 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "dlc-list",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "7개 구성과 Hunter·Avatar·Frame 구분이 직접 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "dlc-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "저장본의 예정일·아직 이용 불가 상태만 기술하고 정확한 해금 시각이나 현재 상태를 추정하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "cosmetic",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "cosmetic-only 설명에 귀속된 주장이다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "pearl-lore",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "미망인 설정만 채택하고 남편의 사망 경위·주체는 미상으로 보존했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "includes-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "includes-frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "requires-base",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기본 게임 필요 조건이 직접 명시된다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

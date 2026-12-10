@@ -1,0 +1,116 @@
+{
+  "jobId": "job-4c827a19ad0c42283aaeadcd",
+  "sourceHash": "5ea73780a68b168b94eef38d0d5b4602077327983f03fa6122abf747ea18b479",
+  "reviewedExtractionHash": "08b44d8e4778cbff1e4885245834b2d78f249b826e90aee91170e065624b3337",
+  "review": {
+    "decisions": [
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Hanged Man 명칭과 Tarot Card 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Devil 명칭과 Tarot Card 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Lancaster 명칭과 기본형 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "bane",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Demon’s Bane 명칭과 character 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Among Crimson Shadows 명칭과 Starter Pack 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Crow's Calling 명칭과 Starter Pack 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Known Issues의 친구 패널 로그아웃·중복 현상을 당시 문제로 한정한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "플랫폼 친구가 남은 차단 상대의 초대 예외가 명시된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hanged Man 두 번째 사용의 검은 화면 문제로 범위를 제한했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Devil의 일부 무기 sway·spread 감소 문제로 한정했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster 고속탄의 탄약 풀 문제이며 Cleaver 변형과 구별된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Demon’s Bane의 손 불꽃 시각 효과 문제를 그대로 보존했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "해당 Starter Pack의 2026-12-08 구매 중단 예정이 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "별도 Starter Pack의 2026-12-08 구매 중단 예정이 명시되어 있다. 원문 대조 AI 검토이다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

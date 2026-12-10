@@ -1,0 +1,186 @@
+{
+  "jobId": "job-7ce8670cc64cac1a1be581bd",
+  "sourceHash": "5ea73780a68b168b94eef38d0d5b4602077327983f03fa6122abf747ea18b479",
+  "reviewedExtractionHash": "1c954357bfe7d3d5cf2a073214f6114d5c67bd5b717f3825d0cfe54ea8ffcf6a",
+  "review": {
+    "decisions": [
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 MMR 명칭과 별 표시 · Update 2.10 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Drilling 명칭과 기본형 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 LeMat Carbine Marksman 명칭과 Marksman 변형 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bomb Lance 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Krag Silencer 명칭과 Silencer 변형 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Tarot Cards 명칭과 topic 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 First Aid Kits 명칭과 topic 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bileweavers 명칭과 monster 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Meatheads 명칭과 monster 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bloodskin 명칭과 monster 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fix9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Archaeologist 명칭과 character 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "개인정보·차단 기능과 무작위 매칭 예외가 모두 명시된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "알파의 미제공 기능과 기존 크로스플레이 유지 제한을 보존했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "반별 표시·활성 인구 백분위 예시와 실제 MMR 불변을 구별했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fixed 구간에서 해당 대상의 수정 내용을 직접 명시한다. 당시 2.10 패치 기록이며 현재 재발 여부의 독립 확인은 아니다. 원문 대조 AI 검토이다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

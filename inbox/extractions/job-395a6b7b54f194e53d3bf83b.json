@@ -1,0 +1,453 @@
+{
+  "jobId": "job-395a6b7b54f194e53d3bf83b",
+  "sourceHash": "c9d258169bba7fec039cc652d195665838d67ff13b49eb6eee3e3f695c7c1880",
+  "extraction": {
+    "entities": [
+      {
+        "key": "article0",
+        "label": "Answer the Carrion's Call",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-12-07",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "December 07, 2026\n•\nnews | events\nAnswer the Carrion's Call\nHunt: Showdown 1896 Rides into a Wilder West with Carrion's Call, Out Now\nRead More"
+          }
+        ]
+      },
+      {
+        "key": "article1",
+        "label": "An Update from the Fair Play Task Force",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-11-03",
+        "group": "updates",
+        "entityId": "entity-723db6c6848cb21894eb16d6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "November 03, 2026\n• news\nAn Update from the Fair Play Task Force\nAn Update from the Fair Play Task ForceRead More"
+          }
+        ]
+      },
+      {
+        "key": "article2",
+        "label": "Twitch Drops are back!",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-10-23",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 23, 2026\n• news | community\nTwitch Drops are back!\nOctober 26th 15:00 UTC until November 9th 15:00 UTCRead More"
+          }
+        ]
+      },
+      {
+        "key": "article3",
+        "label": "Welcome new Hunters!",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-10-06 · PlayStation Plus",
+        "group": "events",
+        "entityId": "entity-4b4d49d0fa90730d17c9f55d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 06, 2026\n• news | events | community\nWelcome new Hunters!\nPlayStation Plus subscribers can now unleash hell in the bayou!Read More"
+          }
+        ]
+      },
+      {
+        "key": "article4",
+        "label": "The Story of Blood Testament Continues",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-10-06",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 06, 2026\n• news\nThe Story of Blood Testament Continues\nBlood Testament Chapter 2 Patch NotesRead More"
+          }
+        ]
+      },
+      {
+        "key": "article5",
+        "label": "Biggest, Bloodiest Update to Hunt: Showdown 1896 is Almost Here",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-08-24",
+        "group": "events",
+        "entityId": "entity-58b9c0b265abd34e1bf0b9fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 24, 2026\n• news | events\nBiggest, Bloodiest Update to Hunt: Showdown 1896 is Almost Here\nOur new in-game Event will be the biggest one this year!Read More"
+          }
+        ]
+      },
+      {
+        "key": "article6",
+        "label": "Blood Testament Has Arrived",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-08-24",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 24, 2026\n• news | events\nBlood Testament Has Arrived\nThe night is upon us, and Blood Testament has arrived.Read More"
+          }
+        ]
+      },
+      {
+        "key": "article7",
+        "label": "Developer Insight: Behind the Design and History of Road to Hell",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-08-11",
+        "group": "sources",
+        "entityId": "entity-d6bfc4fec38fa9d5a8f0c1e7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 11, 2026\n• story | events | community\nDeveloper Insight: Behind the Design and History of Road to Hell\nLearn more about the event was researched, the military Cargo Balloon design and hydrogen balloons! Read More"
+          }
+        ]
+      },
+      {
+        "key": "article8",
+        "label": "Hunt: Showdown 1896 Descends Upon Gamescom",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-08-05",
+        "group": "events",
+        "entityId": "entity-86800eb03a985fd47b731017",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 05, 2026\n• news\nHunt: Showdown 1896 Descends Upon Gamescom\nThis August, you’ll be able to find us in Hall 6 at Gamescom! Read More"
+          }
+        ]
+      },
+      {
+        "key": "article9",
+        "label": "Chapter 3 of Road to Hell unfolds",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-08-05",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 05, 2026\n• news | community\nChapter 3 of Road to Hell unfolds\nNew Legacy Chronicle, Crashed Balloons, and Confiscated Cargo Crates await! Read More"
+          }
+        ]
+      },
+      {
+        "key": "article10",
+        "label": "Twitch Drops are back for 2026!",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-07-21",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "July 21, 2026\n• news | events | community\nTwitch Drops are back for 2026!\nEarn some sweet rewards including the new Legendary Skin, Golden Hair Trigger: Dolch Precision Read More"
+          }
+        ]
+      },
+      {
+        "key": "article11",
+        "label": "Take to new heights in Chapter 2 of Road to Hell!",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-07-02",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "July 02, 2026\n• news | events\nTake to new heights in Chapter 2 of Road to Hell!\nToday we launch Chapter 2 of Road to Hell!Read More"
+          }
+        ]
+      },
+      {
+        "key": "article12",
+        "label": "Player Profile Customization",
+        "kind": "topic",
+        "scope": "공식 뉴스 · 2026-06-30",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "June 30, 2026\n• news | community\nPlayer Profile Customization\nSoon with DLC Avatar additions!Read More"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "summary0",
+        "subject": "article0",
+        "aspect": "목록의 Out Now 문구",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "뉴스 목록은 Carrion's Call을 Out Now로 소개한다. 목록 게시일 12월 7일을 실제 서버 개시일로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "December 07, 2026\n•\nnews | events\nAnswer the Carrion's Call\nHunt: Showdown 1896 Rides into a Wilder West with Carrion's Call, Out Now\nRead More"
+          }
+        ]
+      },
+      {
+        "key": "summary1",
+        "subject": "article1",
+        "aspect": "뉴스 목록 항목",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "Fair Play Task Force 업데이트 기사가 목록에 있다. 요약에 없는 개별 조치는 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "November 03, 2026\n• news\nAn Update from the Fair Play Task Force\nAn Update from the Fair Play Task ForceRead More"
+          }
+        ]
+      },
+      {
+        "key": "summary2",
+        "subject": "article2",
+        "aspect": "목록의 일정 안내",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 October 26th 15:00 UTC부터 November 9th 15:00 UTC까지의 Twitch Drops를 안내한다. 다른 회차와 구별한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 23, 2026\n• news | community\nTwitch Drops are back!\nOctober 26th 15:00 UTC until November 9th 15:00 UTCRead More"
+          }
+        ]
+      },
+      {
+        "key": "summary3",
+        "subject": "article3",
+        "aspect": "구독자 대상 소개",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "당시 목록은 PlayStation Plus 구독자의 플레이 가능성을 소개한다. 현재 구독 혜택의 유지 여부는 확인하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 06, 2026\n• news | events | community\nWelcome new Hunters!\nPlayStation Plus subscribers can now unleash hell in the bayou!Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary4",
+        "subject": "article4",
+        "aspect": "패치 노트 소개",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 Blood Testament Chapter 2 Patch Notes를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "October 06, 2026\n• news\nThe Story of Blood Testament Continues\nBlood Testament Chapter 2 Patch NotesRead More"
+          }
+        ]
+      },
+      {
+        "key": "summary5",
+        "subject": "article5",
+        "aspect": "목록의 예고",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "새 이벤트를 해당 연도 최대 규모로 예고한 목록 문구이다. 실제 개시 날짜나 검증된 규모 비교가 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 24, 2026\n• news | events\nBiggest, Bloodiest Update to Hunt: Showdown 1896 is Almost Here\nOur new in-game Event will be the biggest one this year!Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary6",
+        "subject": "article6",
+        "aspect": "목록의 도착 안내",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "Blood Testament has arrived라는 당시 뉴스 목록 문구이다. 목록 게시일을 게임 개시일로 전용하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 24, 2026\n• news | events\nBlood Testament Has Arrived\nThe night is upon us, and Blood Testament has arrived.Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary7",
+        "subject": "article7",
+        "aspect": "개발자 인사이트 소개",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 이벤트 조사, 군용 Cargo Balloon 디자인 및 수소 기구를 다루는 개발자 인사이트를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 11, 2026\n• story | events | community\nDeveloper Insight: Behind the Design and History of Road to Hell\nLearn more about the event was researched, the military Cargo Balloon design and hydrogen balloons! Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary8",
+        "subject": "article8",
+        "aspect": "행사 참가 예고",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "당시 목록은 8월 Gamescom Hall 6 참가를 예고한다. 구체적인 일자나 실제 개최 결과는 추가하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 05, 2026\n• news\nHunt: Showdown 1896 Descends Upon Gamescom\nThis August, you’ll be able to find us in Hall 6 at Gamescom! Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary9",
+        "subject": "article9",
+        "aspect": "Chapter 3 소개",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 새 Legacy Chronicle, Crashed Balloons, Confiscated Cargo Crates를 예고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "August 05, 2026\n• news | community\nChapter 3 of Road to Hell unfolds\nNew Legacy Chronicle, Crashed Balloons, and Confiscated Cargo Crates await! Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary10",
+        "subject": "article10",
+        "aspect": "보상 예고",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 Golden Hair Trigger: Dolch Precision을 포함하는 보상을 예고한다. 10월 회차와 통합하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "July 21, 2026\n• news | events | community\nTwitch Drops are back for 2026!\nEarn some sweet rewards including the new Legendary Skin, Golden Hair Trigger: Dolch Precision Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary11",
+        "subject": "article11",
+        "aspect": "Chapter 2 개시 안내",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록의 Today we launch Chapter 2 문구에 귀속된 당시 안내이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "July 02, 2026\n• news | events\nTake to new heights in Chapter 2 of Road to Hell!\nToday we launch Chapter 2 of Road to Hell!Read More"
+          }
+        ]
+      },
+      {
+        "key": "summary12",
+        "subject": "article12",
+        "aspect": "DLC Avatar 예고",
+        "value": "공식 뉴스 목록에 기재",
+        "statement": "목록은 DLC Avatar additions를 Soon으로 예고한다. 실제 적용 완료일을 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-b1aaed556e812d1ea52be8ae",
+            "quote": "June 30, 2026\n• news | community\nPlayer Profile Customization\nSoon with DLC Avatar additions!Read More"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,1512 @@
+{
+  "jobId": "job-ce6482bc9f053257a5b1dc86",
+  "sourceHash": "6c7f5c2903c30a02dba62e16ecda921df4c989b09c152ce651f922c56afc42e0",
+  "extraction": {
+    "entities": [
+      {
+        "key": "cal0",
+        "label": "Blood Testament",
+        "kind": "event",
+        "scope": "hunt-blood-testament · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-bafede4ebb15659da9de48bc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal1",
+        "label": "Blood Testament Chapter 3 적용",
+        "kind": "event",
+        "scope": "hunt-blood-testament-chapter-3-start · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-ff8bcc80cdc4355118e7088b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal2",
+        "label": "As the Crow Carves 시작 (커뮤니티 기록)",
+        "kind": "event",
+        "scope": "hunt-as-the-crow-carves-legacy-chronicle-launch · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-18844c7fd9b5f815ca4b8bca",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal3",
+        "label": "Reap the Harvest 개시 (공식 안내 기준)",
+        "kind": "event",
+        "scope": "hunt-reap-the-harvest-start · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-53b9976513d86280386b4c9a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal4",
+        "label": "긴급 백엔드 점검",
+        "kind": "update",
+        "scope": "hunt-emergency-backend-maintenance-2026-11-20 · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-baa66dc0fb51b893281757a2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal5",
+        "label": "Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "scope": "hunt-reap-the-harvest-stage-2-lancaster-unlock · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-06c771b582644967f6e4caf2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal6",
+        "label": "Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "scope": "hunt-reap-the-harvest-stage-3-reward-unlock · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-b524b9181fb02c4a342ce2ed",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal7",
+        "label": "Steam Awards · Labor of Love 후보 추천 마감",
+        "kind": "event",
+        "scope": "hunt-steam-awards-labor-of-love-nomination-2026 · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-522885cfb44279c35b0f101c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal8",
+        "label": "Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "scope": "hunt-reap-the-harvest-stage-4-cleaver-unlock · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-7c0572f6d44b0c533e81528b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal9",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "scope": "hunt-carrions-call-start · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-22a94548b64c68d888c7a8c2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2027-03-22\", \"end_date_status\": \"tentative\", \"event_id\": \"hunt-carrions-call-start\", \"event_type\": \"season\", \"kind\": \"play\", \"participation\": \"게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.\", \"platforms\": \"PC / PS5 / Xbox Series X|S\", \"source_url\": \"https://bayouindex.com/events/carrions-call/\", \"start_date\": \"2026-12-08\", \"start_date_status\": \"confirmed\", \"status\": \"confirmed\", \"summary\": \"2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.\", \"title\": \"Carrion's Call\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal10",
+        "label": "Update 2.10 적용",
+        "kind": "update",
+        "scope": "hunt-update-2-10-release · 2026년 회차",
+        "group": "updates",
+        "entityId": "entity-f682ed0e71551502043750d0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-release\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다.\", \"title\": \"Update 2.10 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal11",
+        "label": "Pearl of the Bayou DLC 출시",
+        "kind": "event",
+        "scope": "hunt-pearl-of-the-bayou-dlc-release · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-eddd8aca508c3043533150de",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-09\", \"event_id\": \"hunt-pearl-of-the-bayou-dlc-release\", \"source_url\": \"https://steamdb.info/app/5308200/\", \"start_at\": \"2026-12-09T23:00:00+09:00\", \"start_date\": \"2026-12-09\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.\", \"title\": \"Pearl of the Bayou DLC 출시\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal12",
+        "label": "Winter's Gift 시작",
+        "kind": "event",
+        "scope": "hunt-carrions-call-winters-gift-start · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-1c003ab4616cf4cfe9c08b19",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-15\", \"event_id\": \"hunt-carrions-call-winters-gift-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-15\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.\", \"title\": \"Winter's Gift 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal13",
+        "label": "Carrion's Call 개발자 방송",
+        "kind": "event",
+        "scope": "hunt-carrions-call-developer-livestream-2026-12-02 · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-ed3e78c60493d106c2242e95",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal14",
+        "label": "Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)",
+        "kind": "event",
+        "scope": "hunt-reap-the-harvest-stage-5-reward-unlock · 2026년 회차",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-05\", \"event_id\": \"hunt-reap-the-harvest-stage-5-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-12-05\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다.\", \"title\": \"Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal15",
+        "label": "Update 2.10 서버 점검 시작",
+        "kind": "update",
+        "scope": "hunt-update-2-10-server-downtime-2026-12-08 · 2026년 회차",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-server-downtime-2026-12-08\", \"source_url\": \"https://steamcommunity.com/app/594650/announcements/\", \"start_at\": \"2026-12-08T17:00:00+09:00\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"Update 2.10 배포 점검입니다. 예상 4시간은 확정 종료로 저장하지 않았습니다.\", \"title\": \"Update 2.10 서버 점검 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "핵심 변화 — Carrion's Call과 Update 2.10이 12월 8일 실제 적용됐다. CryID·반 별 MMR·시체 루팅·116개 수정이 live 기준이 됐다."
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 친구 알파, 네 가지 음성, 반 별 MMR, 쓰러진 Hunter에게서 도구 1회 충전과 소모품 1개를 가져오는 루팅, 116개 수정이 포함됐다. CryID는 플랫폼 간 친구 검색을 제공하지만 PC·콘솔 매칭 풀을 합치지는 않는다."
+          }
+        ]
+      },
+      {
+        "key": "quick",
+        "label": "The Quick Draw",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-02d9c6971a94afaa9d9962a9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 출시 기사와 2.10 릴리스 노트는 12월 8일 PC·PS5·Xbox Series X|S 적용을 확정했다. Battle Pass는 55개 보상과 The Quick Draw·The Vulture·Outlaw Nelly를 내세운다."
+          }
+        ]
+      },
+      {
+        "key": "vulture",
+        "label": "The Vulture",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-8acca70c4799f31e5c4abdd3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 출시 기사와 2.10 릴리스 노트는 12월 8일 PC·PS5·Xbox Series X|S 적용을 확정했다. Battle Pass는 55개 보상과 The Quick Draw·The Vulture·Outlaw Nelly를 내세운다."
+          }
+        ]
+      },
+      {
+        "key": "nelly",
+        "label": "Outlaw Nelly",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-48dd8c8aaaaaa10727279586",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 출시 기사와 2.10 릴리스 노트는 12월 8일 PC·PS5·Xbox Series X|S 적용을 확정했다. Battle Pass는 55개 보상과 The Quick Draw·The Vulture·Outlaw Nelly를 내세운다."
+          }
+        ]
+      },
+      {
+        "key": "dll",
+        "label": "DLL",
+        "kind": "topic",
+        "scope": "Steam 차단 DLL 대응 · 2.10",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "DLL 대응 빌드 기록에 따르면 Steam 속성의 게임 버전 및 베타에서 current 공개 베타를 선택할 수 있다. 게임 재다운로드가 필요하며 진행도는 라이브와 공유된다. 정식 핫픽스 완료 공지는 아니므로 정상 실행되는 이용자가 반드시 변경할 필요는 없다."
+          }
+        ]
+      },
+      {
+        "key": "bayonet",
+        "label": "Bayonet",
+        "kind": "topic",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-d2876027c2b371d571777618",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "riposte",
+        "label": "Riposte",
+        "kind": "topic",
+        "scope": "근접 부착물 계열 · 2.10",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "heavy",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "cleaver",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "scope": "Cleaver 변형",
+        "group": "equipment",
+        "entityId": "entity-b371e646211b98d958dcca3a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "mako",
+        "label": "Mako Claw",
+        "kind": "weapon",
+        "scope": "Claw 변형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "mmr",
+        "label": "MMR",
+        "kind": "system",
+        "scope": "별 표시 · Update 2.10",
+        "group": "updates",
+        "entityId": "entity-4d5b83328997a324839b3781",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 Steam 패치 노트의 별 표시 예시는 활성 이용자 상위 3%를 6성, 다음 3~7% 구간을 5.5성으로 분류한다. 등급 구간은 주기적으로 갱신되며 표시가 달라졌다고 내부 MMR 자체가 바뀌었다고 해석하면 안 된다. CryID 역시 기존 플랫폼별 크로스플레이 호환 조건을 그대로 따른다."
+          }
+        ]
+      },
+      {
+        "key": "bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "scope": "신규 플레이어 미션",
+        "group": "world",
+        "entityId": "",
+        "aliases": [
+          "bot"
+        ],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Rank 15까지 bot 임무가 확대되고 Rank 16~50에는 실제 팀과 bot 팀의 혼합 로비가 도입된다. MMR 자체는 유지하되 별 표시는 반 별로 세분화된다."
+          }
+        ]
+      },
+      {
+        "key": "drilling",
+        "label": "Drilling",
+        "kind": "weapon",
+        "scope": "기본형",
+        "group": "equipment",
+        "entityId": "entity-41c6b69c31519456d755bbab",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "맵 끼임·투명 충돌·사다리·함정·몬스터 경로 문제가 폭넓게 수정됐고 Drilling 점프 사격 100% 정확도와 LeMat Carbine Marksman HV의 잘못된 FMJ 속성도 고쳐졌다."
+          }
+        ]
+      },
+      {
+        "key": "lemat",
+        "label": "LeMat Carbine Marksman",
+        "kind": "weapon",
+        "scope": "Marksman 변형",
+        "group": "equipment",
+        "entityId": "entity-428b79829e9e9039878a72bd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "맵 끼임·투명 충돌·사다리·함정·몬스터 경로 문제가 폭넓게 수정됐고 Drilling 점프 사격 100% 정확도와 LeMat Carbine Marksman HV의 잘못된 FMJ 속성도 고쳐졌다."
+          }
+        ]
+      },
+      {
+        "key": "shared",
+        "label": "Shared Challenge",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 로그아웃·중복 친구, Xbox 프리즈, 일본어 UI 잘림, 드문 첫 백엔드 연결 실패, Shared Challenge 진행 오류가 남아 있다."
+          }
+        ]
+      },
+      {
+        "key": "lawless",
+        "label": "Lawless Noon",
+        "kind": "event",
+        "scope": "Carrion's Call · Story Challenge",
+        "group": "events",
+        "entityId": "entity-0be8d9ba54172327834ba66e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Lawless Noon은 3개 Chapter·5개 보상의 영구 무료 Story Challenge다. Antonia Higuera와 Oliver Whitman, 아바타, Widower Conversion, Bandito 칭호를 제공한다."
+          }
+        ]
+      },
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Pearl of the Bayou는 12월 9일 14:00 UTC, 23:00 KST 출시 예정이다. Mourning Pearl과 Marathon·New Army·Swift·Poison Bomb 스킨, 아바타·프레임으로 구성된다."
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "scope": "Legendary Hunter",
+        "group": "world",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Pearl of the Bayou는 12월 9일 14:00 UTC, 23:00 KST 출시 예정이다. Mourning Pearl과 Marathon·New Army·Swift·Poison Bomb 스킨, 아바타·프레임으로 구성된다."
+          }
+        ]
+      },
+      {
+        "key": "build",
+        "label": "Build 27119383",
+        "kind": "topic",
+        "scope": "SteamDB 2026-12-08 기록 · 브리핑 인용",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "SteamDB의 12월 8일 04:11:06 UTC 갱신과 Build 27119383은 2.10 배포와 맞물리지만 이후 작은 기록 변화가 곧 핫픽스나 점검을 뜻하지는 않는다."
+          }
+        ]
+      },
+      {
+        "key": "hotfix",
+        "label": "2.10.0.1",
+        "kind": "topic",
+        "scope": "2026-12-09 브리핑 · 후속 배포 추정",
+        "group": "rumors",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "DLL 대응 임시 public beta는 공식 확인됐지만 2.10.0.1 배포·전면 롤백·모든 PC 재설치로 확대할 근거는 없다."
+          }
+        ]
+      },
+      {
+        "key": "rach",
+        "label": "Carrion's Call & Update 2.10 Overview | Hunt: Showdown 1896",
+        "kind": "topic",
+        "scope": "RachtaZ · 2026-12-08 소개 영상",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "RachtaZ · 유튜브 최신/화제 동영상 — Carrion's Call & Update 2.10 Overview | Hunt: Showdown 1896 · 2026-12-08\n공개 영상 설명의 챕터는 근접 조정, Bomb Lance, LeMat, 헌터 루팅, 신규 이용자 로비, CryID와 반 별 MMR, Battle Pass를 순서대로 다룬다. 패치 직후 달라진 규칙을 한 영상에서 확인하려는 플레이어에게 유용하다. 밸런스 수치의 최종 기준은 공식 패치 노트다."
+          }
+        ]
+      },
+      {
+        "key": "toxic",
+        "label": "*NEW* WIDOW themed DLC: MARATHON, hunter & more! (HUNT: Showdown DLC Preview)",
+        "kind": "topic",
+        "scope": "Toxic Pancake · 2026-12-03 사전 소개 영상",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Toxic Pancake · 유튜브 최신/화제 동영상 — *NEW* WIDOW themed DLC: MARATHON, hunter & more! (HUNT: Showdown DLC Preview) · 2026-12-03\nMourning Pearl과 Marathon, New Army 두 변형 및 Poison Bomb 스킨의 사전 소개 영상이다. 프로필 아바타와 프레임도 포함된다. 출시 전 공개 영상이므로 실제 인게임 전체 스킨 시연이나 구매 가능 여부와는 구분해야 한다."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "cal0-date",
+        "subject": "cal0",
+        "aspect": "브리핑의 행사 기간 기록",
+        "value": "2026-09-08~2026-12-08",
+        "statement": "공개 브리핑은 Blood Testament의 2026년 행사 기간을 9월 8일~12월 8일로 기록한다. 원자료의 독립 확인이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-09-08",
+        "effectiveTo": "2026-12-08",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-blood-testament\", \"source_url\": \"https://store.crytek.com/\", \"start_date\": \"2026-09-08\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.\", \"title\": \"Blood Testament\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal1-date",
+        "subject": "cal1",
+        "aspect": "브리핑의 날짜 기록",
+        "value": "2026-11-03",
+        "statement": "Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-blood-testament-chapter-3-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes\", \"start_date\": \"2026-11-03\", \"status\": \"confirmed\", \"summary\": \"Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.\", \"title\": \"Blood Testament Chapter 3 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal2-date",
+        "subject": "cal2",
+        "aspect": "커뮤니티의 잠정 날짜 기록",
+        "value": "2026-11-03",
+        "statement": "커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-03",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-03\", \"event_id\": \"hunt-as-the-crow-carves-legacy-chronicle-launch\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves\", \"start_date\": \"2026-11-03\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.\", \"title\": \"As the Crow Carves 시작 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal3-date",
+        "subject": "cal3",
+        "aspect": "브리핑의 날짜 기록",
+        "value": "2026-11-17",
+        "statement": "Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-17",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-17\", \"event_id\": \"hunt-reap-the-harvest-start\", \"source_url\": \"https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/\", \"start_date\": \"2026-11-17\", \"status\": \"confirmed\", \"summary\": \"Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.\", \"title\": \"Reap the Harvest 개시 (공식 안내 기준)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal4-date",
+        "subject": "cal4",
+        "aspect": "브리핑의 날짜 기록",
+        "value": "2026-11-20",
+        "statement": "데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-11-20",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-20\", \"event_id\": \"hunt-emergency-backend-maintenance-2026-11-20\", \"source_url\": \"https://steamcommunity.com/games/594650/announcements/detail/685271070563894007\", \"start_date\": \"2026-11-20\", \"status\": \"confirmed\", \"summary\": \"데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.\", \"title\": \"긴급 백엔드 점검\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal5-date",
+        "subject": "cal5",
+        "aspect": "커뮤니티의 잠정 날짜 기록",
+        "value": "2026-11-21",
+        "statement": "커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-21",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-21\", \"event_id\": \"hunt-reap-the-harvest-stage-2-lancaster-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-21\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal6-date",
+        "subject": "cal6",
+        "aspect": "커뮤니티의 잠정 날짜 기록",
+        "value": "2026-11-26",
+        "statement": "커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-26",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-26\", \"event_id\": \"hunt-reap-the-harvest-stage-3-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-26\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.\", \"title\": \"Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal7-date",
+        "subject": "cal7",
+        "aspect": "추천 마감 안내",
+        "value": "2026-12-01T03:00:00+09:00",
+        "statement": "브리핑의 Labor of Love 후보 추천 마감 시각이다. start_date 필드를 추천 개시일로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "2026-12-01T03:00:00+09:00",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-01T03:00:00+09:00\", \"end_date\": \"2026-12-01\", \"event_id\": \"hunt-steam-awards-labor-of-love-nomination-2026\", \"source_url\": \"https://steamcommunity.com/app/594650/allnews?l=english\", \"start_date\": \"2026-12-01\", \"status\": \"confirmed\", \"summary\": \"Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.\", \"title\": \"Steam Awards · Labor of Love 후보 추천 마감\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal8-date",
+        "subject": "cal8",
+        "aspect": "커뮤니티의 잠정 날짜 기록",
+        "value": "2026-11-29",
+        "statement": "커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-11-29",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-11-29\", \"event_id\": \"hunt-reap-the-harvest-stage-4-cleaver-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-11-29\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.\", \"title\": \"Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal9-date",
+        "subject": "cal9",
+        "aspect": "브리핑의 개시 기록",
+        "value": "2026-12-08",
+        "statement": "브리핑은 2026-12-08 개시를 기록한다. 같은 자료의 2027-03-22 종료 표시는 잠정이며 본문은 종료일 미확인이라고 하므로 확정 종료일을 넣지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2027-03-22\", \"end_date_status\": \"tentative\", \"event_id\": \"hunt-carrions-call-start\", \"event_type\": \"season\", \"kind\": \"play\", \"participation\": \"게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.\", \"platforms\": \"PC / PS5 / Xbox Series X|S\", \"source_url\": \"https://bayouindex.com/events/carrions-call/\", \"start_date\": \"2026-12-08\", \"start_date_status\": \"confirmed\", \"status\": \"confirmed\", \"summary\": \"2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.\", \"title\": \"Carrion's Call\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2027-03-22\", \"end_date_status\": \"tentative\", \"event_id\": \"hunt-carrions-call-start\", \"event_type\": \"season\", \"kind\": \"play\", \"participation\": \"게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.\", \"platforms\": \"PC / PS5 / Xbox Series X|S\", \"source_url\": \"https://bayouindex.com/events/carrions-call/\", \"start_date\": \"2026-12-08\", \"start_date_status\": \"confirmed\", \"status\": \"confirmed\", \"summary\": \"2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.\", \"title\": \"Carrion's Call\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal10-date",
+        "subject": "cal10",
+        "aspect": "브리핑의 날짜 기록",
+        "value": "2026-12-08",
+        "statement": "CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-release\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다.\", \"title\": \"Update 2.10 적용\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-release\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다.\", \"title\": \"Update 2.10 적용\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal11-date",
+        "subject": "cal11",
+        "aspect": "출시 예정",
+        "value": "2026-12-09T23:00:00+09:00",
+        "statement": "브리핑 본문의 출시 예정 표현에 따라 2026-12-09 23:00 KST 일정으로 기록한다. 실제 출시 완료의 증거로 사용하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-09T23:00:00+09:00",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-09\", \"event_id\": \"hunt-pearl-of-the-bayou-dlc-release\", \"source_url\": \"https://steamdb.info/app/5308200/\", \"start_at\": \"2026-12-09T23:00:00+09:00\", \"start_date\": \"2026-12-09\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.\", \"title\": \"Pearl of the Bayou DLC 출시\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-09\", \"event_id\": \"hunt-pearl-of-the-bayou-dlc-release\", \"source_url\": \"https://steamdb.info/app/5308200/\", \"start_at\": \"2026-12-09T23:00:00+09:00\", \"start_date\": \"2026-12-09\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.\", \"title\": \"Pearl of the Bayou DLC 출시\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal12-date",
+        "subject": "cal12",
+        "aspect": "시작 예정",
+        "value": "2026-12-15",
+        "statement": "브리핑의 Winter's Gift 12월 15일 시작 일정이다. 종료일·정확한 시각이나 Chapter 1 포함 여부는 이 후보에서 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-15",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-15\", \"event_id\": \"hunt-carrions-call-winters-gift-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-15\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.\", \"title\": \"Winter's Gift 시작\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-15\", \"event_id\": \"hunt-carrions-call-winters-gift-start\", \"source_url\": \"https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes\", \"start_date\": \"2026-12-15\", \"status\": \"confirmed\", \"summary\": \"Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.\", \"title\": \"Winter's Gift 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal13-date",
+        "subject": "cal13",
+        "aspect": "개발자 방송 일정",
+        "value": "2026-12-03T02:00:00+09:00~2026-12-03T05:30:00+09:00",
+        "statement": "공개 브리핑이 기록한 개발자 방송 공지 일정이며 실제 방송 전체 진행 여부를 독립 확인한 것은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-03T02:00:00+09:00",
+        "effectiveTo": "2026-12-03T05:30:00+09:00",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_at\": \"2026-12-03T05:30:00+09:00\", \"end_date\": \"2026-12-03\", \"event_id\": \"hunt-carrions-call-developer-livestream-2026-12-02\", \"source_url\": \"https://store.steampowered.com/news/app/594650/view/685272339021037644\", \"start_at\": \"2026-12-03T02:00:00+09:00\", \"start_date\": \"2026-12-03\", \"status\": \"confirmed\", \"summary\": \"공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.\", \"title\": \"Carrion's Call 개발자 방송\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal14-date",
+        "subject": "cal14",
+        "aspect": "커뮤니티의 잠정 날짜 기록",
+        "value": "2026-12-05",
+        "statement": "커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다. 공개 브리핑에 귀속된 기록이며 달력의 같은 날 end_date를 실제 종료로 해석하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "2026-12-05",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-05\", \"event_id\": \"hunt-reap-the-harvest-stage-5-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-12-05\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다.\", \"title\": \"Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-05\", \"event_id\": \"hunt-reap-the-harvest-stage-5-reward-unlock\", \"source_url\": \"https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament\", \"start_date\": \"2026-12-05\", \"status\": \"tentative\", \"summary\": \"커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다.\", \"title\": \"Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)\"}"
+          }
+        ]
+      },
+      {
+        "key": "cal15-date",
+        "subject": "cal15",
+        "aspect": "점검 시작 기록",
+        "value": "2026-12-08T17:00:00+09:00",
+        "statement": "브리핑의 2.10 서버 점검 시작 기록이다. 예상 4시간이나 달력 end_date를 실제 종료 시각으로 쓰지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08T17:00:00+09:00",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-server-downtime-2026-12-08\", \"source_url\": \"https://steamcommunity.com/app/594650/announcements/\", \"start_at\": \"2026-12-08T17:00:00+09:00\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"Update 2.10 배포 점검입니다. 예상 4시간은 확정 종료로 저장하지 않았습니다.\", \"title\": \"Update 2.10 서버 점검 시작\"}"
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "{\"end_date\": \"2026-12-08\", \"event_id\": \"hunt-update-2-10-server-downtime-2026-12-08\", \"source_url\": \"https://steamcommunity.com/app/594650/announcements/\", \"start_at\": \"2026-12-08T17:00:00+09:00\", \"start_date\": \"2026-12-08\", \"status\": \"confirmed\", \"summary\": \"Update 2.10 배포 점검입니다. 예상 4시간은 확정 종료로 저장하지 않았습니다.\", \"title\": \"Update 2.10 서버 점검 시작\"}"
+          }
+        ]
+      },
+      {
+        "key": "update-live",
+        "subject": "update",
+        "aspect": "브리핑의 적용 기록",
+        "value": "PC·PS5·Xbox Series X|S 적용",
+        "statement": "브리핑은 12월 8일 플랫폼별 2.10 적용을 기록한다. AI가 원래 공식 기사를 독립 검증했다는 의미는 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 출시 기사와 2.10 릴리스 노트는 12월 8일 PC·PS5·Xbox Series X|S 적용을 확정했다. Battle Pass는 55개 보상과 The Quick Draw·The Vulture·Outlaw Nelly를 내세운다."
+          }
+        ]
+      },
+      {
+        "key": "cryid-alpha",
+        "subject": "cryid",
+        "aspect": "브리핑의 알파 기능 소개",
+        "value": "플랫폼 간 친구 검색·기존 매칭 풀 유지",
+        "statement": "브리핑은 CryID 친구 알파를 설명하며 PC·콘솔 매칭 풀 통합과 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 친구 알파, 네 가지 음성, 반 별 MMR, 쓰러진 Hunter에게서 도구 1회 충전과 소모품 1개를 가져오는 루팅, 116개 수정이 포함됐다. CryID는 플랫폼 간 친구 검색을 제공하지만 PC·콘솔 매칭 풀을 합치지는 않는다."
+          }
+        ]
+      },
+      {
+        "key": "update-features",
+        "subject": "update",
+        "aspect": "브리핑의 변경 요약",
+        "value": "음성 4종·반별 MMR·루팅·116개 수정",
+        "statement": "브리핑이 나열한 2.10 변경 요약이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 친구 알파, 네 가지 음성, 반 별 MMR, 쓰러진 Hunter에게서 도구 1회 충전과 소모품 1개를 가져오는 루팅, 116개 수정이 포함됐다. CryID는 플랫폼 간 친구 검색을 제공하지만 PC·콘솔 매칭 풀을 합치지는 않는다."
+          }
+        ]
+      },
+      {
+        "key": "battlepass",
+        "subject": "cal9",
+        "aspect": "배틀패스 소개",
+        "value": "55개 보상",
+        "statement": "브리핑은 Carrion's Call Battle Pass의 55개 보상과 세 Hunter를 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 출시 기사와 2.10 릴리스 노트는 12월 8일 PC·PS5·Xbox Series X|S 적용을 확정했다. Battle Pass는 55개 보상과 The Quick Draw·The Vulture·Outlaw Nelly를 내세운다."
+          }
+        ]
+      },
+      {
+        "key": "dll-temporary",
+        "subject": "dll",
+        "aspect": "임시 대응 기록",
+        "value": "current 공개 베타·진행도 공유",
+        "statement": "브리핑은 임시 베타의 재다운로드·진행도 공유를 설명하며 정식 핫픽스 완료로 간주하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "DLL 대응 빌드 기록에 따르면 Steam 속성의 게임 버전 및 베타에서 current 공개 베타를 선택할 수 있다. 게임 재다운로드가 필요하며 진행도는 라이브와 공유된다. 정식 핫픽스 완료 공지는 아니므로 정상 실행되는 이용자가 반드시 변경할 필요는 없다."
+          }
+        ]
+      },
+      {
+        "key": "melee-bayonet",
+        "subject": "bayonet",
+        "aspect": "2.10 변경 요약",
+        "value": "강공격 168→238",
+        "statement": "브리핑에 기록된 근접 조정이다. 개별 무기 변형의 추가 수치는 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "melee-riposte",
+        "subject": "riposte",
+        "aspect": "2.10 변경 요약",
+        "value": "강공격 168→238",
+        "statement": "브리핑에 기록된 근접 조정이다. 개별 무기 변형의 추가 수치는 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "melee-heavy",
+        "subject": "heavy",
+        "aspect": "2.10 변경 요약",
+        "value": "강공격 스태미나 25→20",
+        "statement": "브리핑에 기록된 근접 조정이다. 개별 무기 변형의 추가 수치는 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "melee-cleaver",
+        "subject": "cleaver",
+        "aspect": "2.10 변경 요약",
+        "value": "강공격 스태미나 25→20",
+        "statement": "브리핑에 기록된 근접 조정이다. 개별 무기 변형의 추가 수치는 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "mako-exception",
+        "subject": "mako",
+        "aspect": "근접 조정 예외",
+        "value": "해당 조정의 예외",
+        "statement": "브리핑은 Mako Claw를 Knife·Claws·Strikers 조정에서 별도 예외로 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Bayonet·Riposte 강공격은 168→238, Heavy Knife·Lancaster Cleaver 강공격 스태미나는 25→20으로 바뀌었다. Knife·Claws 경공격의 스태미나 소모와 피해가 조정됐다. Strikers는 별도로 스태미나 소모가 소폭 증가해 새 기준에 맞춰졌으며 Mako Claw는 예외다."
+          }
+        ]
+      },
+      {
+        "key": "mmr-display",
+        "subject": "mmr",
+        "aspect": "별 표시 변경",
+        "value": "6성 상위 3%·5.5성 3~7% 예시",
+        "statement": "브리핑은 활성 인구 백분위·주기 갱신 예시이며 내부 MMR은 그대로라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "공식 Steam 패치 노트의 별 표시 예시는 활성 이용자 상위 3%를 6성, 다음 3~7% 구간을 5.5성으로 분류한다. 등급 구간은 주기적으로 갱신되며 표시가 달라졌다고 내부 MMR 자체가 바뀌었다고 해석하면 안 된다. CryID 역시 기존 플랫폼별 크로스플레이 호환 조건을 그대로 따른다."
+          }
+        ]
+      },
+      {
+        "key": "bot-lobbies",
+        "subject": "bots",
+        "aspect": "신규 이용자 미션 안내",
+        "value": "Rank 15까지 봇·16~50 혼합",
+        "statement": "브리핑은 Rank별 로비 변화를 설명한다. 알 수 없는 플레이어 표기를 봇 증거로 삼지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Rank 15까지 bot 임무가 확대되고 Rank 16~50에는 실제 팀과 bot 팀의 혼합 로비가 도입된다. MMR 자체는 유지하되 별 표시는 반 별로 세분화된다."
+          }
+        ]
+      },
+      {
+        "key": "drilling-fix",
+        "subject": "drilling",
+        "aspect": "브리핑의 수정 기록",
+        "value": "점프 사격 100% 정확도 수정",
+        "statement": "브리핑에 기록된 2.10 수정이며 현재 재발 여부 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "맵 끼임·투명 충돌·사다리·함정·몬스터 경로 문제가 폭넓게 수정됐고 Drilling 점프 사격 100% 정확도와 LeMat Carbine Marksman HV의 잘못된 FMJ 속성도 고쳐졌다."
+          }
+        ]
+      },
+      {
+        "key": "lemat-fix",
+        "subject": "lemat",
+        "aspect": "브리핑의 수정 기록",
+        "value": "HV의 FMJ 속성 수정",
+        "statement": "Carbine Marksman 변형의 고속탄 속성 수정으로 한정한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "맵 끼임·투명 충돌·사다리·함정·몬스터 경로 문제가 폭넓게 수정됐고 Drilling 점프 사격 100% 정확도와 LeMat Carbine Marksman HV의 잘못된 FMJ 속성도 고쳐졌다."
+          }
+        ]
+      },
+      {
+        "key": "cryid-known",
+        "subject": "cryid",
+        "aspect": "당시 알려진 문제",
+        "value": "로그아웃·중복 친구",
+        "statement": "브리핑에서 아직 남은 문제로 열거한다. 후속 해결 여부는 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 로그아웃·중복 친구, Xbox 프리즈, 일본어 UI 잘림, 드문 첫 백엔드 연결 실패, Shared Challenge 진행 오류가 남아 있다."
+          }
+        ]
+      },
+      {
+        "key": "shared-known",
+        "subject": "shared",
+        "aspect": "당시 알려진 문제",
+        "value": "진행 오류",
+        "statement": "브리핑이 Shared Challenge 진행 오류를 당시 문제로 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "CryID 로그아웃·중복 친구, Xbox 프리즈, 일본어 UI 잘림, 드문 첫 백엔드 연결 실패, Shared Challenge 진행 오류가 남아 있다."
+          }
+        ]
+      },
+      {
+        "key": "lawless-structure",
+        "subject": "lawless",
+        "aspect": "Story Challenge 소개",
+        "value": "영구 무료·3개 Chapter·5개 보상",
+        "statement": "브리핑은 영구 무료 Story Challenge의 구조를 설명한다. 일반 Antonia·Oliver 명칭을 Bandito 변형과 자동 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Lawless Noon은 3개 Chapter·5개 보상의 영구 무료 Story Challenge다. Antonia Higuera와 Oliver Whitman, 아바타, Widower Conversion, Bandito 칭호를 제공한다."
+          }
+        ]
+      },
+      {
+        "key": "pearl-plan",
+        "subject": "dlc",
+        "aspect": "출시 예정",
+        "value": "2026-12-09 14:00 UTC / 23:00 KST",
+        "statement": "브리핑은 출시 예정이라고 명시한다. 당시 예정과 이후 출시 공지는 별도 기록이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Pearl of the Bayou는 12월 9일 14:00 UTC, 23:00 KST 출시 예정이다. Mourning Pearl과 Marathon·New Army·Swift·Poison Bomb 스킨, 아바타·프레임으로 구성된다."
+          }
+        ]
+      },
+      {
+        "key": "winter-rewards",
+        "subject": "cal12",
+        "aspect": "보상 순서",
+        "value": "아바타→Charm→Frostflower→Legendary Skin→Legendary Hunter",
+        "statement": "브리핑이 다섯 단계의 보상 순서를 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Winter's Gift는 12월 15일 시작한다. 아바타→Charm→Frostflower→Legendary Skin→Legendary Hunter의 다섯 단계다."
+          }
+        ]
+      },
+      {
+        "key": "winter-pool",
+        "subject": "cal12",
+        "aspect": "보상 풀 조건",
+        "value": "Blood Bond 상점 항목·Mythic 및 Dark Tribute 전용 제외",
+        "statement": "브리핑은 상점 구매 가능 항목 풀과 한정·전용 항목 제외를 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "무작위 보상은 Blood Bond로 인게임 상점에서 구매할 수 있는 항목을 대상으로 한다. 과거 한정 Mythic이나 Dark Tribute 전용 헌터 등은 보상 풀에 포함되지 않는다. 따라서 공동 목표 달성만으로 모든 한정 스킨을 얻는 것은 아니다."
+          }
+        ]
+      },
+      {
+        "key": "winter-claim",
+        "subject": "cal12",
+        "aspect": "보상 수령 조건",
+        "value": "완료 후 종료 전 로그인",
+        "statement": "브리핑은 단계 완료 뒤 이벤트 종료 전 로그인 조건을 기록한다. 종료일은 확인되지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "단계 완료 뒤 이벤트 종료 전 로그인해야 보상을 받는다. 종료일은 확인되지 않아 임의 기간을 만들지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "build-record",
+        "subject": "build",
+        "aspect": "브리핑의 빌드 기록",
+        "value": "12월 8일 04:11:06 UTC 갱신",
+        "statement": "브리핑에 기록된 빌드 갱신이다. 후속 핫픽스·점검 시각을 예고하는 증거로 쓰지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "SteamDB의 12월 8일 04:11:06 UTC 갱신과 Build 27119383은 2.10 배포와 맞물리지만 이후 작은 기록 변화가 곧 핫픽스나 점검을 뜻하지는 않는다."
+          }
+        ]
+      },
+      {
+        "key": "hotfix-unconfirmed",
+        "subject": "hotfix",
+        "aspect": "후속 배포 미확인",
+        "value": "버전·롤백·전면 재설치 근거 없음",
+        "statement": "브리핑은 임시 베타를 2.10.0.1 배포나 전면 롤백·모든 PC 재설치로 확대할 근거가 없다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "DLL 대응 임시 public beta는 공식 확인됐지만 2.10.0.1 배포·전면 롤백·모든 PC 재설치로 확대할 근거는 없다."
+          }
+        ]
+      },
+      {
+        "key": "chapters-unknown",
+        "subject": "cal9",
+        "aspect": "후속 Chapter 일정",
+        "value": "Chapter 2·3 날짜 미확인",
+        "statement": "브리핑은 Chapter 2·3 일정과 장기 참여율을 미확인으로 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Carrion's Call·55개 보상·Lawless Noon·Winter's Gift 시작은 확정. Chapter 2·3 날짜와 장기 참여율은 미확인이다."
+          }
+        ]
+      },
+      {
+        "key": "reap-stage5",
+        "subject": "cal14",
+        "aspect": "커뮤니티의 단계 완료 기록",
+        "value": "5억점·Legendary Skin 해금·12월 5일",
+        "statement": "브리핑이 인용한 위키 기록이며 별도 Crytek 완료 공지가 없어 미확인으로 유지한다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "커뮤니티 위키는 Reap Stage 5 5억점과 Legendary Skin 해금을 12월 5일로 기록한다. 별도 Crytek 완료 공지가 없어 tentative로만 추가했다."
+          }
+        ]
+      },
+      {
+        "key": "rach-summary",
+        "subject": "rach",
+        "aspect": "브리핑의 공개 영상 소개",
+        "value": "영상 목록·설명 요약",
+        "statement": "브리핑의 공개 영상 소개이다. 영상 전체를 직접 확인하거나 실제 구매 가능 상태를 검증한 것은 아니다. 근접 조정·루팅·신규 로비·CryID·반별 MMR·Battle Pass를 다룬다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "RachtaZ · 유튜브 최신/화제 동영상 — Carrion's Call & Update 2.10 Overview | Hunt: Showdown 1896 · 2026-12-08\n공개 영상 설명의 챕터는 근접 조정, Bomb Lance, LeMat, 헌터 루팅, 신규 이용자 로비, CryID와 반 별 MMR, Battle Pass를 순서대로 다룬다. 패치 직후 달라진 규칙을 한 영상에서 확인하려는 플레이어에게 유용하다. 밸런스 수치의 최종 기준은 공식 패치 노트다."
+          }
+        ]
+      },
+      {
+        "key": "toxic-summary",
+        "subject": "toxic",
+        "aspect": "브리핑의 공개 영상 소개",
+        "value": "영상 목록·설명 요약",
+        "statement": "브리핑의 공개 영상 소개이다. 영상 전체를 직접 확인하거나 실제 구매 가능 상태를 검증한 것은 아니다. Mourning Pearl 및 Marathon·New Army 두 변형·Poison Bomb 스킨의 출시 전 소개로 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Toxic Pancake · 유튜브 최신/화제 동영상 — *NEW* WIDOW themed DLC: MARATHON, hunter & more! (HUNT: Showdown DLC Preview) · 2026-12-03\nMourning Pearl과 Marathon, New Army 두 변형 및 Poison Bomb 스킨의 사전 소개 영상이다. 프로필 아바타와 프레임도 포함된다. 출시 전 공개 영상이므로 실제 인게임 전체 스킨 시연이나 구매 가능 여부와는 구분해야 한다."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "pearl-part",
+        "from": "pearl",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "브리핑이 DLC의 구성으로 Mourning Pearl을 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-e7faee1e2908590ac2712c0e",
+            "quote": "Pearl of the Bayou는 12월 9일 14:00 UTC, 23:00 KST 출시 예정이다. Mourning Pearl과 Marathon·New Army·Swift·Poison Bomb 스킨, 아바타·프레임으로 구성된다."
+          }
+        ]
+      }
+    ]
+  }
+}

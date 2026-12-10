@@ -1,0 +1,459 @@
+{
+  "jobId": "job-5c474f44fedcdfb73513ff2e",
+  "sourceHash": "7ec932de3d1e03d3e411e3f9c5206baa663fb5e3561c8c7e8c1835b9db28be0b",
+  "reviewedExtractionHash": "58cd1931c9e25c99219ffadd4f199589018815b6d8b93276d7547ff3b1ade906",
+  "review": {
+    "decisions": [
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Winter’s Gift 명칭과 Carrion's Call · 2026년 12월 공동 이벤트 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Lawless Noon 명칭과 Carrion's Call · Story Challenge 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "antonia",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Antonia Higuera: Bandito 명칭과 Lawless Noon 보상 · Antonia Higuera: Bandito 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "oliver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Oliver Whitman: Bandito 명칭과 Lawless Noon 보상 · Oliver Whitman: Bandito 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Partners In Crime 명칭과 Lawless Noon 보상 · Partners In Crime 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Widower 명칭과 Lawless Noon 보상 · Widower 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bandito 명칭과 Lawless Noon 보상 · Bandito 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Heavy Knife 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Lancaster Cleaver 명칭과 Cleaver 변형 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Knife 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "bomb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bomb Lance 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 LeMat Pistol 명칭과 Pistol 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Nitro Express 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mosin-Nagant M1891 Avtomat 명칭과 weapon 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Stalker Beetle 명칭과 topic 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Looting 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Shadow Leap 명칭과 trait 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Catalyst 명칭과 trait 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hunter Voices 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "fragment",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Map Fragment 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭과 system 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Pearl of the Bayou 명칭과 DLC 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭과 Legendary Hunter 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Keystone 명칭과 Marathon Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose 명칭과 New Army Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose: Swift 명칭과 New Army Swift Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Noxious Emerald 명칭과 Poison Bomb Skin 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "dll",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 DLL 명칭과 Steam 차단 DLL 대응 · 2.10 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hunter bot 명칭과 신규 플레이어 미션 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "hive",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hive 명칭과 monster 문맥을 대조했다. 종류·변형·회차를 구별하며 신규 현재 상태나 날짜를 부여하지 않는다."
+      },
+      {
+        "key": "a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "12월 15일 2026년 예정 시작을 직접 명시하며 실제 개시나 종료일로 확대하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "5단계 보상·추첨 제외·종료 전 로그인 조건이 각각 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "무료·영구·2.10 시작부터라는 안내에 한정되어 현재 상태를 새로 확정하지 않는다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife 강공격 25→20 및 4→5회가 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver 변형에 동일 조정이 직접 명시된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife 수치 20→13·52→59만 채택하고 모순되는 횟수 문구를 확정하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance 피해·소모·산포 전후 수치가 직접 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 탄종별 수치이며 Carbine 변형과 혼동하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro의 거리·부위·몬스터 조건과 가격이 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Avtomat 가격 1250→850이 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stalker Beetle 피해 50→35가 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "도구·소모품 이전과 탄약 예외가 명시되며 기본 수색 조건을 보존했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "두 특성 동시 장착과 세 몬스터 대상 시너지가 명시되어 있다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "4종 추가·6종 총합 및 설정 선택이 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "팀 단위 위치 공개·팀별 사용 및 출현 장소가 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "알파 친구 목록 기능이며 크로스플레이 호환 변경을 주장하지 않는다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "dlcReleased",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "available now 공지에 귀속된 과거 출시 설명이며 메타데이터 날짜를 적용하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "dllfix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "will be releasing 문구를 예정으로 유지하며 실제 해결 완료와 구별했다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "bots-ranks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodline Rank 구간과 혼합 로비의 상대 팀 및 대체 조건이 명시된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "bots-team",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "팀원 Rank·MMR 조건을 그대로 보존하며 익명 표기를 봇 판별 증거로 삼지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "hive-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hive 화염 사망 애니메이션 추가 문장이 일치한다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "cryid-recent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "최근 30명·새 만남 교체·시간 만료 없음이 직접 명시된다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "dll-beta",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "임시 current 베타·재다운로드·진행도 공유의 당시 안내이며 현재 권고로 확대하지 않았다. 원문 대조 AI 검토이다."
+      },
+      {
+        "key": "r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "r15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "두 Trait의 동시 장착 시너지를 직접 설명하므로 단순 동시 언급 관계가 아니다."
+      },
+      {
+        "key": "dlc-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "dlc-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "dlc-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "dlc-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      },
+      {
+        "key": "dlc-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "명시적 보상·구성품 목록과 방향을 대조했다. 동명 장식·Hunter 및 무기 변형을 구별한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

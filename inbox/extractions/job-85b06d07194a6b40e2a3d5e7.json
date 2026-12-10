@@ -1,0 +1,637 @@
+{
+  "jobId": "job-85b06d07194a6b40e2a3d5e7",
+  "sourceHash": "4b0ec57442610089630b2e3731520598dff3a79fd1af256a0412828a7573171f",
+  "extraction": {
+    "entities": [
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "scope": "Legendary Hunter",
+        "group": "world",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "scope": "Marathon Skin",
+        "group": "equipment",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "scope": "New Army Skin",
+        "group": "equipment",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "scope": "New Army Swift Skin",
+        "group": "equipment",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "scope": "Poison Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Avatar",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Frame",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "dll",
+        "label": "DLL",
+        "kind": "topic",
+        "scope": "Steam 차단 DLL 대응 · 2.10",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update."
+          }
+        ]
+      },
+      {
+        "key": "event",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "scope": "hunt-carrions-call-start · 2026년 회차",
+        "group": "events",
+        "entityId": "entity-22a94548b64c68d888c7a8c2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "2.10 Carrion's Call is available now!\n12 月 8 日\nCarrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,\n"
+          }
+        ]
+      },
+      {
+        "key": "vulture",
+        "label": "The Vulture",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-8acca70c4799f31e5c4abdd3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,"
+          }
+        ]
+      },
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,"
+          }
+        ]
+      },
+      {
+        "key": "solo",
+        "label": "The Casual Solo",
+        "kind": "topic",
+        "scope": "Steam 가이드 · CHOO CHOO",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The Casual Solo\nStrategies for having a relaxed game as a solo player in Hunt: Showdown."
+          }
+        ]
+      },
+      {
+        "key": "trials",
+        "label": "Испытания Луизианы",
+        "kind": "topic",
+        "scope": "Steam 가이드 · Nuclominus",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Испытания Луизианы\nВсем добра. В этом руководстве я хочу показать и посоветовать способы прохождения существующих и будущих испытаний болот Стилуотер и дельты Лоусон."
+          }
+        ]
+      },
+      {
+        "key": "ledger",
+        "label": "Bayou Ledger",
+        "kind": "system",
+        "scope": "",
+        "group": "sources",
+        "entityId": "entity-b8f2be1ab0a439a4125afc85",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The Bayou Ledger - трекер статистики для Hunt: Showdown 1896\nТрекер статистики для Hunt: Showdown 1896: https://bayouledger.com"
+          }
+        ]
+      },
+      {
+        "key": "replay",
+        "label": "HuntReplay Studio",
+        "kind": "system",
+        "scope": "공개 가이드가 연결한 Mlovo/HuntOpenHighlights",
+        "group": "sources",
+        "entityId": "entity-3375d90a49b6402eaf997411",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "HuntReplay Studio - NVIDIA Highlights alternative for other GPUs\nA free open-source recorder that automatically saves clips of your kills and downs on any graphics card: https://github.com/Mlovo/HuntOpenHighlights"
+          }
+        ]
+      },
+      {
+        "key": "crash",
+        "label": "Crash to desktop",
+        "kind": "topic",
+        "scope": "Steam 공개 토론 · Herr Schlong",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Crash to desktop\nIn the middle of a shootout multiple times"
+          }
+        ]
+      },
+      {
+        "key": "match",
+        "label": "match mmr 2 stars, got duos with 4 stars, solo with 5 stars",
+        "kind": "topic",
+        "scope": "Steam 공개 토론 · PixiDust",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "match mmr 2 stars, got duos with 4 stars, solo with 5 stars\ndear devs, its been 5 years, you still didnt fixed it\ni guess you just dont care about your player base, there is no other explnation"
+          }
+        ]
+      },
+      {
+        "key": "eac",
+        "label": "Easy Anti Cheat wont work !",
+        "kind": "topic",
+        "scope": "Steam 공개 토론 · Gyurkill",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Easy Anti Cheat wont work !\nSome times i got error pop up if start the game."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "dlc-release",
+        "subject": "dlc",
+        "aspect": "출시 공지",
+        "value": "출시된 DLC로 소개",
+        "statement": "Steam 커뮤니티 공지 저장본은 Pearl of the Bayou가 출시되었다고 안내한다. 현재 구매 가능 상태를 재확인한 것은 아니며 메타데이터의 9월 날짜를 출시일로 사용하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "dll-fix",
+        "subject": "dll",
+        "aspect": "후속 수정 예고",
+        "value": "9.1MB 빌드 배포 예정",
+        "statement": "공지의 will be releasing 표현에 따라 수정 빌드 배포 예정으로 기록한다. 문제 해결 완료를 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update."
+          }
+        ]
+      },
+      {
+        "key": "dll-beta",
+        "subject": "dll",
+        "aspect": "임시 대응 안내",
+        "value": "current 공개 베타·재다운로드·진행도 공유",
+        "statement": "당시 공지는 임시 공개 베타 current를 마련했고 재다운로드가 필요하며 라이브와 진행도를 공유한다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "For the Hunters playing on PC who have been experiencing issues due to DLLs being blocked:\nWe have set up a temporary build on Steam so you can continue to play Carrion's Call while we investigate further.\nTo access it:\n- On Steam, right click on Hunt: Showdown 1896, then Properties, then Game Versions & Betas\n- Select the public beta named current\nBe aware that this will require you to download the game again. Plan accordingly.\nYour progress on the live version carries over into the public beta and vice versa.\n"
+          }
+        ]
+      },
+      {
+        "key": "event-live",
+        "subject": "event",
+        "aspect": "출시 공지",
+        "value": "이벤트 개시 안내",
+        "statement": "Steam 공지 저장본이 Carrion’s Call을 live로 소개한다. 현재 진행 여부나 종료일은 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,"
+          }
+        ]
+      },
+      {
+        "key": "vulture-story",
+        "subject": "vulture",
+        "aspect": "공지의 이야기 소개",
+        "value": "빼앗긴 것을 되찾으려는 인물",
+        "statement": "공지에서 The Vulture의 동기를 빼앗긴 것을 되찾는 것으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,"
+          }
+        ]
+      },
+      {
+        "key": "solo-description",
+        "subject": "solo",
+        "aspect": "가이드 소개",
+        "value": "공개 가이드에 소개됨",
+        "statement": "솔로 플레이를 편안하게 즐기기 위한 전략을 소개하는 공개 가이드 목록이다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The Casual Solo\nStrategies for having a relaxed game as a solo player in Hunt: Showdown."
+          }
+        ]
+      },
+      {
+        "key": "trials-description",
+        "subject": "trials",
+        "aspect": "가이드 소개",
+        "value": "공개 가이드에 소개됨",
+        "statement": "Stillwater Bayou와 Lawson Delta의 기존·향후 Trials 통과 방법을 소개한다고 설명한다. 개별 공략의 정확성은 확인하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Испытания Луизианы\nВсем добра. В этом руководстве я хочу показать и посоветовать способы прохождения существующих и будущих испытаний болот Стилуотер и дельты Лоусон."
+          }
+        ]
+      },
+      {
+        "key": "ledger-description",
+        "subject": "ledger",
+        "aspect": "도구 소개",
+        "value": "공개 가이드에 소개됨",
+        "statement": "공개 가이드 목록은 Bayou Ledger를 Hunt 통계 추적기로 소개하고 bayouledger.com을 연결한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The Bayou Ledger - трекер статистики для Hunt: Showdown 1896\nТрекер статистики для Hunt: Showdown 1896: https://bayouledger.com"
+          }
+        ]
+      },
+      {
+        "key": "replay-description",
+        "subject": "replay",
+        "aspect": "도구 소개",
+        "value": "공개 가이드에 소개됨",
+        "statement": "공개 가이드는 무료 오픈소스 킬·다운 자동 녹화 도구 및 다른 GPU용 NVIDIA Highlights 대안으로 소개한다. 호환성을 독립 검증한 것은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "HuntReplay Studio - NVIDIA Highlights alternative for other GPUs\nA free open-source recorder that automatically saves clips of your kills and downs on any graphics card: https://github.com/Mlovo/HuntOpenHighlights"
+          }
+        ]
+      },
+      {
+        "key": "crash-report",
+        "subject": "crash",
+        "aspect": "이용자 문제 보고",
+        "value": "미확인 보고",
+        "statement": "게시자는 교전 중 여러 차례 데스크톱으로 튕겼다고 보고한다. 발생 범위·원인은 미확인이다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Crash to desktop\nIn the middle of a shootout multiple times"
+          }
+        ]
+      },
+      {
+        "key": "match-report",
+        "subject": "match",
+        "aspect": "이용자 문제 보고",
+        "value": "미확인 보고",
+        "statement": "게시자는 매치 MMR 2성에서 4성 듀오·5성 솔로를 만났다고 불만을 제기한다. 실제 매칭 기록·원인 확인은 아니다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "match mmr 2 stars, got duos with 4 stars, solo with 5 stars\ndear devs, its been 5 years, you still didnt fixed it\ni guess you just dont care about your player base, there is no other explnation"
+          }
+        ]
+      },
+      {
+        "key": "eac-report",
+        "subject": "eac",
+        "aspect": "이용자 문제 보고",
+        "value": "미확인 보고",
+        "statement": "게시자는 게임 시작 때 간헐적인 오류 팝업을 보고하며 Easy Anti Cheat 작동 여부를 의심한다. 안티치트 미작동을 입증하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "Easy Anti Cheat wont work !\nSome times i got error pop up if start the game."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "includes-pearl",
+        "from": "pearl",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-keystone",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-rose",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-swift",
+        "from": "swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-emerald",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-avatar",
+        "from": "avatar",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "includes-frame",
+        "from": "frame",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "공지의 DLC 구성품 목록에 명시된다. Hunter·Avatar·Frame과 두 New Army 변형을 구별한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-2bf9afd86171fa414a883ca7",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      }
+    ]
+  }
+}
