@@ -1,0 +1,137 @@
+{
+  "jobId": "job-2c1eb9b7abac9c860f6c60b6",
+  "sourceHash": "35227a12e92aeefcd1bbf397d4f239e09e96a98b0310446070182e9d5951bb03",
+  "reviewedExtractionHash": "a68aebddae7557e564a06b505dda9a5710398811f1f76a5e5f9a6055465a8855",
+  "review": {
+    "decisions": [
+      {
+        "key": "unlock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "최종 단계 달성에 따른 해금이라는 기사 설명과 일치하며 정확한 해금일을 추정하지 않는다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "event-start",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기사에 September 8, 2026이 직접 적혀 있으며 해당 매체 귀속 주장으로만 보존한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "challenge-stage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Make Them Bleed에 관한 '세 번째이자 최종 단계 달성' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "boss-type",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin에 관한 'Boss Target' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "phase1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin에 관한 '중장갑 · 느린 이동 · 강한 근접 피해' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "phase2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin에 관한 '속도 증가 · 순간이동 · 장갑 형태로 복귀하지 않음' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "siphon-loot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Siphon에 관한 '적 Hunter 수색 시 Scarce Trait 탈취' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "banish",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin에 관한 '주변 몬스터 공격성 증가' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "warren-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Corruption으로 인한 상실, Lynch의 혈청 제안과 의존 서사를 원문 범위에서 설명한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "identity-unconfirmed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 명시적 확인 전 신중히 다뤄야 한다는 한계를 유지하고 두 인물의 동일성을 확정하지 않는다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Testament의 종류와 2026 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "challenge",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Make Them Bleed의 종류와 2026 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "siphon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Siphon의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "warren",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Warren Russett의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lynch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lynch의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "wells",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Blood Wells의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "reward-siphon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기사에서 Bloodskin 처치 보상으로 Siphon Burn Trait를 직접 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

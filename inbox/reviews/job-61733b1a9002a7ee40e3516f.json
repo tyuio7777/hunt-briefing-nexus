@@ -1,0 +1,543 @@
+{
+  "jobId": "job-61733b1a9002a7ee40e3516f",
+  "sourceHash": "91a8dbdc835ae805c544dc59eba36cade15be7cba1de6f2e540369fde3a9dd95",
+  "reviewedExtractionHash": "1092c278fee07b74b5340c448f756daa808679a75da26f2b74c67707ca5a37e3",
+  "review": {
+    "decisions": [
+      {
+        "key": "t0-a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "December 15th, 2026을 시작 예정으로 명시하며 실제 개최로 바꾸지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift에 관한 '5단계 · Blood Bond 상점 풀 · 종료 전 로그인' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon에 관한 '영구 · 무료 · 3 Chapters · 5 rewards' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife에 관한 'stamina 25 → 20' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver에 관한 'stamina 25 → 20' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife 소모·피해 수치가 일치하고 모순된 공격 횟수 문구는 확정하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance에 관한 'light damage 180 → 225; heavy 360 → 450; stamina 50 → 25; spread 37.5 → 25' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol 탄종별 수치이며 Carbine 변형으로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express에 관한 '가격 1015 → 715 Hunt Dollars' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mosin-Nagant M1891 Avtomat에 관한 '1250 → 850 Hunt Dollars' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stalker Beetle에 관한 '50 → 35' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Looting에 관한 '도구 1회분 + 소모품 1개 이전' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Shadow Leap에 관한 'Meatheads · Brutes · Ursa Mortises' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Voices에 관한 '4종 추가 · 총 6종' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragment에 관한 '팀 전체 숨은 위치 1곳 공개' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-a16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 'Friends List Alpha' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlcReleased",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "출시 소개 본문과 일치하며 9월 수집 메타데이터를 출시일로 사용하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dllfix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "will be releasing의 배포 예고를 유지하고 수정 완료로 단정하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-bots-ranks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Rank 15, 16–50 및 두 번째 플레이어 팀 미확보 시 봇 대체 조건이 원문과 일치한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-bots-team",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Rank 50 초과 동료와 MMR 2성 이하·Rank 15 이하 팀 조건을 구별한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-hive-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hive에 관한 '화염 사망 애니메이션' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-cryid-recent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 '최근 30명 · 시간 기반 만료 없음' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dll-beta",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "임시 베타의 재다운로드와 진행도 공유에 대한 당시 안내를 보존한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new8-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Military Supply에 관한 'Scarce Ammo 교환 상자 2개 보장' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new9-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Destiny’s Dial에 관한 'Hunt Dollar 보상이 일반 금전등록기와 같도록 조정' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 'PC·콘솔 크로스플레이를 도입하지 않으며 기존 호환성·팀 규모 제한 유지' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-med-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Medical Supply에 관한 '지도별 가능한 출현 위치 1곳 추가' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-clock-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Clockmaker’s Supply에 관한 '지도별 가능한 출현 위치 2곳 추가' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-fire-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Firefighter Supply에 관한 '지도별 위치 1곳 추가 · Inferno 한정' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift의 종류와 Carrion's Call · 2026년 12월 공동 이벤트 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 종류와 Carrion's Call · Story Challenge 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-antonia",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Antonia Higuera: Bandito의 종류와 Lawless Noon 보상 · Antonia Higuera: Bandito 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-oliver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Oliver Whitman: Bandito의 종류와 Lawless Noon 보상 · Oliver Whitman: Bandito 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Partners In Crime의 종류와 Lawless Noon 보상 · Partners In Crime 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Widower의 종류와 Lawless Noon 보상 · Widower 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bandito의 종류와 Lawless Noon 보상 · Bandito 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver의 종류와 Cleaver 변형 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-bomb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 종류와 Pistol 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mosin-Nagant M1891 Avtomat의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stalker Beetle의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Looting의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-leap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Shadow Leap의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Catalyst의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Voices의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-fragment",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragment의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou의 종류와 DLC 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 종류와 Legendary Hunter 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Keystone의 종류와 Marathon Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose의 종류와 New Army Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose: Swift의 종류와 New Army Swift Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Noxious Emerald의 종류와 Poison Bomb Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dll",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLL의 종류와 Steam 차단 DLL 대응 · 2.10 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 종류와 신규 플레이어 미션 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-hive",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hive의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Military Supply의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Destiny’s Dial의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-med",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Medical Supply의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-clock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Clockmaker’s Supply의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supply-fire",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Firefighter Supply의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 명시적 보상 목록이 두 대상을 연결한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 명시적 보상 목록이 두 대상을 연결한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 명시적 보상 목록이 두 대상을 연결한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 명시적 보상 목록이 두 대상을 연결한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 명시적 보상 목록이 두 대상을 연결한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-r15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "두 Trait 동시 장착 시너지를 명시하여 단순 동시 언급이 아니다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc-pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLC 구성품 목록이 포함 관계를 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLC 구성품 목록이 포함 관계를 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLC 구성품 목록이 포함 관계를 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLC 구성품 목록이 포함 관계를 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t0-dlc-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLC 구성품 목록이 포함 관계를 명시한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

@@ -1,0 +1,214 @@
+{
+  "jobId": "job-5b12632c1bd6a0babcbfb23b",
+  "sourceHash": "91a8dbdc835ae805c544dc59eba36cade15be7cba1de6f2e540369fde3a9dd95",
+  "reviewedExtractionHash": "87a94bb4ea7d1d92567af670850883557ebf2418e3d7407597e4d5e0590a02cc",
+  "review": {
+    "decisions": [
+      {
+        "key": "t2-a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 '친구 패널 닫기 시 로그아웃·중복 친구 가능' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 '플랫폼 친구의 초대 가능' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Hanged Man에 관한 '두 번째 사용 시 검은 화면으로 적 관전 불가 가능' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Devil에 관한 '특정 무기에서 sway·spread 감소 미작동' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster에 관한 '고속탄이 기본 탄약과 같은 풀 공유' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Demon’s Bane에 관한 '손의 푸른 불꽃이 Death Screen에서 누락되고 일부 상호작용에서 불일치' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Among Crimson Shadows에 관한 '2026-12-08부터 구매 불가' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Crow's Calling에 관한 '2026-12-08부터 구매 불가' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sea Wolf에 관한 '이름이 현지화 자리표시자로 표시되는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new6-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "An Acquired Taste에 관한 '일부 현지화 버전에서 Introduction 제목이 영어로 표시됨' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new7-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Kill Crows, Ducks, or Horses에 관한 '공유 챌린지 진행 오류' 설명이 원문 의미·수치와 일치한다. 미해결 항목로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "traitor-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Traitorous Moon에 관한 'Blood Wells 상호작용의 Chapter III 집계 누락 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "backend-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "nearly complete를 거의 완료로 옮겼고 실제 완료일을 추가하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "carrion-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "December 8th 시작 예고를 보존하며 인용에 없는 연도나 종료일을 넣지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "chronicle-cn-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "중국어 본문의 도전 완료·이야기·보상·새 헌터 버전 안내와 일치하며 번역 명칭을 병합하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Hanged Man의 종류와 Tarot Card 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Devil의 종류와 Tarot Card 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster의 종류와 기본형 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-bane",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Demon’s Bane의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Among Crimson Shadows의 종류와 Starter Pack 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t2-crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Crow's Calling의 종류와 Starter Pack 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sea Wolf의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "An Acquired Taste의 종류와 Story Challenge 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Kill Crows, Ducks, or Horses의 종류와 Shared Challenge 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "traitor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Traitorous Moon의 종류와 Chapter III Challenge · 2.10 수정 기록 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "backend",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ongoing emergency backend maintenance의 종류와 Steam 공지 목록 · Nov 20 표기 · 연도 미상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "carrion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call의 종류와 12월 8일 시작 예고 회차 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "chronicle-cn",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "如鸦刻痕의 종류와 Steam 11月6日 공지 · 传承纪事 · 연도 미상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

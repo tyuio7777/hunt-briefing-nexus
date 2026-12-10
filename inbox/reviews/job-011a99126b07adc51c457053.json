@@ -1,0 +1,298 @@
+{
+  "jobId": "job-011a99126b07adc51c457053",
+  "sourceHash": "91a8dbdc835ae805c544dc59eba36cade15be7cba1de6f2e540369fde3a9dd95",
+  "reviewedExtractionHash": "770b5099c6f73a2b410c537f89f933d35d6cbc6f237b16f4c1f59fccb666181a",
+  "review": {
+    "decisions": [
+      {
+        "key": "t1-a1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 'Appear Offline · 검색 숨김 · 차단' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 '셀프 ID 변경·계정 관리 미제공' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "반별 표시와 인구 백분위 예시를 실제 MMR 변경과 구별한다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Drilling에 관한 '점프 사격 정확도 100% 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Carbine Marksman에 관한 '고속탄에 FMJ 속성이 적용되는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance에 관한 'Choke Cloud가 발사체를 즉시 폭발시키는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Krag Silencer에 관한 '아음속탄 장착 시 Blast Sense 감지 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Tarot Cards에 관한 '특정 행동 뒤 효과 없이 소비되는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "First Aid Kits에 관한 '깊은 물의 팀원 치유 불가 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweavers에 관한 '고체 장애물을 통과하는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Meatheads에 관한 'Soul Survivor에서 사망 시 Trait 미드롭 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin에 관한 '죽은 촉수 공격이 챌린지 진행으로 집계되는 exploit 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-a13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Archaeologist에 관한 '반지 텍스처 시각 문제 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sea Wolf에 관한 '이름이 현지화 자리표시자로 표시되는 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new1-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fidget Blade에 관한 '일부 Throwing Knives 스킨에서 장비 애니메이션 미작동 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new2-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Necrosis에 관한 '곤충이 유리를 뚫고 보이는 시각 문제 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new3-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bone Broth에 관한 '곤충이 유리를 뚫고 보이는 시각 문제 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new4-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Submission에 관한 '부착 Charm의 겹침 문제 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new5-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 inspect audio를 오디오로 보존하여 사람의 음성으로 한정하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID에 관한 'PC·콘솔 크로스플레이를 도입하지 않으며 기존 호환성·팀 규모 제한 유지' 설명이 원문 의미·수치와 일치한다. 당시 안내로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "stone-claim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "O'Donovan Stone에 관한 '특정 위치의 화염 피해 회피 버그 수정' 설명이 원문 의미·수치와 일치한다. 수정 기록로 한정해 현재 상태로 확대하지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "MMR의 종류와 별 표시 · Update 2.10 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Drilling의 종류와 기본형 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Carbine Marksman의 종류와 Marksman 변형 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Krag Silencer의 종류와 Silencer 변형 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Tarot Cards의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "First Aid Kits의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweavers의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Meatheads의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "t1-fix9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Archaeologist의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new0",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sea Wolf의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fidget Blade의 종류와 Throwing Knives Equipment Animation 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Necrosis의 종류와 Hive Bomb Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bone Broth의 종류와 Hive Bomb Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Submission의 종류와 Railroad Hammer Skin 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Desperado's Dance의 종류와 Equipment Animation 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "new10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "stone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "O'Donovan Stone의 종류와 명명 대상 범위가 원문과 일치하며 다른 변형·회차나 동명이인을 합치지 않았다. AI의 원문 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
