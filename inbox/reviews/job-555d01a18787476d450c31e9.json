@@ -1,0 +1,564 @@
+{
+  "jobId": "job-555d01a18787476d450c31e9",
+  "sourceHash": "eb83d3feed1227f9de678dbd53376e2a186f9b5181733ccde605276ae922e61e",
+  "reviewedExtractionHash": "f3405c33ac42b560de06b8b48a5cf882ed8c1f8f7c9ec396592fa1fe52d247cd",
+  "review": {
+    "decisions": [
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Update 2.10 명칭을 update, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Hanged Man 명칭을 topic, Tarot Card 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Devil 명칭을 topic, Tarot Card 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "traitor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Traitorous Moon 명칭을 event, Chapter III Challenge · 2.10 수정 기록 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "among",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Among Crimson Shadows 명칭을 topic, Starter Pack 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crow-pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Crow's Calling 명칭을 topic, Starter Pack 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "maintenance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Server Downtime Announcement 명칭을 topic, Steam Dec 7 공지 · 2.10 배포 · 연도 미상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "carrion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Carrion's Call 명칭을 event, 12월 8일 시작 예고 회차 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 As the Crow Carves 명칭을 event, Steam Nov 6 공지 · Legacy Chronicle · 연도 미상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "surgeon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Plague Surgeon 명칭을 character, Legendary Hunter rendition 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "labor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 A Fresh Contract: Nominate Hunt for Labor of Love 명칭을 topic, Steam 2026 회고·후보 추천 공지 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "backend",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Ongoing emergency backend maintenance 명칭을 topic, Steam Nov 20 공지 · 연도 미상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-soul-stats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Soul Survivor 통계 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-knives-outline",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Throwing Knives 외곽선 정렬 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-legend",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '범례의 Rending·Poison·Fire 제목 누락을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-sea-wolf",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Sea Wolf Hunter 이름이 현지화 자리표시자로 표시되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-traitor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Blood Wells 상호작용이 The Traitorous Moon Chapter III 챌린지에 집계되지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-dark-sight",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Sealed Bounty Token과 Destiny's Dial에 Dark Sight 강조가 없던 시각 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bloodmoon-hdr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Blood Moon에서 기본HDR이 기본SDR보다 과도하게 밝아질 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bloodmoon-water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Intense Blood Moon 단계의 물 반사가 지나치게 밝아지는 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-stronghold",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Stronghold의 낮은 화염 품질과 불 제거 후 빛·피해·음향이 남던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-tutorial-clue",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '목표가 나타나기 전에 첫 단서를 조사하면 튜토리얼 진행이 막히던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-tutorial-area",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '두 번째 단서 부근 건초더미를 이용해 플레이 구역을 벗어날 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bot-corpses",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '죽인 직후 봇 시체가 사라지던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-dog-cage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '개 우리에 개가 너무 많고 플레이어에게 피해를 주지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-eac-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '신규 이용자의 Easy Anti-Cheat 로그인 중 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-backend-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '실행 시 백엔드 연결 과정의 잠재적 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-ps-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'PlayStation UI 인터페이스 호출 관련 잠재적 런타임 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-memory-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '메모리 손상 관련 잠재적 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-minimize-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '게임 창을 최소화할 때 생길 수 있는 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-gpu-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '일부GPU에서 실행/지도 로딩 중 생길 수 있는 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-range-render",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Action Menu로 사격장에 들어갈 때 생길 수 있는 렌더링 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-blur-sky",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '모션 블러로 특히 나뭇가지 주변 하늘이 깜박이는 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-contrast",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 수정 기록' 후보를 원문과 대조했으며 '화면 대비가 잘못 높아지는 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-healing",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '치유 아이템을4개 넘게 장착한 채 미션을 시작할 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-intro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '일부 번역판에서 An Acquired Taste의 Introduction이 영어로 표시되는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-beetle-image",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '로딩 화면에 예전 빨간 Stalker Beetle 이미지가 남은 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-cryid-signout",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'CryID 소셜 패널을 닫을 때 로그아웃·중복 친구가 발생하는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-xbox-freeze",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Xbox의 CryID 로비에서 계약을 빠르게 바꾸면 무기한 멈출 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-bot-sound",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '사격장 봇 상호작용 음향이 두 번 재생될 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-japanese-hunters",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '일본어판 Hire Hunters에서 이름이 잘리는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-japanese-challenges",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '일본어판 Career의 Story/Weekly Challenge 글자가 잘리는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-backend-first",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '극히 드물게 첫 시도에서 백엔드 연결에 실패하는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-ms-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Microsoft Store판 초대 수신이 Friends List 대신 Xbox App에만 보이는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-ms-names",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Microsoft Store판 친구 검색에서 이름이 빈 항목으로 표시될 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-blocked-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '플랫폼 친구 관계가 남아 있으면 차단된 플레이어도 초대를 보낼 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-crycloud",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '복원된 팀이 다음 연속 미션을 찾은 후 극히 낮은 확률로 CryCloud 오류를 보는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-simultaneous-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '서로 초대한 두 플레이어가 동시에 수락하면 초대 송수신이 막힐 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-no-hunter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Hunter 미장착 시 자신의 친구 목록 옵션에 접근할 수 없는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-random-search",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '동료 검색 중 초대를 수락해도 검색이 취소되지 않는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-world-stuck",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Nicholls Prison·Stanley Coal Company의 환경물 사이와 기차 아래 등에 끼이는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-world-clip",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '일부 환경물과 벽을 관통하는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-arsenal-cover",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Wolfshead Arsenal 엄폐물이 의도보다 가까운 거리에서 사라지는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-event-assets",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '이벤트 위치에서 일부 건물·환경물이 누락되는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-hellborn-fire",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Blood Moon에서 Hellborn 화염 효과가 정적으로 보일 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'The Hanged Man 카드를 두 번째 사용하면 검은 화면으로 적 관전이 막힐 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'The Devil 카드가 일부 무기 흔들림·산포를 올바르게 줄이지 않는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-lancaster-hv",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Lancaster 고속탄이 기본탄과 같은 탄약 풀을 공유하는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-demon-bane",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Demon’s Bane 손의 푸른 불이 사망 화면에서 누락되고 일부 상호작용에 일관되지 않은 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-reconnect",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '미션 재연결 뒤 클라이언트가 잠시 응답하지 않는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-loadout-save",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Saved Loadout 이름 변경 시 Save and Close가 변경을 취소/버릴 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-xbox-chat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Xbox App판의 Text Chat 패널이 작동하지 않는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-damage-history",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '적에게 피해만 줬는데 Damage History가 Enemy Killed로 잘못 표시하는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-tooltips",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'PC Pause Menu에서 동료 장비 툴팁이 누락될 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-countdowns",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '서로 다른 종료 시점의 상점 프로모션이 News에 동일 카운트다운으로 보이는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-shared-challenge",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 'Kill Crows, Ducks, or Horses 챌린지 공동 진행이 제대로 작동하지 않는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-xbox-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '특정 동작 뒤 Pause Menu로 로비에 돌아갈 때 Xbox가 충돌할 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "known-launch-crash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '2.10 공지 당시 미해결 문제' 후보를 원문과 대조했으며 '렌더링 관련 문제로 실행 중 충돌할 수 있는 문제'의 대상·조건을 지지한다. 미해결 목록의 당시 보고이며 현재 지속이나 해결을 단정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "among-removal",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Among Crimson Shadows의 '상점 판매 중단 공지' 후보를 원문과 대조했으며 '2026-12-08부터 구매 불가'의 대상·조건을 지지한다. 명시된 2026-12-08 날짜를 보존하고 임의 종료 시각을 추가하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crow-pack-removal",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Crow's Calling의 '상점 판매 중단 공지' 후보를 원문과 대조했으며 '2026-12-08부터 구매 불가'의 대상·조건을 지지한다. 명시된 2026-12-08 날짜를 보존하고 임의 종료 시각을 추가하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "maintenance-time",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Server Downtime Announcement의 '공지된 점검 시작' 후보를 원문과 대조했으며 'December 8 9am CET·예상4시간'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "carrion-announced",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's Call의 '예고된 개시' 후보를 원문과 대조했으며 'December 8th'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "crow-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "As the Crow Carves의 'Legacy Chronicle 소개' 후보를 원문과 대조했으며 'Plague Doctor와 Bloodskin의 탄생'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "surgeon-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Plague Surgeon의 '챌린지 보상 소개' 후보를 원문과 대조했으며 '새 rendition의 Legendary Hunter'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "labor-deadline",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "A Fresh Contract: Nominate Hunt for Labor of Love의 '후보 추천 마감 안내' 후보를 원문과 대조했으며 '30 Nov 10:00 PT / 19:00 CET'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "updates-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "A Fresh Contract: Nominate Hunt for Labor of Love의 '2026 업데이트 회고' 후보를 원문과 대조했으며 '2.7 Devil’s Trail·2.8 Road to Hell·2.9 Blood Testament'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "backend-cause",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ongoing emergency backend maintenance의 '공지 당시 장애 원인' 후보를 원문과 대조했으며 '데이터센터 제공업체의 예기치 않은 긴급 점검'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "backend-progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ongoing emergency backend maintenance의 '공지 당시 복구 전망' 후보를 원문과 대조했으며 '거의 완료·장기 문제 예상하지 않음'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

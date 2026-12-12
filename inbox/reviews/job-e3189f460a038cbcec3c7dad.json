@@ -1,0 +1,760 @@
+{
+  "jobId": "job-e3189f460a038cbcec3c7dad",
+  "sourceHash": "eb83d3feed1227f9de678dbd53376e2a186f9b5181733ccde605276ae922e61e",
+  "reviewedExtractionHash": "88a00ef8a4e5bc2102ea9deb5d52712ec2ad839639a178217a46ff8704f370f1",
+  "review": {
+    "decisions": [
+      {
+        "key": "update",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Update 2.10 명칭을 update, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "pearl",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Pearl of the Bayou 명칭을 topic, DLC 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-hunter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭을 character, Legendary Hunter 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Keystone 명칭을 topic, Marathon Skin 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose 명칭을 topic, New Army Skin 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Plantation Rose: Swift 명칭을 topic, New Army Swift Skin 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Noxious Emerald 명칭을 topic, Poison Bomb Skin 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭을 topic, Player Profile Avatar 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mourning Pearl 명칭을 topic, Player Profile Frame 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 DLL 명칭을 topic, Steam 차단 DLL 대응 · 2.10 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Winter’s Gift 명칭을 event, Carrion's Call · 2026년 12월 공동 이벤트 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "frostflower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Frostflower 명칭을 topic, Player Profile Badge 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Lawless Noon 명칭을 event, Carrion's Call · Story Challenge 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "antonia-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Antonia Higuera: Bandito 명칭을 character, Lawless Noon 보상 · Antonia Higuera: Bandito 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "oliver-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Oliver Whitman: Bandito 명칭을 character, Lawless Noon 보상 · Oliver Whitman: Bandito 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Partners In Crime 명칭을 topic, Lawless Noon 보상 · Partners In Crime 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Widower 명칭을 topic, Lawless Noon 보상 · Widower 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bandito-title",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bandito 명칭을 topic, Lawless Noon 보상 · Bandito 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bayonet",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bayonet 명칭을 topic, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "riposte",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Riposte 명칭을 topic, 근접 부착물 계열 · 2.10 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Heavy Knife 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Lancaster Cleaver 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bomb Lance 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 LeMat Pistol 명칭을 weapon, Pistol 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Nitro Express 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Mosin-Nagant M1891 Avtomat 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Stalker Beetle 명칭을 topic, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Knife 명칭을 weapon, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Looting 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Packmule 명칭을 trait, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "shadow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Shadow Leap 명칭을 trait, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Catalyst 명칭을 trait, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hunter bot 명칭을 system, 신규 플레이어 미션 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Hunter Voices 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "map",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Map Fragment 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "pearl-available",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou의 '공지 당시 이용 가능' 후보를 원문과 대조했으며 '출시 공지'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-hunter-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 'DLC 구성품' 후보를 원문과 대조했으며 'Legendary Hunter'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Keystone의 'DLC 구성품' 후보를 원문과 대조했으며 'Marathon Skin'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose의 'DLC 구성품' 후보를 원문과 대조했으며 'New Army Skin'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-swift-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose: Swift의 'DLC 구성품' 후보를 원문과 대조했으며 'New Army Swift Skin'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Noxious Emerald의 'DLC 구성품' 후보를 원문과 대조했으며 'Poison Bomb Skin'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-avatar-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 'DLC 구성품' 후보를 원문과 대조했으며 'Player Profile Avatar'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-frame-content",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl의 'DLC 구성품' 후보를 원문과 대조했으며 'Player Profile Frame'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll-build",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "will be releasing이라는 미래 표현과9.1MB 용량을 대조했다. 임시 베타와 구별하며 배포 완료로 바꾸지 않아 지지한다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll-beta",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLL의 '이전 임시 대응 안내' 후보를 원문과 대조했으며 'Steam public beta current'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dll-progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "DLL의 '임시 빌드 주의사항' 후보를 원문과 대조했으며 '재다운로드·진행 공유'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "winter-start",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift의 '예정 시작일' 후보를 원문과 대조했으며 '2026-12-15'의 대상·조건을 지지한다. 명시된 2026-12-15 날짜를 보존하고 임의 종료 시각을 추가하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "winter-rewards",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift의 '보상 단계' 후보를 원문과 대조했으며 'Avatar·Charm·Frostflower·Legendary Skin·Legendary Hunter'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "winter-pool",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift의 '무작위 보상 풀 제한' 후보를 원문과 대조했으며 'Blood Bonds 상점 콘텐츠만'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "winter-login",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Winter’s Gift의 '보상 수령 조건' 후보를 원문과 대조했으며 '공동 단계 완료 후 종료 전 로그인'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lawless-free",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 '도입과 지속성' 후보를 원문과 대조했으며 '2.10 시작부터 영구 무료'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lawless-structure",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lawless Noon의 '구성' 후보를 원문과 대조했으며 '3개 Chapter·5개 보상'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "antonia-bandito-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Antonia Higuera: Bandito의 'Lawless Noon 보상' 후보를 원문과 대조했으며 'Antonia Higuera: Bandito (Hunter)'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "oliver-bandito-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Oliver Whitman: Bandito의 'Lawless Noon 보상' 후보를 원문과 대조했으며 'Oliver Whitman: Bandito (Hunter)'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "partners-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Partners In Crime의 'Lawless Noon 보상' 후보를 원문과 대조했으며 'Partners In Crime (Player Profile Avatar)'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "widower-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Widower의 'Lawless Noon 보상' 후보를 원문과 대조했으며 'Widower (Conversion)'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bandito-title-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bandito의 'Lawless Noon 보상' 후보를 원문과 대조했으며 'Bandito (Player Profile Title)'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bayonet-damage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayonet의 '2.10 강공격 피해 변경' 후보를 원문과 대조했으며 '168→238'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bayonet-targets",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayonet의 '2.10 타격 결과' 후보를 원문과 대조했으며 'Armored 가슴·Hunter 팔 1회·Meathead 8회'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "riposte-damage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Riposte의 '2.10 강공격 피해 변경' 후보를 원문과 대조했으며 '168→238'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "riposte-targets",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Riposte의 '2.10 타격 결과' 후보를 원문과 대조했으며 'Armored 가슴·Hunter 팔 1회·Meathead 8회'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "heavy-stamina",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Heavy Knife의 '2.10 강공격 스태미나 변경' 후보를 원문과 대조했으며 '25→20·가득 찼을 때5회'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cleaver-stamina",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Lancaster Cleaver의 '2.10 강공격 스태미나 변경' 후보를 원문과 대조했으며 '25→20·가득 찼을 때5회'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "knife-light",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Knife 소모20→13·피해52→59·Grunt 머리1회가 일치한다. 같은 단락의5회/8회 모순 문구를 확정하지 않았고 Mako Claw나 Striker에 일반화하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-light",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 '2.10 약공격 피해' 후보를 원문과 대조했으며 '180→225'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 '2.10 강공격 피해' 후보를 원문과 대조했으며 '360→450'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-stamina",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 '2.10 강공격 스태미나' 후보를 원문과 대조했으며 '50→25'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-spread",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance의 '2.10 산포' 후보를 원문과 대조했으며 '37.5→25'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-base",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 '2.10 탄약 변경' 후보를 원문과 대조했으며 '피해97→87·탄속375→345'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-fmj",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 '2.10 탄약 변경' 후보를 원문과 대조했으며 '피해97→87·탄속335→305'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-hv",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 '2.10 탄약 변경' 후보를 원문과 대조했으며 '피해92→81·탄속450→420'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-shotgun",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Pistol의 '2.10 탄약 변경' 후보를 원문과 대조했으며 '1/2→1/1; Slugs1/1→1/0'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro-arms",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 '2.10 변경' 후보를 원문과 대조했으며 '15m까지 팔 명중 처치'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro-dropoff",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 '2.10 변경' 후보를 원문과 대조했으며 '40m 이후 조정·가슴최소76·팔최소35'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro-monsters",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 '2.10 변경' 후보를 원문과 대조했으며 'Meathead 팔/몸통·Brute 몸통 즉사'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro-audio",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 '2.10 변경' 후보를 원문과 대조했으며 '발사당 이명 감소'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "nitro-price",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nitro Express의 '2.10 변경' 후보를 원문과 대조했으며 '1015→715 Hunt Dollars'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "avtomat-price",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mosin-Nagant M1891 Avtomat의 '2.10 가격 변경' 후보를 원문과 대조했으며 '1250→850 Hunt Dollars'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "beetle-damage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Stalker Beetle의 '2.10 피해 변경' 후보를 원문과 대조했으며 '50→35'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "loot-transfer",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Looting의 '2.10 루팅 대상과 이전' 후보를 원문과 대조했으며 '쓰러진 Hunter의 도구·소모품'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "loot-ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Looting의 '2.10 루팅 제외' 후보를 원문과 대조했으며 'Derringer·Flare Pistol 같은 도구 탄약 제외'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "loot-default",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Looting의 '2.10 기본 루팅 수량' 후보를 원문과 대조했으며 '가능하면 소모품1·도구1'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "pack-extra",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Packmule의 '2.10 추가 루팅' 후보를 원문과 대조했으며 '가능하면 도구 또는 소모품1 추가'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "shadow-catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Shadow Leap의 '2.10 특성 조합 효과' 후보를 원문과 대조했으며 'Catalyst와 함께 장착하면 대형 몬스터로 도약'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-ranks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 '2.10 입문 매치 구간' 후보를 원문과 대조했으며 'Rank15까지 봇·16~50 혼합'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-mixed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 '2.10 혼합 로비 구성' 후보를 원문과 대조했으며 '플레이어2팀과 봇팀'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-scaling",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 '2.10 봇팀 조정' 후보를 원문과 대조했으며 '랭크에 따른 수·규모·강도 증가'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-team",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 '2.10 팀 구성 예외' 후보를 원문과 대조했으며 'Rank50 초과 동료는 일반 미션'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-low",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot의 '2.10 낮은 MMR 팀 조건' 후보를 원문과 대조했으며 '2성 이하와 Rank15 이하 동료'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "voices-added",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Voices의 '2.10 음성 추가' 후보를 원문과 대조했으며 '남성2·여성2 추가·총6세트'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "voices-settings",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Voices의 '2.10 음성 배정과 설정' 후보를 원문과 대조했으며 'Hunter별 고정·기존 음성만 선택 가능'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "voices-mask",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter Voices의 '2.10 음성 효과' 후보를 원문과 대조했으며 '헬멧·완전 마스크의 미세 효과'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "map-reveal",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragment의 '2.10 신규 상호작용' 후보를 원문과 대조했으며 '팀 전체에 숨겨진 장소1개 공개'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "map-spawn",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Map Fragment의 '2.10 생성·사용 규칙' 후보를 원문과 대조했으며 'Scouting Map·Envelope 위치·팀당1회'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "supplies",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '보급 위치 변경' 후보를 원문과 대조했으며 '지도당 보급 위치 추가'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "scarce-ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 'Military Supply 구성' 후보를 원문과 대조했으며 'Scarce Ammo 교체 상자2개 보장'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "dial-cash",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 'Destiny’s Dial 보상 조정' 후보를 원문과 대조했으며 '일반 금전등록기와 동일'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "tarot-range",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '사격장 배치' 후보를 원문과 대조했으며 '일부 Tarot Cards 배치'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "hive-fire",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Update 2.10의 '몬스터 애니메이션' 후보를 원문과 대조했으며 'Hive 화염 사망 추가'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-alpha",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 도입 단계' 후보를 원문과 대조했으며 'Friends List Alpha'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-identity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '식별자 생성' 후보를 원문과 대조했으며 '플랫폼 이름·고유 숫자 자동 생성'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-edit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 'Alpha 변경 제한' 후보를 원문과 대조했으며 '직접 변경 불가·내부팀 지원 필요'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-friends",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '친구 관리' 후보를 원문과 대조했으며 '플랫폼 친구 표시·CryID 검색·별도 관계'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-recent",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문은 최근 player encounters 30건을 저장한다고 한다. 후보의 '최근 만난30명'은 중복 없는 인원 수로 읽힐 수 있으나 동일인 반복 만남의 처리 방식은 명시되지 않아 보류한다. 30건의 만남 기록으로 한정해야 한다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '초대 기능' 후보를 원문과 대조했으며 '동시 여러 초대·Lobby Codes 유지'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-compatibility",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '파티 구성 제한' 후보를 원문과 대조했으며 '기존 크로스플레이·플랫폼·개인정보 제한 적용'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

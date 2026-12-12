@@ -1,0 +1,445 @@
+{
+  "jobId": "job-0b5fe4f881ffc7f26a810ebe",
+  "sourceHash": "eb83d3feed1227f9de678dbd53376e2a186f9b5181733ccde605276ae922e61e",
+  "reviewedExtractionHash": "82d4c860bc6d906259d9d67bc4484d9b271842bf03f3b4674510561f1f0812a8",
+  "review": {
+    "decisions": [
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 CryID 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 MMR 명칭을 system, 별 표시 · Update 2.10 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fixes",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bug Fixes 명칭을 topic, Steam 2.10 패치 노트 · 수정 목록 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "drilling",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Drilling 명칭을 weapon, 기본형 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 LeMat Carbine Marksman 명칭을 weapon, Marksman 변형 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "krag",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Krag Silencer 명칭을 weapon, Silencer 변형 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "bileweavers",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bileweavers 명칭을 monster, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fidget",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Fidget Blade 명칭을 topic, 장비 애니메이션 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-no-crossplay",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '2.10 소셜 기능 한계' 후보를 원문과 대조했으며 'PC·콘솔 크로스플레이 추가 아님'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-categories",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '목록 구성' 후보를 원문과 대조했으며 'Online·Offline·Blocked'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-search",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '친구 검색' 후보를 원문과 대조했으며 'Steam 사용자 별명 검색 유지'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-privacy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '온라인·검색 개인정보 설정' 후보를 원문과 대조했으며 'Appear Offline·검색 숨김'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-block",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 '차단 범위' 후보를 원문과 대조했으며 '친구 요청·초대 차단·무작위 매칭 제외 아님'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-alpha",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID의 'Alpha 한계' 후보를 원문과 대조했으며 '자체 이름 변경·계정 관리 미제공'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-half",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "MMR의 '2.10 별 표시 변경' 후보를 원문과 대조했으며 '미션 후 개인 평점 반 별 표시'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-percent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "MMR의 '별 구간 계산' 후보를 원문과 대조했으며 '활성 인구 비율·6성상위3%·5.5성3~7%'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-stuck",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '다수 지역의 지형·환경물에 끼이거나 부분적으로 끼이는 위치를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-lair-hiding",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '여러 Boss Target Lair 환경물 안에 숨을 수 있던 위치를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-collision",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '차단 공간으로 뛰어넘기·환경물 관통·Postal Supply 수레 장애 관련 충돌을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-ladder",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '사다리 위에서 상호작용하지 못하는 위치를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-rain",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '건물과 지하로 비가 새는 위치를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-water-clip",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Water Bottle이 표면을 관통하는 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-water-barrel",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '불붙은 통에 Water Bottle을 직접 맞히면 폭발할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-world-melee",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '월드 근접 무기가 대부분의 문을 한 번에 부수던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-doors",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '특정 위치에서 문으로 인해 피해를 받는 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-fire-avoid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'O'Donovan Stone의 특정 위치에서 화염 피해를 피할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-cage-exploit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '닭·개 우리 생성 방식이 인접 구역 Hunter의 존재를 드러내던 악용을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-hidden-traps",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '환경물에 완전히 가려지는 위치에 덫을 설치할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-pig-cage",
+        "supported": false,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문은 돼지 우리를 관통해 쏠 수 없었다(shot through)는 문제다. 후보의 '우리에 총을 쏠 수 없었다'는 사격 자체 불가로 바뀌어 함의가 다르므로 보류한다. 덫 설치 부분은 일치한다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-grunts-sound",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '첫 사용 뒤 Grunt가 월드 소리 유인물을 무시할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '죽은 Bloodskin 촉수를 공격해 챌린지 진행을 올릴 수 있던 악용을 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bileweaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Bileweaver가 고체 장애물을 통과할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-immolator",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Immolator가 다른 몬스터를 넘어뜨리지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Concertina Bomb으로 박쥐를 죽일 수 없던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-meathead",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Soul Survivor에서 죽인 Meathead가 특성을 떨어뜨리지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '봇의 무기 전환 애니메이션/지연 누락,시야 없는 벽 관통 사격,플레이어와 멀리 떨어진 봇 처치 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-drilling",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Drilling 점프 사격 정확도가100%였던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-lemat-hv",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'LeMat Carbine Marksman 고속탄에 FMJ 속성이 있던 문제를 수정했다고 기록한다. Pistol로 확대하지 않는다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-choke-lance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Choke Cloud가 Bomb Lance 발사체를 즉시 기폭시키던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-frag-arrows",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Frag Arrow가 불에 닿아도 기폭하지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-explosive",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '폭발탄이 일부 환경물을 폭발 없이 통과하던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-dual-reload",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Gunslinger 조작 방식에서 사격해도 양손 무기 장전이 중단되지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-krag",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Subsonic Ammo를 장착한 Krag Silencer가 Blast Sense에 감지되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-tarot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '특정 동작 뒤 Tarot Card가 효과 없이 소모되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-heal-water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '깊은 물에 선 동료에게 First Aid Kit을 사용할 수 없던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-fidget",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '특정 Throwing Knives 스킨에서 Fidget Blade 장비 애니메이션이 작동하지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-burgess",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '이벤트 종료 뒤 프레스티지해도 Burgess 변형 해금이 남을 수 있던 문제를 수정했다고 기록한다. 현재 해금 상태를 추정하지 않는다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-voices-volume",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '음성 처리와 Master/SFX 음량 설정이 독립적이지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-random-team",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '동료 검색 없이 무작위3인팀이 로비에서 자동 구성되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-regroup",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '플레이어가 마지막 Hunter를 잃은 뒤 재결합에 실패하던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-contract-search",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '선택한 계약이 변경/제거되었을 때 검색 중인 플레이어가 다른 계약으로 이동할 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-eos",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '콘텐츠 업데이트 후 재시작 때 EOS 오류 메시지가 나타날 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-content-retry",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '업데이트 실패 또는 접근 권한 변경 뒤 클라이언트가 새 콘텐츠 업데이트를 요청하지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-time-history",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '온라인 시간 이력이 이전 날짜별 값 대신 총합만 보이던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-trait-list",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '비교 메뉴 열기/닫기로 특성 목록이 깨지던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-ps5-stats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'PS5의 여러 창에서 다른 플레이어 이름·통계가 누락되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-loadouts",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '저장된 로드아웃과 장착 후 Hunter 선택 관련 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-roster-full",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Roster가 가득 차면 보유 Hunter를 볼 수 없던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-mute-all",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Mute All을 켠 뒤 일부 통신 설정이 저장되지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-return-warning",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '재연결 뒤 Return to Mission Area 경고가 나타나지 않던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-circus",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 '방문하거나 Scout Tower로 드러내도 Circus 지도 아이콘이 누락될 수 있던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "fix-soul-map",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bug Fixes의 '2.10 수정 기록' 후보를 원문과 대조했으며 'Soul Survivor에서 중앙 구역이 지도에서 잘못 회색 처리되던 문제를 수정했다고 기록한다.'의 대상·조건을 지지한다. 수정 목록의 기록으로 한정하며 현재 성능·재발 여부를 추정하지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

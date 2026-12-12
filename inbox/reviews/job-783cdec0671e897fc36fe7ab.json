@@ -1,0 +1,102 @@
+{
+  "jobId": "job-783cdec0671e897fc36fe7ab",
+  "sourceHash": "61e3e1e76c4038ca963481cf96c4f5aba9674ffa842125266de1c1b686477522",
+  "reviewedExtractionHash": "54011b58babe4d4ea200d4931a1ccb8b73d4bda53b8d056c979301cb98e82bea",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Bayou Roster 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "index",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 The Bayou Index 명칭을 system, 해당 일반 대상 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "contractor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Contractor 명칭을 topic, Bayou Roster 후원 기능 소개 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "banisher",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Banisher 명칭을 topic, Bayou Roster 후원 기능 소개 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "company",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Company 명칭을 topic, Bayou Roster dossier 탭 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "tracker",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 '서비스 소개' 후보를 원문과 대조했으며 '리더보드와 플레이어 통계'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "index-purpose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Index의 '서비스 소개' 후보를 원문과 대조했으며 'Hunt 지식 기반'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "achievements",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 '뉴스에 소개된 기능' 후보를 원문과 대조했으며 '업적'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "perks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 '뉴스에 소개된 후원 기능' 후보를 원문과 대조했으며 '팀원과 혜택 공유'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "company-tab",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Contractor의 '뉴스에 소개된 기능' 후보를 원문과 대조했으며 'Company 탭'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "overlays",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Banisher의 '뉴스에 소개된 기능' 후보를 원문과 대조했으며 '최대 5개 오버레이·15개 아트 스타일'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "languages",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 '뉴스에 소개된 언어' 후보를 원문과 대조했으며 '포르투갈어·이탈리아어'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "period-filter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 '수집 화면의 통계 기간 선택' 후보를 원문과 대조했으며 '시즌별 기간 필터'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

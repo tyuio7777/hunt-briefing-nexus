@@ -1,0 +1,46 @@
+{
+  "jobId": "job-a6cbf0db4eee1e0e4da899c9",
+  "sourceHash": "5be30a59897cd240a382a04c97de888c99813dd3adc3faa0911582152d5f0ac7",
+  "reviewedExtractionHash": "f3c489a5846f63a6411c1fa17881423ac93c7ee3b5271448997f27d71a0373ab",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 빨간약 한사발 드링킹 했다 명칭을 topic, DCInside 공개 게시물 57908 범위와 대조했다. 동명 장식·무기 변형·다른 회차를 합치는 별칭이나 관계가 없다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rating-experience",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빨간약 한사발 드링킹 했다의 '작성자의 매치 경험' 후보를 원문과 대조했으며 '높은 MMR로 보이는 6성 팀과의 플레이에서 성적 저하'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "tactics",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빨간약 한사발 드링킹 했다의 '작성자의 상대 운영 평가' 후보를 원문과 대조했으며 '엄폐·비틀·동선 대기 경험'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cover-reflection",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빨간약 한사발 드링킹 했다의 '작성자의 자기 평가' 후보를 원문과 대조했으며 '엄폐 활용 능력 부족을 인식'의 대상·조건을 지지한다. 과거 출처에 귀속하며 게시일을 적용일이나 현재 상태로 바꾸지 않았다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "cheating-allegation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "작성자가 두 차례 핵을 만났다고 주장한 것은 확인되지만 입증 자료는 없다. 후보가 unconfirmed와 개인 주장 귀속을 유지하므로 부정행위 사실 승인이 아니다. AI 의미·동일성·시점 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
