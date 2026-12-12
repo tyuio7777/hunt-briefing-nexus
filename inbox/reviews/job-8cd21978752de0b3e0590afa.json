@@ -1,0 +1,39 @@
+{
+  "jobId": "job-8cd21978752de0b3e0590afa",
+  "sourceHash": "c8f5b66fd1374bd83f880eb3d9bd3a3331cc3644ab0b2c702cfb6cb2c8f3fe86",
+  "reviewedExtractionHash": "06da3ab9959c59c92e8eb347c07ce960fec6a5e4356ce89fe12dbc99ebcf6ba9",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "제목·58107 게시물 범위와 일치하며 다른 게시물과 구분된다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "capacity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "싱글4·페어8을 애매하다고 한 작성자의 평가를 그대로 귀속했다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "reload",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "탄창 소진 후 느린 장전을 불편해하는 원문에 부합한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "alternative",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "싱글 스핏파이어와 페어 FMJ 체인피스톨이라는 개인 선호에 한정한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

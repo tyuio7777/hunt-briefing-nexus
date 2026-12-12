@@ -1,0 +1,95 @@
+{
+  "jobId": "job-6c311d284138faa65549d64f",
+  "sourceHash": "a8687334733393b0e9c6e178cbe161be4b557bcf188e7eb2c00c98aedeb155d8",
+  "reviewedExtractionHash": "c2f56fe785d3a8ab1ea3a3c5d06b03221453b19f8cb42f169b7c717376702db4",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunt 리더보드·통계 서비스 명칭이며 기존 동일 서비스와 일치한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "index",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "지식 기반 서비스 명칭이며 Roster와 구분된 기존 대상이다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "contractor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "후원 기능 등급 문맥의 Contractor이며 다른 동명 대상이 아니다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "banisher",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "후원 기능 등급 문맥의 Banisher이며 최대 오버레이 설명과 일치한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "company",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "dossier 탭 이름으로 한정하여 새 대상으로 두며 회사 조직으로 해석하지 않는다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "tracker",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "페이지의 leaderboard/player statistics 설명에 부합한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "index-purpose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "뉴스가 Index를 knowledge base로 소개한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "achievements",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Nov 17 뉴스의 업적 설명이며 연도나 게임 업적으로 확대하지 않았다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "perks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "paid supporter가 teammates와 perks를 공유한다는 문장과 일치한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "company-tab",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Contractor adds a Company tab to the dossier를 정확히 반영한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "overlays",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "최대 다섯 오버레이와 15개 art styles를 정확히 구별했다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "languages",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "both sites의 Portuguese/Italian 지원을 반영하며 현재 상태 확정이 아니다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

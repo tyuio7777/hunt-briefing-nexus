@@ -1,0 +1,106 @@
+{
+  "jobId": "job-a6cbf0db4eee1e0e4da899c9",
+  "sourceHash": "5be30a59897cd240a382a04c97de888c99813dd3adc3faa0911582152d5f0ac7",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "빨간약 한사발 드링킹 했다",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 57908",
+        "entityId": "entity-f07a85df2e15031f96a1f3e2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "[잡담] 빨간약 한사발 드링킹 했다앱에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "rating-experience",
+        "subject": "post",
+        "aspect": "작성자의 매치 경험",
+        "value": "높은 MMR로 보이는 6성 팀과의 플레이에서 성적 저하",
+        "statement": "작성자는 평소 3성 친구와 플레이하다가 높은 MMR로 보이는 6성 두 명과 플레이했을 때 킬 성적이 낮아졌다고 말한다. 전체 매칭 시스템의 통계로 일반화하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "맨날 3성 친구랑 해서 난 내가 이겜 좀 치는 줄 알았음 ㅋㅋ\n기회가 닿아서 mmr매우 높아 보이는 6성 두명이랑 했는데 매판 0킬, 0킬, 0킬, 1킬, 0킬, 0킬, 2킬, 0킬, 0킬 성적이 지구 내핵 뚫고 내려감"
+          }
+        ]
+      },
+      {
+        "key": "tactics",
+        "subject": "post",
+        "aspect": "작성자의 상대 운영 평가",
+        "value": "엄폐·비틀·동선 대기 경험",
+        "statement": "작성자는 상대가 엄폐를 활용하고 비틀을 날리며 까마귀가 뜬 뒤 예상 동선에서 기다리는 플레이를 경험했다고 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "까마귀 올리면 예상되는 동선 앞에서 존버타는 적들도 그렇고 그냥 전체적으로 역함. 헌쇼가 이런 게임 이였나 싶다."
+          },
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "적들은 항상 엄폐물 뒤에서 야비하게 쏘고, 비틀 ㅈㄴ 날리고, 심지어 핵도 몇 판 안했는데 두번이나 만나고"
+          }
+        ]
+      },
+      {
+        "key": "cover-reflection",
+        "subject": "post",
+        "aspect": "작성자의 자기 평가",
+        "value": "엄폐 활용 능력 부족을 인식",
+        "statement": "작성자는 돌진 후 반복해서 죽자 소극적으로 변했으며 이전에 처벌받지 않았던 나쁜 포지셔닝과 엄폐 활용 부족을 깨달았다고 말한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "계속 개돌하다가 죽으면 플레이도 어느새 나도 모르게 소극적이게 되고, 안좋은 포지셔닝이 지금껏 퍼니쉬 당하지 않았을 뿐이지 기본적으로 엄폐 끼는 능력 자체가 부족했구나 싶음"
+          }
+        ]
+      },
+      {
+        "key": "cheating-allegation",
+        "subject": "post",
+        "aspect": "작성자의 미확인 부정행위 주장",
+        "value": "몇 판 중 두 번 핵을 만났다는 주장",
+        "statement": "작성자는 몇 판 중 두 번 핵을 만났다고 주장한다. 공개 본문에 이를 검증할 증거가 없어 부정행위 발생 사실로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3edf39f51af644599ab293cb",
+            "quote": "적들은 항상 엄폐물 뒤에서 야비하게 쏘고, 비틀 ㅈㄴ 날리고, 심지어 핵도 몇 판 안했는데 두번이나 만나고"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

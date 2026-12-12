@@ -1,0 +1,1470 @@
+{
+  "jobId": "job-555d01a18787476d450c31e9",
+  "sourceHash": "eb83d3feed1227f9de678dbd53376e2a186f9b5181733ccde605276ae922e61e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The live servers will be taken down at 9am CET on December 8 so that we can roll out Update 2.10 and our newest Event, Carrion’s Call."
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "hanged",
+        "label": "The Hanged Man",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Tarot Card",
+        "entityId": "entity-a7b55e180da7bc6c53fd3ad8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "devil",
+        "label": "The Devil",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Tarot Card",
+        "entityId": "entity-88f60473b3d79838b5e34910",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "traitor",
+        "label": "The Traitorous Moon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Chapter III Challenge · 2.10 수정 기록",
+        "entityId": "entity-3671e234c5a94092d248236c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "among",
+        "label": "Among Crimson Shadows",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Starter Pack",
+        "entityId": "entity-0d2850d0c50e315a12014f1f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "crow-pack",
+        "label": "The Crow's Calling",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Starter Pack",
+        "entityId": "entity-5d9cb52ba5fc2afb52184df5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "maintenance",
+        "label": "Server Downtime Announcement",
+        "kind": "topic",
+        "group": "updates",
+        "scope": "Steam Dec 7 공지 · 2.10 배포 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Server Downtime Announcement\nDec 7"
+          }
+        ]
+      },
+      {
+        "key": "carrion",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "group": "events",
+        "scope": "12월 8일 시작 예고 회차",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "crow",
+        "label": "As the Crow Carves",
+        "kind": "event",
+        "group": "events",
+        "scope": "Steam Nov 6 공지 · Legacy Chronicle · 연도 미상",
+        "entityId": "entity-062b8e291c8d6c97179db9ba",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          }
+        ]
+      },
+      {
+        "key": "surgeon",
+        "label": "The Plague Surgeon",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter rendition",
+        "entityId": "entity-174705bbb3c2a0664316567c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Complete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon."
+          }
+        ]
+      },
+      {
+        "key": "labor",
+        "label": "A Fresh Contract: Nominate Hunt for Labor of Love",
+        "kind": "topic",
+        "group": "events",
+        "scope": "Steam 2026 회고·후보 추천 공지",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "A Fresh Contract: Nominate Hunt for Labor of Love\nNov 23"
+          }
+        ]
+      },
+      {
+        "key": "backend",
+        "label": "Ongoing emergency backend maintenance",
+        "kind": "topic",
+        "group": "updates",
+        "scope": "Steam Nov 20 공지 · 연도 미상",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Ongoing emergency backend maintenance\nNov 20"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "fix-soul-stats",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Soul Survivor 통계 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Soul Survivor 통계 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed an issue affecting Soul Survivor statistics."
+          }
+        ]
+      },
+      {
+        "key": "fix-knives-outline",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Throwing Knives 외곽선 정렬 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Throwing Knives 외곽선 정렬 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a visual issue where the Throwing Knives outline was misaligned."
+          }
+        ]
+      },
+      {
+        "key": "fix-legend",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "범례의 Rending·Poison·Fire 제목 누락을 수정했다고 기록한다.",
+        "statement": "노트는 범례의 Rending·Poison·Fire 제목 누락을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed missing headers for the Rending, Poison, and Fire categories in the Legend."
+          }
+        ]
+      },
+      {
+        "key": "fix-sea-wolf",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Sea Wolf Hunter 이름이 현지화 자리표시자로 표시되던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Sea Wolf Hunter 이름이 현지화 자리표시자로 표시되던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where the “Sea Wolf” Hunter’s name could display a localization placeholder."
+          }
+        ]
+      },
+      {
+        "key": "fix-traitor",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Blood Wells 상호작용이 The Traitorous Moon Chapter III 챌린지에 집계되지 않던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Blood Wells 상호작용이 The Traitorous Moon Chapter III 챌린지에 집계되지 않던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "fix-dark-sight",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Sealed Bounty Token과 Destiny's Dial에 Dark Sight 강조가 없던 시각 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Sealed Bounty Token과 Destiny's Dial에 Dark Sight 강조가 없던 시각 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a visual issue where Dark Sight highlights were missing from the Sealed Bounty Token and Destiny's Dial."
+          }
+        ]
+      },
+      {
+        "key": "fix-bloodmoon-hdr",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Blood Moon에서 기본HDR이 기본SDR보다 과도하게 밝아질 수 있던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Blood Moon에서 기본HDR이 기본SDR보다 과도하게 밝아질 수 있던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed an issue where default HDR settings could result in an excessively bright image compared to default SDR settings during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "fix-bloodmoon-water",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Intense Blood Moon 단계의 물 반사가 지나치게 밝아지는 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Intense Blood Moon 단계의 물 반사가 지나치게 밝아지는 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a visual issue where water reflections could appear excessively bright during the “Intense” Blood Moon phase."
+          }
+        ]
+      },
+      {
+        "key": "fix-stronghold",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Stronghold의 낮은 화염 품질과 불 제거 후 빛·피해·음향이 남던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Stronghold의 낮은 화염 품질과 불 제거 후 빛·피해·음향이 남던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed several issues where Stronghold fire effects appeared at low quality or where lighting, damage, and audio effects remained after the fire had been removed."
+          }
+        ]
+      },
+      {
+        "key": "fix-tutorial-clue",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "목표가 나타나기 전에 첫 단서를 조사하면 튜토리얼 진행이 막히던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 목표가 나타나기 전에 첫 단서를 조사하면 튜토리얼 진행이 막히던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where investigating the first Clue before its objective appeared could block Tutorial progression."
+          }
+        ]
+      },
+      {
+        "key": "fix-tutorial-area",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "두 번째 단서 부근 건초더미를 이용해 플레이 구역을 벗어날 수 있던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 두 번째 단서 부근 건초더미를 이용해 플레이 구역을 벗어날 수 있던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where players could leave the playable area near the second Clue by jumping or vaulting onto a haystack."
+          }
+        ]
+      },
+      {
+        "key": "fix-bot-corpses",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "죽인 직후 봇 시체가 사라지던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 죽인 직후 봇 시체가 사라지던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where Hunter bot corpses disappeared shortly after being killed."
+          }
+        ]
+      },
+      {
+        "key": "fix-dog-cage",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "개 우리에 개가 너무 많고 플레이어에게 피해를 주지 않던 문제를 수정했다고 기록한다.",
+        "statement": "노트는 개 우리에 개가 너무 많고 플레이어에게 피해를 주지 않던 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a bug where a dog cage contained too many dogs and did not damage the player."
+          }
+        ]
+      },
+      {
+        "key": "fix-eac-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "신규 이용자의 Easy Anti-Cheat 로그인 중 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 신규 이용자의 Easy Anti-Cheat 로그인 중 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a crash affecting new users during the Easy Anti-Cheat login process."
+          }
+        ]
+      },
+      {
+        "key": "fix-backend-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "실행 시 백엔드 연결 과정의 잠재적 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 실행 시 백엔드 연결 과정의 잠재적 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a potential crash when launching the game during the backend connection process."
+          }
+        ]
+      },
+      {
+        "key": "fix-ps-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "PlayStation UI 인터페이스 호출 관련 잠재적 런타임 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 PlayStation UI 인터페이스 호출 관련 잠재적 런타임 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a potential runtime crash on PlayStation related to UI interface calls."
+          }
+        ]
+      },
+      {
+        "key": "fix-memory-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "메모리 손상 관련 잠재적 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 메모리 손상 관련 잠재적 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a potential crash related to memory corruption."
+          }
+        ]
+      },
+      {
+        "key": "fix-minimize-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "게임 창을 최소화할 때 생길 수 있는 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 게임 창을 최소화할 때 생길 수 있는 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a crash that could occur when minimizing the game window."
+          }
+        ]
+      },
+      {
+        "key": "fix-gpu-crash",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "일부GPU에서 실행/지도 로딩 중 생길 수 있는 충돌을 수정했다고 기록한다.",
+        "statement": "노트는 일부GPU에서 실행/지도 로딩 중 생길 수 있는 충돌을 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a potential crash when launching the game or loading a Map on certain GPUs."
+          }
+        ]
+      },
+      {
+        "key": "fix-range-render",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "Action Menu로 사격장에 들어갈 때 생길 수 있는 렌더링 문제를 수정했다고 기록한다.",
+        "statement": "노트는 Action Menu로 사격장에 들어갈 때 생길 수 있는 렌더링 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed several rendering issues that could occur when entering the Shooting Range through the Action Menu."
+          }
+        ]
+      },
+      {
+        "key": "fix-blur-sky",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "모션 블러로 특히 나뭇가지 주변 하늘이 깜박이는 문제를 수정했다고 기록한다.",
+        "statement": "노트는 모션 블러로 특히 나뭇가지 주변 하늘이 깜박이는 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed a visual issue where motion blur could cause the sky to flicker, particularly around tree branches."
+          }
+        ]
+      },
+      {
+        "key": "fix-contrast",
+        "subject": "update",
+        "aspect": "2.10 수정 기록",
+        "value": "화면 대비가 잘못 높아지는 문제를 수정했다고 기록한다.",
+        "statement": "노트는 화면 대비가 잘못 높아지는 문제를 수정했다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Fixed an issue that could incorrectly increase screen contrast."
+          }
+        ]
+      },
+      {
+        "key": "known-healing",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "치유 아이템을4개 넘게 장착한 채 미션을 시작할 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 치유 아이템을4개 넘게 장착한 채 미션을 시작할 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Players can start a Mission with more than four healing items equipped."
+          }
+        ]
+      },
+      {
+        "key": "known-intro",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "일부 번역판에서 An Acquired Taste의 Introduction이 영어로 표시되는 문제",
+        "statement": "패치 노트의 미해결 목록은 일부 번역판에서 An Acquired Taste의 Introduction이 영어로 표시되는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Introduction” heading for the “An Acquired Taste” Story Challenge is displayed in English in some localized versions."
+          }
+        ]
+      },
+      {
+        "key": "known-beetle-image",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "로딩 화면에 예전 빨간 Stalker Beetle 이미지가 남은 문제",
+        "statement": "패치 노트의 미해결 목록은 로딩 화면에 예전 빨간 Stalker Beetle 이미지가 남은 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "A loading screen image still shows the old, red version of the Stalker Beetle."
+          }
+        ]
+      },
+      {
+        "key": "known-cryid-signout",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "CryID 소셜 패널을 닫을 때 로그아웃·중복 친구가 발생하는 문제",
+        "statement": "패치 노트의 미해결 목록은 CryID 소셜 패널을 닫을 때 로그아웃·중복 친구가 발생하는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "known-xbox-freeze",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Xbox의 CryID 로비에서 계약을 빠르게 바꾸면 무기한 멈출 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 Xbox의 CryID 로비에서 계약을 빠르게 바꾸면 무기한 멈출 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "On XBOX, rapidly switching Contracts in a CryID Friends List Lobby can cause the game to freeze indefinitely."
+          }
+        ]
+      },
+      {
+        "key": "known-bot-sound",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "사격장 봇 상호작용 음향이 두 번 재생될 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 사격장 봇 상호작용 음향이 두 번 재생될 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Interaction sound effects can play twice on Hunter bots in the Shooting Range."
+          }
+        ]
+      },
+      {
+        "key": "known-japanese-hunters",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "일본어판 Hire Hunters에서 이름이 잘리는 문제",
+        "statement": "패치 노트의 미해결 목록은 일본어판 Hire Hunters에서 이름이 잘리는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Hunter names are truncated in the “Hire Hunters” tab in the Japanese version."
+          }
+        ]
+      },
+      {
+        "key": "known-japanese-challenges",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "일본어판 Career의 Story/Weekly Challenge 글자가 잘리는 문제",
+        "statement": "패치 노트의 미해결 목록은 일본어판 Career의 Story/Weekly Challenge 글자가 잘리는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The Story and Weekly Challenges text is truncated in the “Career” menu in the Japanese version."
+          }
+        ]
+      },
+      {
+        "key": "known-backend-first",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "극히 드물게 첫 시도에서 백엔드 연결에 실패하는 문제",
+        "statement": "패치 노트의 미해결 목록은 극히 드물게 첫 시도에서 백엔드 연결에 실패하는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "In very rare cases, the game client may fail to connect to the backend on the first attempt."
+          }
+        ]
+      },
+      {
+        "key": "known-ms-invites",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Microsoft Store판 초대 수신이 Friends List 대신 Xbox App에만 보이는 문제",
+        "statement": "패치 노트의 미해결 목록은 Microsoft Store판 초대 수신이 Friends List 대신 Xbox App에만 보이는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "For Microsoft Store players, receiving game invites is only shown through the XBOX App and not through the Friends List."
+          }
+        ]
+      },
+      {
+        "key": "known-ms-names",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Microsoft Store판 친구 검색에서 이름이 빈 항목으로 표시될 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 Microsoft Store판 친구 검색에서 이름이 빈 항목으로 표시될 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "For Microsoft Store players, players names could be loaded with blank entries when searching to add friends."
+          }
+        ]
+      },
+      {
+        "key": "known-blocked-invites",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "플랫폼 친구 관계가 남아 있으면 차단된 플레이어도 초대를 보낼 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 플랫폼 친구 관계가 남아 있으면 차단된 플레이어도 초대를 보낼 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Blocked players may still be able to send game invites to the blocker if they are still friends on their Platforms (like Steam or XBOX)."
+          }
+        ]
+      },
+      {
+        "key": "known-crycloud",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "복원된 팀이 다음 연속 미션을 찾은 후 극히 낮은 확률로 CryCloud 오류를 보는 문제",
+        "statement": "패치 노트의 미해결 목록은 복원된 팀이 다음 연속 미션을 찾은 후 극히 낮은 확률로 CryCloud 오류를 보는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Very low chance that players of a restored team will see a CryCloud error after the next consecutive Mission is found."
+          }
+        ]
+      },
+      {
+        "key": "known-simultaneous-invites",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "서로 초대한 두 플레이어가 동시에 수락하면 초대 송수신이 막힐 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 서로 초대한 두 플레이어가 동시에 수락하면 초대 송수신이 막힐 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Players may not send/receive game invites if two players who invited each other accept the invitations at the same time."
+          }
+        ]
+      },
+      {
+        "key": "known-no-hunter",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Hunter 미장착 시 자신의 친구 목록 옵션에 접근할 수 없는 문제",
+        "statement": "패치 노트의 미해결 목록은 Hunter 미장착 시 자신의 친구 목록 옵션에 접근할 수 없는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Players cannot access their own Friends List options if no Hunter is equipped."
+          }
+        ]
+      },
+      {
+        "key": "known-random-search",
+        "subject": "cryid",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "동료 검색 중 초대를 수락해도 검색이 취소되지 않는 문제",
+        "statement": "패치 노트의 미해결 목록은 동료 검색 중 초대를 수락해도 검색이 취소되지 않는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Random Teammate search does not get cancelled upon accepting a game invite while still searching."
+          }
+        ]
+      },
+      {
+        "key": "known-world-stuck",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Nicholls Prison·Stanley Coal Company의 환경물 사이와 기차 아래 등에 끼이는 문제",
+        "statement": "패치 노트의 미해결 목록은 Nicholls Prison·Stanley Coal Company의 환경물 사이와 기차 아래 등에 끼이는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Hunters can become stuck between environment assets near Nicholls Prison and Stanley Coal Company, including underneath a train wagon."
+          }
+        ]
+      },
+      {
+        "key": "known-world-clip",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "일부 환경물과 벽을 관통하는 문제",
+        "statement": "패치 노트의 미해결 목록은 일부 환경물과 벽을 관통하는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Hunters can clip through certain environment assets and walls."
+          }
+        ]
+      },
+      {
+        "key": "known-arsenal-cover",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Wolfshead Arsenal 엄폐물이 의도보다 가까운 거리에서 사라지는 문제",
+        "statement": "패치 노트의 미해결 목록은 Wolfshead Arsenal 엄폐물이 의도보다 가까운 거리에서 사라지는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Certain cover objects at Wolfshead Arsenal can disappear at shorter distances than intended."
+          }
+        ]
+      },
+      {
+        "key": "known-event-assets",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "이벤트 위치에서 일부 건물·환경물이 누락되는 문제",
+        "statement": "패치 노트의 미해결 목록은 이벤트 위치에서 일부 건물·환경물이 누락되는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Certain buildings and environment assets can be missing at Event locations."
+          }
+        ]
+      },
+      {
+        "key": "known-hellborn-fire",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Blood Moon에서 Hellborn 화염 효과가 정적으로 보일 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 Blood Moon에서 Hellborn 화염 효과가 정적으로 보일 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The Hellborn's fire effects can appear static during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "known-hanged",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "The Hanged Man 카드를 두 번째 사용하면 검은 화면으로 적 관전이 막힐 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 The Hanged Man 카드를 두 번째 사용하면 검은 화면으로 적 관전이 막힐 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "known-devil",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "The Devil 카드가 일부 무기 흔들림·산포를 올바르게 줄이지 않는 문제",
+        "statement": "패치 노트의 미해결 목록은 The Devil 카드가 일부 무기 흔들림·산포를 올바르게 줄이지 않는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "known-lancaster-hv",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Lancaster 고속탄이 기본탄과 같은 탄약 풀을 공유하는 문제",
+        "statement": "패치 노트의 미해결 목록은 Lancaster 고속탄이 기본탄과 같은 탄약 풀을 공유하는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition."
+          }
+        ]
+      },
+      {
+        "key": "known-demon-bane",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Demon’s Bane 손의 푸른 불이 사망 화면에서 누락되고 일부 상호작용에 일관되지 않은 문제",
+        "statement": "패치 노트의 미해결 목록은 Demon’s Bane 손의 푸른 불이 사망 화면에서 누락되고 일부 상호작용에 일관되지 않은 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight."
+          }
+        ]
+      },
+      {
+        "key": "known-reconnect",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "미션 재연결 뒤 클라이언트가 잠시 응답하지 않는 문제",
+        "statement": "패치 노트의 미해결 목록은 미션 재연결 뒤 클라이언트가 잠시 응답하지 않는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The game client can become temporarily unresponsive after reconnecting to a Mission."
+          }
+        ]
+      },
+      {
+        "key": "known-loadout-save",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Saved Loadout 이름 변경 시 Save and Close가 변경을 취소/버릴 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 Saved Loadout 이름 변경 시 Save and Close가 변경을 취소/버릴 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Selecting “Save and Close” when renaming a Saved Loadout can incorrectly cancel or discard the changes."
+          }
+        ]
+      },
+      {
+        "key": "known-xbox-chat",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Xbox App판의 Text Chat 패널이 작동하지 않는 문제",
+        "statement": "패치 노트의 미해결 목록은 Xbox App판의 Text Chat 패널이 작동하지 않는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The Text Chat side panel does not work on the XBOX App version of the game."
+          }
+        ]
+      },
+      {
+        "key": "known-damage-history",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "적에게 피해만 줬는데 Damage History가 Enemy Killed로 잘못 표시하는 문제",
+        "statement": "패치 노트의 미해결 목록은 적에게 피해만 줬는데 Damage History가 Enemy Killed로 잘못 표시하는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Damage History can incorrectly display “Enemy Killed” when an enemy Hunter has only been damaged."
+          }
+        ]
+      },
+      {
+        "key": "known-tooltips",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "PC Pause Menu에서 동료 장비 툴팁이 누락될 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 PC Pause Menu에서 동료 장비 툴팁이 누락될 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Equipment tooltips can be missing when hovering over a teammate's equipment in the Pause Menu on PC."
+          }
+        ]
+      },
+      {
+        "key": "known-countdowns",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "서로 다른 종료 시점의 상점 프로모션이 News에 동일 카운트다운으로 보이는 문제",
+        "statement": "패치 노트의 미해결 목록은 서로 다른 종료 시점의 상점 프로모션이 News에 동일 카운트다운으로 보이는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Store promotions in the News carousel can display identical countdowns despite having different expiration times."
+          }
+        ]
+      },
+      {
+        "key": "known-shared-challenge",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "Kill Crows, Ducks, or Horses 챌린지 공동 진행이 제대로 작동하지 않는 문제",
+        "statement": "패치 노트의 미해결 목록은 Kill Crows, Ducks, or Horses 챌린지 공동 진행이 제대로 작동하지 않는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Shared challenge progress does not work correctly for the “Kill Crows, Ducks, or Horses” challenge."
+          }
+        ]
+      },
+      {
+        "key": "known-xbox-crash",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "특정 동작 뒤 Pause Menu로 로비에 돌아갈 때 Xbox가 충돌할 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 특정 동작 뒤 Pause Menu로 로비에 돌아갈 때 Xbox가 충돌할 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The game can crash on XBOX when returning to the Lobby through the Pause Menu after performing certain actions."
+          }
+        ]
+      },
+      {
+        "key": "known-launch-crash",
+        "subject": "update",
+        "aspect": "2.10 공지 당시 미해결 문제",
+        "value": "렌더링 관련 문제로 실행 중 충돌할 수 있는 문제",
+        "statement": "패치 노트의 미해결 목록은 렌더링 관련 문제로 실행 중 충돌할 수 있는 문제를 기록한다. 이후 해결 여부나 현재 발생을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The game can crash during launch due to a rendering-related issue."
+          }
+        ]
+      },
+      {
+        "key": "among-removal",
+        "subject": "among",
+        "aspect": "상점 판매 중단 공지",
+        "value": "2026-12-08부터 구매 불가",
+        "statement": "노트는 해당 Starter Pack을2026년12월8일부터 상점에서 제거해 구매할 수 없게 된다고 공지한다. 개별 스킨이나 기존 소유권 소멸을 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "crow-pack-removal",
+        "subject": "crow-pack",
+        "aspect": "상점 판매 중단 공지",
+        "value": "2026-12-08부터 구매 불가",
+        "statement": "노트는 해당 Starter Pack을2026년12월8일부터 상점에서 제거해 구매할 수 없게 된다고 공지한다. 개별 스킨이나 기존 소유권 소멸을 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-08",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "maintenance-time",
+        "subject": "maintenance",
+        "aspect": "공지된 점검 시작",
+        "value": "December 8 9am CET·예상4시간",
+        "statement": "공지의 점검은12월8일09시 CET에 시작하며 예상 소요4시간이다. 해당 공지에 연도가 없어 날짜 경계를 만들지 않고 예상 시간을 확정 종료로 바꾸지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The live servers will be taken down at 9am CET on December 8 so that we can roll out Update 2.10 and our newest Event, Carrion’s Call.\nEstimated downtime: 4 hours"
+          }
+        ]
+      },
+      {
+        "key": "carrion-announced",
+        "subject": "carrion",
+        "aspect": "예고된 개시",
+        "value": "December 8th",
+        "statement": "Dec1 공지는 Carrion's Call이12월8일 시작한다고 예고한다. 게시일이나 다른 이벤트에서 연도를 보충하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Join us for Carrion's Call starting December 8th. Watch the trailer now: https://youtu.be/hqP3SU73l0U"
+          }
+        ]
+      },
+      {
+        "key": "crow-story",
+        "subject": "crow",
+        "aspect": "Legacy Chronicle 소개",
+        "value": "Plague Doctor와 Bloodskin의 탄생",
+        "statement": "Nov6 공지는 과거 The Plague Doctor로 알려진 인물이 Bloodskin 탄생에 맡았던 역할을 다루는 Legacy Chronicle로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Discover how the man once known as The Plague Doctor played a harrowing role in the creation of Bloodskin in our newest Legacy Chronicle, As the Crow Carves."
+          }
+        ]
+      },
+      {
+        "key": "surgeon-reward",
+        "subject": "surgeon",
+        "aspect": "챌린지 보상 소개",
+        "value": "새 rendition의 Legendary Hunter",
+        "statement": "공지에는 챌린지로 이야기와 보상을 해금하며 새 rendition의 친숙한 Legendary Hunter가 The Plague Surgeon이라는 이름으로 등장한다고 설명한다. 원래 인물·다른 외형과 자동 병합하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Complete challenges to unlock the full story and a collection of stunning rewards, including the new rendition of a familiar Legendary Hunter who now goes by The Plague Surgeon."
+          }
+        ]
+      },
+      {
+        "key": "labor-deadline",
+        "subject": "labor",
+        "aspect": "후보 추천 마감 안내",
+        "value": "30 Nov 10:00 PT / 19:00 CET",
+        "statement": "2026년을 회고하는 공지는11월30일10시 PT/19시 CET 전까지 Labor of Love 후보 추천을 요청한다. 시간대와 해당 문구를 그대로 보존한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "If Hunt has earned it, mark us for Labor of Love with the Nominate button above before 30 Nov, 10:00 PT (19:00 CET). Whatever the bounty, thank you for a hell of a year in the bayou."
+          }
+        ]
+      },
+      {
+        "key": "updates-recap",
+        "subject": "labor",
+        "aspect": "2026 업데이트 회고",
+        "value": "2.7 Devil’s Trail·2.8 Road to Hell·2.9 Blood Testament",
+        "statement": "공지는2026년2.7의 Devil’s Trail,2.8의 Road to Hell과 인벤토리 슬롯 개편·Strongholds·레벨 개선,2.9의 Blood Testament와 새Boss·샷건·밸런스 변경을 회고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "backend-cause",
+        "subject": "backend",
+        "aspect": "공지 당시 장애 원인",
+        "value": "데이터센터 제공업체의 예기치 않은 긴급 점검",
+        "statement": "공지에서는 지역 전환 문제와 높은 패킷 손실이 데이터센터 제공업체의 예기치 않은 긴급 점검 때문이라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "We know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today.\nThis was caused by emergency maintenance that our data center provider needed to perform unexpectedly."
+          }
+        ]
+      },
+      {
+        "key": "backend-progress",
+        "subject": "backend",
+        "aspect": "공지 당시 복구 전망",
+        "value": "거의 완료·장기 문제 예상하지 않음",
+        "statement": "공지는 작업이 거의 완료되었으며 완전히 끝난 뒤 지속적/장기적 문제를 예상하지 않는다고 밝힌다. 실제 복구 완료로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The work is nearly complete, and we don't anticipate any ongoing or long-term issues once everything is fully wrapped up."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

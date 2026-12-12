@@ -1,0 +1,1905 @@
+{
+  "jobId": "job-e3189f460a038cbcec3c7dad",
+  "sourceHash": "eb83d3feed1227f9de678dbd53376e2a186f9b5181733ccde605276ae922e61e",
+  "extraction": {
+    "entities": [
+      {
+        "key": "update",
+        "label": "Update 2.10",
+        "kind": "update",
+        "group": "updates",
+        "scope": "",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him. To learn more about our new Event and the full details of Update 2.10,"
+          }
+        ]
+      },
+      {
+        "key": "pearl",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "DLC",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "DLC Pearl of the Bayou is out now"
+          }
+        ]
+      },
+      {
+        "key": "mourning-hunter",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "group": "world",
+        "scope": "Legendary Hunter",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Marathon Skin",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Skin",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "New Army Swift Skin",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Poison Bomb Skin",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Avatar",
+        "entityId": "entity-3d58bbbab56edecb9172abf8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Frame",
+        "entityId": "entity-22a04912b5d633137c5983e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "dll",
+        "label": "DLL",
+        "kind": "topic",
+        "group": "updates",
+        "scope": "Steam 차단 DLL 대응 · 2.10",
+        "entityId": "entity-6451c81ca16b7937c74adc07",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "UPDATE\nTo all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update.\nFor the Hunters playing on PC who have been experiencing issues due to DLLs being blocked:\nWe have set up a temporary build on Steam so you can continue to play Carrion's Call while we investigate further.\nTo access it:\n- On Steam, right click on Hunt: Showdown 1896, then Properties, then Game Versions & Betas\n- Select the public beta named current\nBe aware that this will require you to download the game again. Plan accordingly.\nYour progress on the live version carries over into the public beta and vice versa.\nWe are hoping to provide a more complete solution tomorrow, Wednesday.\n"
+          }
+        ]
+      },
+      {
+        "key": "winter",
+        "label": "Winter’s Gift",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion's Call · 2026년 12월 공동 이벤트",
+        "entityId": "entity-aa76a27319392f7d6d7c33eb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "New Community Event: Winter’s Gift"
+          }
+        ]
+      },
+      {
+        "key": "frostflower",
+        "label": "Frostflower",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Player Profile Badge",
+        "entityId": "entity-ceb25402cf3de71d27459bbf",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Stage 3: Frostflower (Player Profile Badge)"
+          }
+        ]
+      },
+      {
+        "key": "lawless",
+        "label": "Lawless Noon",
+        "kind": "event",
+        "group": "events",
+        "scope": "Carrion's Call · Story Challenge",
+        "entityId": "entity-0be8d9ba54172327834ba66e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "New Story Challenge: Lawless Noon (Free)"
+          }
+        ]
+      },
+      {
+        "key": "antonia-bandito",
+        "label": "Antonia Higuera: Bandito",
+        "kind": "character",
+        "group": "world",
+        "scope": "Lawless Noon 보상 · Antonia Higuera: Bandito",
+        "entityId": "entity-8e083867a5057f5a0deb330a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Antonia Higuera: Bandito (Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "oliver-bandito",
+        "label": "Oliver Whitman: Bandito",
+        "kind": "character",
+        "group": "world",
+        "scope": "Lawless Noon 보상 · Oliver Whitman: Bandito",
+        "entityId": "entity-16de83a436b74734a444e15b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Oliver Whitman: Bandito (Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "partners",
+        "label": "Partners In Crime",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Lawless Noon 보상 · Partners In Crime",
+        "entityId": "entity-31795517e81dbf046ffcb359",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Partners In Crime (Player Profile Avatar)"
+          }
+        ]
+      },
+      {
+        "key": "widower",
+        "label": "Widower",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Lawless Noon 보상 · Widower",
+        "entityId": "entity-65b8f600303cedf469584d0f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Widower (Conversion)"
+          }
+        ]
+      },
+      {
+        "key": "bandito-title",
+        "label": "Bandito",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "Lawless Noon 보상 · Bandito",
+        "entityId": "entity-3f8063d006e1479cd9b48b73",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "bayonet",
+        "label": "Bayonet",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-d2876027c2b371d571777618",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "riposte",
+        "label": "Riposte",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "근접 부착물 계열 · 2.10",
+        "entityId": "entity-669d94589c19bde73540d03f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "heavy",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina\n"
+          }
+        ]
+      },
+      {
+        "key": "cleaver",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-167fe5289206b9dcd9d34020",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina\n"
+          }
+        ]
+      },
+      {
+        "key": "bomb",
+        "label": "Bomb Lance",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25\n"
+          }
+        ]
+      },
+      {
+        "key": "lemat",
+        "label": "LeMat Pistol",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "Pistol",
+        "entityId": "entity-0971ed2a3381278291a8f7ac",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro",
+        "label": "Nitro Express",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-230333cedea62d5b5a5177c1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "avtomat",
+        "label": "Mosin-Nagant M1891 Avtomat",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-83aaae97069fc215570fc8fc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850\n"
+          }
+        ]
+      },
+      {
+        "key": "beetle",
+        "label": "Stalker Beetle",
+        "kind": "topic",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-a3aae05280b9ff6a7e3a3fc6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35\n"
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "label": "Knife",
+        "kind": "weapon",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-67254d3df73a09e50e1aff2f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.\n"
+          }
+        ]
+      },
+      {
+        "key": "looting",
+        "label": "Looting",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-cd89d358fff69660bf76fdf6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter’s Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\nYou will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).\n"
+          }
+        ]
+      },
+      {
+        "key": "pack",
+        "label": "Packmule",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-89397c1abc00e2644b3d331a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "You will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).\n"
+          }
+        ]
+      },
+      {
+        "key": "shadow",
+        "label": "Shadow Leap",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-3909565725bca584bde199bd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.\n"
+          }
+        ]
+      },
+      {
+        "key": "catalyst",
+        "label": "Catalyst",
+        "kind": "trait",
+        "group": "equipment",
+        "scope": "",
+        "entityId": "entity-f4bda4527c25fc3c0119c667",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.\n"
+          }
+        ]
+      },
+      {
+        "key": "bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "group": "world",
+        "scope": "신규 플레이어 미션",
+        "entityId": "entity-66f04fc683aa1b3bdae671d2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "New Player Onboarding\nHunter bot Missions have been expanded to Bloodline Rank 15\nFrom Bloodline Rank 16 until 50, players will now load into mixed lobbies\nMixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams.\nIf no second player team with a fitting Bloodline Rank can be found, it will be replaced by another Hunter bot team.\nAmount, size, and strength of Hunter bot teams increase with higher Bloodline Rank.\nWhen in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions.\nIf a player at 2-Star MMR or lower is in a team with a player up to Bloodline Rank 15, they will load into a Hunter bot Mission.\n"
+          }
+        ]
+      },
+      {
+        "key": "voices",
+        "label": "Hunter Voices",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-aacebcb9b311633fcbc68848",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\nThere is a subtle audio effect for Hunters with a helmet or full mask.\nEvery Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.\nAdded a sound effect for switching who you are spectating when you are downed or have died.\n"
+          }
+        ]
+      },
+      {
+        "key": "map",
+        "label": "Map Fragment",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-ffbc034f050cd10714df041f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "group": "world",
+        "scope": "",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.\n"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "pearl-available",
+        "subject": "pearl",
+        "aspect": "공지 당시 이용 가능",
+        "value": "출시 공지",
+        "statement": "Steam의 Dec 9 공지는 Pearl of the Bayou DLC가 당시 이용 가능하다고 알린다. 현재 판매 여부와 최초 도입 연도를 별도로 추정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "mourning-hunter-content",
+        "subject": "mourning-hunter",
+        "aspect": "DLC 구성품",
+        "value": "Legendary Hunter",
+        "statement": "Pearl of the Bayou 출시 공지는 Mourning Pearl을 Legendary Hunter 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "keystone-content",
+        "subject": "keystone",
+        "aspect": "DLC 구성품",
+        "value": "Marathon Skin",
+        "statement": "Pearl of the Bayou 출시 공지는 The Keystone을 Marathon Skin 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "rose-content",
+        "subject": "rose",
+        "aspect": "DLC 구성품",
+        "value": "New Army Skin",
+        "statement": "Pearl of the Bayou 출시 공지는 Plantation Rose을 New Army Skin 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift-content",
+        "subject": "rose-swift",
+        "aspect": "DLC 구성품",
+        "value": "New Army Swift Skin",
+        "statement": "Pearl of the Bayou 출시 공지는 Plantation Rose: Swift을 New Army Swift Skin 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "emerald-content",
+        "subject": "emerald",
+        "aspect": "DLC 구성품",
+        "value": "Poison Bomb Skin",
+        "statement": "Pearl of the Bayou 출시 공지는 Noxious Emerald을 Poison Bomb Skin 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar-content",
+        "subject": "mourning-avatar",
+        "aspect": "DLC 구성품",
+        "value": "Player Profile Avatar",
+        "statement": "Pearl of the Bayou 출시 공지는 Mourning Pearl을 Player Profile Avatar 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame-content",
+        "subject": "mourning-frame",
+        "aspect": "DLC 구성품",
+        "value": "Player Profile Frame",
+        "statement": "Pearl of the Bayou 출시 공지는 Mourning Pearl을 Player Profile Frame 구성품으로 열거한다. 동명 Hunter·Avatar·Frame 또는 기본 무기와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The mysterious widow of Pearl Plantation has returned to DeSalle to reclaim her inheritance. The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)\n"
+          }
+        ]
+      },
+      {
+        "key": "dll-build",
+        "subject": "dll",
+        "aspect": "공지의 수정 빌드 안내",
+        "value": "9.1MB 빌드 배포 예정",
+        "statement": "갱신 공지는 DLL 문제 수정이 포함된 9.1MB 빌드를 배포할 예정이라고 표현한다. 완료된 배포로 바꾸지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update."
+          }
+        ]
+      },
+      {
+        "key": "dll-beta",
+        "subject": "dll",
+        "aspect": "이전 임시 대응 안내",
+        "value": "Steam public beta current",
+        "statement": "같은 공지에는 DLL 차단 문제를 조사하는 동안 사용할 임시 Steam 빌드와 current라는 public beta 안내가 함께 남아 있다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "For the Hunters playing on PC who have been experiencing issues due to DLLs being blocked:\nWe have set up a temporary build on Steam so you can continue to play Carrion's Call while we investigate further.\nTo access it:\n- On Steam, right click on Hunt: Showdown 1896, then Properties, then Game Versions & Betas\n- Select the public beta named current\n"
+          }
+        ]
+      },
+      {
+        "key": "dll-progress",
+        "subject": "dll",
+        "aspect": "임시 빌드 주의사항",
+        "value": "재다운로드·진행 공유",
+        "statement": "공지의 임시 빌드는 게임 재다운로드가 필요하며 live와 public beta의 진행 상황은 양방향으로 이어진다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Be aware that this will require you to download the game again. Plan accordingly.\nYour progress on the live version carries over into the public beta and vice versa.\n"
+          }
+        ]
+      },
+      {
+        "key": "winter-start",
+        "subject": "winter",
+        "aspect": "예정 시작일",
+        "value": "2026-12-15",
+        "statement": "2.10 패치 노트는 Winter’s Gift를 2026년12월15일 시작 예정으로 설명한다. 종료일과 정확한 시작 시각은 추가하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "2026-12-15",
+        "effectiveTo": "",
+        "dateEvidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "With Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community."
+          }
+        ],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "With Update 2.10 releasing in December, we’ll be adding to the festive ambiance with a brand-new Community Event! Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community."
+          }
+        ]
+      },
+      {
+        "key": "winter-rewards",
+        "subject": "winter",
+        "aspect": "보상 단계",
+        "value": "Avatar·Charm·Frostflower·Legendary Skin·Legendary Hunter",
+        "statement": "노트는 1단계 무작위 프로필 아바타,2단계 무작위 Charm,3단계 Frostflower 배지,4단계 무작위 전설 스킨,5단계 무작위 전설 Hunter 순서를 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Stage 1: Random Player Profile Avatar\nStage 2: Random Charm\nStage 3: Frostflower (Player Profile Badge)\nStage 4: Random Legendary Skin\nStage 5: Random Legendary Hunter\n"
+          }
+        ]
+      },
+      {
+        "key": "winter-pool",
+        "subject": "winter",
+        "aspect": "무작위 보상 풀 제한",
+        "value": "Blood Bonds 상점 콘텐츠만",
+        "statement": "무작위 보상은 인게임 Blood Bonds 상점 구매 가능 콘텐츠에 한정하며 과거 한정 Mythics와 Dark Tribute의 Bad Hand·Union Suit 같은 기능 전용 콘텐츠는 제외한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds.\nPast limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool.\n"
+          }
+        ]
+      },
+      {
+        "key": "winter-login",
+        "subject": "winter",
+        "aspect": "보상 수령 조건",
+        "value": "공동 단계 완료 후 종료 전 로그인",
+        "statement": "공동체가 완료한 단계의 보상을 받으려면 이벤트가 끝나기 전에 로그인해야 한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "In order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      },
+      {
+        "key": "lawless-free",
+        "subject": "lawless",
+        "aspect": "도입과 지속성",
+        "value": "2.10 시작부터 영구 무료",
+        "statement": "Lawless Noon은 Antonia Higuera와 Oliver Whitman에 초점을 맞춘 새 영구 Story Challenge로,2.10 시작부터 모든 플레이어에게 무료라고 공지한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Lawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman. This Story Challenge will be available for free to all players from the start of Update 2.10."
+          }
+        ]
+      },
+      {
+        "key": "lawless-structure",
+        "subject": "lawless",
+        "aspect": "구성",
+        "value": "3개 Chapter·5개 보상",
+        "statement": "노트는 영구 콘텐츠,3개 Chapter,5개 보상을 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "antonia-bandito-reward",
+        "subject": "antonia-bandito",
+        "aspect": "Lawless Noon 보상",
+        "value": "Antonia Higuera: Bandito (Hunter)",
+        "statement": "Lawless Noon 보상 목록은 Antonia Higuera: Bandito (Hunter) 항목을 열거한다. 인물의 다른 외형이나 동명 장식을 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "oliver-bandito-reward",
+        "subject": "oliver-bandito",
+        "aspect": "Lawless Noon 보상",
+        "value": "Oliver Whitman: Bandito (Hunter)",
+        "statement": "Lawless Noon 보상 목록은 Oliver Whitman: Bandito (Hunter) 항목을 열거한다. 인물의 다른 외형이나 동명 장식을 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "partners-reward",
+        "subject": "partners",
+        "aspect": "Lawless Noon 보상",
+        "value": "Partners In Crime (Player Profile Avatar)",
+        "statement": "Lawless Noon 보상 목록은 Partners In Crime (Player Profile Avatar) 항목을 열거한다. 인물의 다른 외형이나 동명 장식을 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "widower-reward",
+        "subject": "widower",
+        "aspect": "Lawless Noon 보상",
+        "value": "Widower (Conversion)",
+        "statement": "Lawless Noon 보상 목록은 Widower (Conversion) 항목을 열거한다. 인물의 다른 외형이나 동명 장식을 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "bandito-title-reward",
+        "subject": "bandito-title",
+        "aspect": "Lawless Noon 보상",
+        "value": "Bandito (Player Profile Title)",
+        "statement": "Lawless Noon 보상 목록은 Bandito (Player Profile Title) 항목을 열거한다. 인물의 다른 외형이나 동명 장식을 합치지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)\n"
+          }
+        ]
+      },
+      {
+        "key": "bayonet-damage",
+        "subject": "bayonet",
+        "aspect": "2.10 강공격 피해 변경",
+        "value": "168→238",
+        "statement": "2.10 노트는 해당 계열 강공격 피해를168에서238로 올린다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "bayonet-targets",
+        "subject": "bayonet",
+        "aspect": "2.10 타격 결과",
+        "value": "Armored 가슴·Hunter 팔 1회·Meathead 8회",
+        "statement": "노트는 Armored 가슴과 Hunter 팔을1회에 처치하고 Meathead 처치 타격 수가11에서8로 감소한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "riposte-damage",
+        "subject": "riposte",
+        "aspect": "2.10 강공격 피해 변경",
+        "value": "168→238",
+        "statement": "2.10 노트는 해당 계열 강공격 피해를168에서238로 올린다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "riposte-targets",
+        "subject": "riposte",
+        "aspect": "2.10 타격 결과",
+        "value": "Armored 가슴·Hunter 팔 1회·Meathead 8회",
+        "statement": "노트는 Armored 가슴과 Hunter 팔을1회에 처치하고 Meathead 처치 타격 수가11에서8로 감소한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bayonets and Ripostes\nHeavy melee damage increased from 168 to 238\nOne-hit kill on Armoreds when hitting the chest\nOne-hit kill on Hunters when hitting arms\nDecreases hits to kill a Meathead from 11 to 8\n"
+          }
+        ]
+      },
+      {
+        "key": "heavy-stamina",
+        "subject": "heavy",
+        "aspect": "2.10 강공격 스태미나 변경",
+        "value": "25→20·가득 찼을 때5회",
+        "statement": "노트는 강공격 스태미나 소모25→20과 가득 찬 스태미나에서4회 대신5회 공격을 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina\n"
+          }
+        ]
+      },
+      {
+        "key": "cleaver-stamina",
+        "subject": "cleaver",
+        "aspect": "2.10 강공격 스태미나 변경",
+        "value": "25→20·가득 찼을 때5회",
+        "statement": "노트는 강공격 스태미나 소모25→20과 가득 찬 스태미나에서4회 대신5회 공격을 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20\n5 swipes instead of 4 with full stamina\n"
+          }
+        ]
+      },
+      {
+        "key": "knife-light",
+        "subject": "knife",
+        "aspect": "2.10 약공격 변경",
+        "value": "소모20→13·피해52→59",
+        "statement": "노트의 Knife 약공격은 스태미나 소모20→13,피해52→59,Grunt 머리1회 처치를 제시한다. 같은 단락의 공격 횟수 문구는 수치와 어긋날 수 있어 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59\nOne-hit kill on Grunts when hitting the head\nThe Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage. The Striker stamina drain was actually increased slightly to match the new Knife/Claw values.\n"
+          }
+        ]
+      },
+      {
+        "key": "bomb-light",
+        "subject": "bomb",
+        "aspect": "2.10 약공격 피해",
+        "value": "180→225",
+        "statement": "2.10 노트는 Bomb Lance의 약공격 피해180→225, Hunter 팔1회·Armored 팔/가슴2회 처치를 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25\n"
+          }
+        ]
+      },
+      {
+        "key": "bomb-heavy",
+        "subject": "bomb",
+        "aspect": "2.10 강공격 피해",
+        "value": "360→450",
+        "statement": "2.10 노트는 Bomb Lance의 강공격 피해360→450, Hunter 전신1회 유지,Armored 가슴1회,Meathead6회→5회를 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25\n"
+          }
+        ]
+      },
+      {
+        "key": "bomb-stamina",
+        "subject": "bomb",
+        "aspect": "2.10 강공격 스태미나",
+        "value": "50→25",
+        "statement": "2.10 노트는 Bomb Lance의 강공격 스태미나50→25와 가득 찼을 때2회→4회 공격을 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25\n"
+          }
+        ]
+      },
+      {
+        "key": "bomb-spread",
+        "subject": "bomb",
+        "aspect": "2.10 산포",
+        "value": "37.5→25",
+        "statement": "2.10 노트는 Bomb Lance의 Bomb Launcher에 맞춰 산포 수치를37.5에서25로 줄였다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225\nOne-hit kill on Hunters when hitting the arms\nTwo hits on Armoreds when hitting the arms or chest\nHeavy melee damage from 360 to 450\nOne-hit kill from anywhere on the body remains for Hunters\nOne-hit kill on Armoreds when hitting the chest\nDecreases hits to kill a Meathead from 6 to 5\nHeavy melee stamina drain decreased from 50 to 25\n4 swipes instead of 2 with full stamina\nDecreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25\n"
+          }
+        ]
+      },
+      {
+        "key": "lemat-base",
+        "subject": "lemat",
+        "aspect": "2.10 탄약 변경",
+        "value": "피해97→87·탄속375→345",
+        "statement": "노트는 LeMat Pistol의 기본탄 피해97→87,탄속375→345 변경을 기록한다. Carbine 변형으로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1\n"
+          }
+        ]
+      },
+      {
+        "key": "lemat-fmj",
+        "subject": "lemat",
+        "aspect": "2.10 탄약 변경",
+        "value": "피해97→87·탄속335→305",
+        "statement": "노트는 LeMat Pistol의 FMJ 피해97→87,탄속335→305 변경을 기록한다. Carbine 변형으로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1\n"
+          }
+        ]
+      },
+      {
+        "key": "lemat-hv",
+        "subject": "lemat",
+        "aspect": "2.10 탄약 변경",
+        "value": "피해92→81·탄속450→420",
+        "statement": "노트는 LeMat Pistol의 고속탄 피해92→81,탄속450→420 변경을 기록한다. Carbine 변형으로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1\n"
+          }
+        ]
+      },
+      {
+        "key": "lemat-shotgun",
+        "subject": "lemat",
+        "aspect": "2.10 탄약 변경",
+        "value": "1/2→1/1; Slugs1/1→1/0",
+        "statement": "노트는 LeMat Pistol의 Basic Shotgun·Dragonbreath·Starshell의 탄약 표기1/2→1/1,Slugs1/1→1/0 변경을 기록한다. Carbine 변형으로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345\nFMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305\nHigh Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420\nBasic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro-arms",
+        "subject": "nitro",
+        "aspect": "2.10 변경",
+        "value": "15m까지 팔 명중 처치",
+        "statement": "노트는 Nitro Express에 대해 팔 명중으로15m까지 Hunter를 처치한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro-dropoff",
+        "subject": "nitro",
+        "aspect": "2.10 변경",
+        "value": "40m 이후 조정·가슴최소76·팔최소35",
+        "statement": "노트는 Nitro Express에 대해 40m 이후 피해 감소를 조정하고 가슴 최소76,팔 최소35 피해를 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro-monsters",
+        "subject": "nitro",
+        "aspect": "2.10 변경",
+        "value": "Meathead 팔/몸통·Brute 몸통 즉사",
+        "statement": "노트는 Nitro Express에 대해 Meathead 팔 또는 몸통,Brute 몸통 명중으로 즉시 처치한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro-audio",
+        "subject": "nitro",
+        "aspect": "2.10 변경",
+        "value": "발사당 이명 감소",
+        "statement": "노트는 Nitro Express에 대해 발사당 Hunter의 이명 효과가 조금 줄어든다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "nitro-price",
+        "subject": "nitro",
+        "aspect": "2.10 변경",
+        "value": "1015→715 Hunt Dollars",
+        "statement": "노트는 Nitro Express에 대해 가격을1015에서715 Hunt Dollars로 내린다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m\nAdjusted Damage drop off beyond 40m\nHits to the chest will always do at least 76 damage\nHits to the arms will always do at least 35 damage\nImproved performance against Meatheads and Brutes\nMeatheads die instantly when hit in the arms or torso\nBrutes now die instantly when hit in the torso\nHunters receive slightly less ear ringing per shot\nPrice in Hunt Dollars drops from 1015 to 715\n"
+          }
+        ]
+      },
+      {
+        "key": "avtomat-price",
+        "subject": "avtomat",
+        "aspect": "2.10 가격 변경",
+        "value": "1250→850 Hunt Dollars",
+        "statement": "노트는 Mosin-Nagant M1891 Avtomat 가격을1250에서850 Hunt Dollars로 내린다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850\n"
+          }
+        ]
+      },
+      {
+        "key": "beetle-damage",
+        "subject": "beetle",
+        "aspect": "2.10 피해 변경",
+        "value": "50→35",
+        "statement": "노트는 Stalker Beetle 피해를50에서35로 낮춘다고 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35\n"
+          }
+        ]
+      },
+      {
+        "key": "loot-transfer",
+        "subject": "looting",
+        "aspect": "2.10 루팅 대상과 이전",
+        "value": "쓰러진 Hunter의 도구·소모품",
+        "statement": "루팅은 쓰러진 Hunter의 도구와 소모품으로 한정되며 소모품과 도구는 피해자에서1개/1충전이 줄고 루팅한 플레이어에게 이전된다고 설명한다. 소모품에는 전설 스킨 변형이 적용된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "You can now only loot a downed Hunter’s Tools and Consumables.\nWhen a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\n"
+          }
+        ]
+      },
+      {
+        "key": "loot-ammo",
+        "subject": "looting",
+        "aspect": "2.10 루팅 제외",
+        "value": "Derringer·Flare Pistol 같은 도구 탄약 제외",
+        "statement": "노트는 Derringer와 Flare Pistol 같은 도구의 탄약은 루팅할 수 없다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "When a Consumable is looted, the downed player will lose that instance of the Consumable, and the looting player will gain it (Legendary Skin variation applies). For Tools, the downed player will lose 1 instance for the looted Tool, and the looting player will gain 1 instance. You will be unable to loot ammo for Tools like the Derringer and Flare Pistol.\n"
+          }
+        ]
+      },
+      {
+        "key": "loot-default",
+        "subject": "looting",
+        "aspect": "2.10 기본 루팅 수량",
+        "value": "가능하면 소모품1·도구1",
+        "statement": "기본적으로 가능할 경우 소모품1개와 도구1충전을 루팅한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "You will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).\n"
+          }
+        ]
+      },
+      {
+        "key": "pack-extra",
+        "subject": "pack",
+        "aspect": "2.10 추가 루팅",
+        "value": "가능하면 도구 또는 소모품1 추가",
+        "statement": "Packmule은 가능할 경우 도구 또는 소모품1개를 추가로 루팅하게 한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "You will loot 1 Consumable and 1 Tool by default if possible. With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible).\n"
+          }
+        ]
+      },
+      {
+        "key": "shadow-catalyst",
+        "subject": "shadow",
+        "aspect": "2.10 특성 조합 효과",
+        "value": "Catalyst와 함께 장착하면 대형 몬스터로 도약",
+        "statement": "두 특성을 모두 장착하면 Meathead·Brute·Ursa Mortis로 Shadow Leap을 사용할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Shadow Leap’s Catalyst Effect\nThe “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises.\n"
+          }
+        ]
+      },
+      {
+        "key": "bots-ranks",
+        "subject": "bots",
+        "aspect": "2.10 입문 매치 구간",
+        "value": "Rank15까지 봇·16~50 혼합",
+        "statement": "Hunter bot 미션은 Bloodline Rank15까지 확장되고16~50에서는 혼합 로비로 진입한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15\nFrom Bloodline Rank 16 until 50, players will now load into mixed lobbies\n"
+          }
+        ]
+      },
+      {
+        "key": "bots-mixed",
+        "subject": "bots",
+        "aspect": "2.10 혼합 로비 구성",
+        "value": "플레이어2팀과 봇팀",
+        "statement": "혼합 로비는 서로 대항하는 플레이어2팀과 여러 봇팀으로 구성되며 적합한 두 번째 플레이어팀이 없으면 봇팀으로 대체된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Mixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams.\nIf no second player team with a fitting Bloodline Rank can be found, it will be replaced by another Hunter bot team.\n"
+          }
+        ]
+      },
+      {
+        "key": "bots-scaling",
+        "subject": "bots",
+        "aspect": "2.10 봇팀 조정",
+        "value": "랭크에 따른 수·규모·강도 증가",
+        "statement": "Bloodline Rank가 높을수록 봇팀의 수·규모·강도가 증가한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Amount, size, and strength of Hunter bot teams increase with higher Bloodline Rank."
+          }
+        ]
+      },
+      {
+        "key": "bots-team",
+        "subject": "bots",
+        "aspect": "2.10 팀 구성 예외",
+        "value": "Rank50 초과 동료는 일반 미션",
+        "statement": "팀에 Bloodline Rank50을 넘는 플레이어가 있으면 일반 미션에 들어간다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "When in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions."
+          }
+        ]
+      },
+      {
+        "key": "bots-low",
+        "subject": "bots",
+        "aspect": "2.10 낮은 MMR 팀 조건",
+        "value": "2성 이하와 Rank15 이하 동료",
+        "statement": "2성 이하 플레이어가 Rank15 이하 동료와 팀을 이루면 Hunter bot 미션에 들어간다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "If a player at 2-Star MMR or lower is in a team with a player up to Bloodline Rank 15, they will load into a Hunter bot Mission."
+          }
+        ]
+      },
+      {
+        "key": "voices-added",
+        "subject": "voices",
+        "aspect": "2.10 음성 추가",
+        "value": "남성2·여성2 추가·총6세트",
+        "statement": "노트는 네 음성 세트를 추가하여 총6세트로 만들고 기존 음성과 강도·크기·타이밍·빈도를 맞췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Introducing additional Hunter voices! We want to increase immersion by having various Hunters voices with varying personalities. We have added four new voice sets, making six total. We matched the new voices to the originals in intensity, volume, timing, and frequency. This way, they should feel familiar, but not make any set of Hunters louder than another. If you miss the old faithful screams, you can switch it in your settings.\nAdded 2 generic male and 2 generic female voices.\n"
+          }
+        ]
+      },
+      {
+        "key": "voices-settings",
+        "subject": "voices",
+        "aspect": "2.10 음성 배정과 설정",
+        "value": "Hunter별 고정·기존 음성만 선택 가능",
+        "statement": "각 Hunter에는 특정 음성이 배정되고 성장형 Hunter도 동일 음성을 유지한다. 설정에서 새 음성을 끄고 기존 음성만 들을 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Every Hunter has a specific voice assigned. The voice stays the same for Hunters with a progression.\nThe new voices can be disabled in the Settings if you only want to hear the original ones.\n"
+          }
+        ]
+      },
+      {
+        "key": "voices-mask",
+        "subject": "voices",
+        "aspect": "2.10 음성 효과",
+        "value": "헬멧·완전 마스크의 미세 효과",
+        "statement": "헬멧 또는 완전한 마스크를 쓴 Hunter에게 미세한 음향 효과가 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "There is a subtle audio effect for Hunters with a helmet or full mask."
+          }
+        ]
+      },
+      {
+        "key": "map-reveal",
+        "subject": "map",
+        "aspect": "2.10 신규 상호작용",
+        "value": "팀 전체에 숨겨진 장소1개 공개",
+        "statement": "Map Fragment는 상호작용하면 팀 전체 지도에 Hidden Location 하나를 드러낸다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.\n"
+          }
+        ]
+      },
+      {
+        "key": "map-spawn",
+        "subject": "map",
+        "aspect": "2.10 생성·사용 규칙",
+        "value": "Scouting Map·Envelope 위치·팀당1회",
+        "statement": "Map Fragment는 보급소 Scouting Map 테이블과 Envelope 생성 위치에 나타날 수 있고 각 상호작용물은 팀당 한 번 사용할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team.\nIt can spawn on the tables where the Scouting Map spawns (at Supply Points) and where Envelopes spawn.\nIt can be used once per team per interactable.\n"
+          }
+        ]
+      },
+      {
+        "key": "supplies",
+        "subject": "update",
+        "aspect": "보급 위치 변경",
+        "value": "지도당 보급 위치 추가",
+        "statement": "노트는 지도당 Military·Medical Supply 각1개,Postal·Clockmaker’s Supply 각2개,Inferno에서만 이용 가능한 Firefighter Supply1개의 가능한 위치를 추가한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Added one new possible location per map for the Military Supply and Medical Supply.\nAdded two new possible locations per map for the Postal Supply and Clockmaker’s Supply.\nAdded one new possible location per map for the Firefighter Supply. Available only during the “Inferno” Time of Day.\n"
+          }
+        ]
+      },
+      {
+        "key": "scarce-ammo",
+        "subject": "update",
+        "aspect": "Military Supply 구성",
+        "value": "Scarce Ammo 교체 상자2개 보장",
+        "statement": "각 Military Supply에는 Scarce Ammo 교체 상자2개가 보장된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Every Military Supply contains two guaranteed Scarce Ammo swap boxes."
+          }
+        ]
+      },
+      {
+        "key": "dial-cash",
+        "subject": "update",
+        "aspect": "Destiny’s Dial 보상 조정",
+        "value": "일반 금전등록기와 동일",
+        "statement": "Destiny’s Dial의 Hunt Dollars 보상이 일반 금전등록기와 같도록 조정됐다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The Destiny’s Dial reward of Hunt Dollars has been adjusted to match that of a normal cash register."
+          }
+        ]
+      },
+      {
+        "key": "tarot-range",
+        "subject": "update",
+        "aspect": "사격장 배치",
+        "value": "일부 Tarot Cards 배치",
+        "statement": "사격장 테이블에서 특정 유형의 Tarot Cards를 찾을 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Tarot Cards in the Shooting Range: Players can now find certain types of Tarot Cards on a table in the Shooting Range."
+          }
+        ]
+      },
+      {
+        "key": "hive-fire",
+        "subject": "update",
+        "aspect": "몬스터 애니메이션",
+        "value": "Hive 화염 사망 추가",
+        "statement": "노트는 Hive의 화염 사망 애니메이션 추가를 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "The Hive has now a fire death animation."
+          }
+        ]
+      },
+      {
+        "key": "cryid-alpha",
+        "subject": "cryid",
+        "aspect": "2.10 도입 단계",
+        "value": "Friends List Alpha",
+        "statement": "CryID Friends List는 플랫폼 친구와 인게임 친구를 한곳에 모으는 Alpha 기능으로 소개된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms.\nThe CryID Friends List brings your existing platform friends and new in-game friends together in one place, allowing you to find, add, and invite other Hunters without needing to add them to your platform's friends list.\nOur aim is to provide a smooth transition from existing platform-based social functionality while introducing new ways to connect and play together.\nThis feature is launching in Alpha, and we'll continue improving and expanding its functionality over future updates based on player feedback.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-identity",
+        "subject": "cryid",
+        "aspect": "식별자 생성",
+        "value": "플랫폼 이름·고유 숫자 자동 생성",
+        "statement": "플랫폼 사용자 이름과 고유 숫자를 사용해 CryID가 자동 생성되며 별도 계정 등록은 필요 없다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "When launching the game, you'll be prompted to create your CryID, which will be generated automatically using your platform username and a unique numerical identifier.\nYour CryID is your unique identity within Hunt, allowing other players to find and add you as a friend.\nNo separate account registration is required.\nYou can view your CryID at any time from your player profile.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-edit",
+        "subject": "cryid",
+        "aspect": "Alpha 변경 제한",
+        "value": "직접 변경 불가·내부팀 지원 필요",
+        "statement": "Alpha에서는 CryID를 사용자가 직접 변경할 수 없고 내부팀의 도움이 필요하며 전용 관리 기능은 후속 업데이트 계획이라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Important: Please ensure you're happy with your current platform username before proceeding with CryID creation, as this will form the basis of your in-game identity. During the Alpha release, you will not be able to change your CryID yourself. Any changes will require assistance from our internal team.\nDedicated CryID account management functionality is planned for a future update, giving players greater control over their in-game identity.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-friends",
+        "subject": "cryid",
+        "aspect": "친구 관리",
+        "value": "플랫폼 친구 표시·CryID 검색·별도 관계",
+        "statement": "기존 플랫폼 친구가 표시되고 다른 플랫폼 플레이어도 CryID로 검색할 수 있지만 플랫폼 친구와 CryID 친구는 별도 관계라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Your existing platform friends will automatically appear in your CryID Friends List.\nFind and add other Hunt players, including those on different platforms, by searching for their CryID.\nEstablish in-game friendships without needing to add players to your platform's friends list.\nManage incoming and outgoing friend requests directly within Hunt.\nAccess player profiles and available social actions directly within the game.\nPlatform friendships and CryID friendships are separate relationships, with certain social actions remaining subject to your platform's functionality, permissions, and privacy settings.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-recent",
+        "subject": "cryid",
+        "aspect": "Recently Played 보존",
+        "value": "최근 만난30명·시간 만료 없음",
+        "statement": "아군과 적군을 포함한 최근 만난30명을 보관하고 새 만남으로 오래된 항목이 교체되며 시간에 따른 만료는 없다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "View players you've encountered during previous Missions based on your Team Details, including both teammates and opponents.\nAccess available player information and social actions directly from the Recently Played list.\nYour 30 most recent player encounters are stored, with older entries automatically replaced as you encounter new players.\nThere is no time-based expiration for players within your Recently Played list.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-invites",
+        "subject": "cryid",
+        "aspect": "초대 기능",
+        "value": "동시 여러 초대·Lobby Codes 유지",
+        "statement": "여러 게임 초대를 병렬로 보내고 인게임에서 관리할 수 있으며 Lobby Codes도 유지된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Send multiple game invitations in parallel, without needing to wait for individual players to respond before inviting another Hunter.\nManage game invitations directly within Hunt.\nInvite compatible players through your CryID Friends List without needing an existing platform friendship.\nLobby Codes remain available, allowing you to invite other Hunters to your lobby without adding them as friends.\n"
+          }
+        ]
+      },
+      {
+        "key": "cryid-compatibility",
+        "subject": "cryid",
+        "aspect": "파티 구성 제한",
+        "value": "기존 크로스플레이·플랫폼·개인정보 제한 적용",
+        "statement": "다른 플랫폼과 소셜 연결은 가능하지만 게임 초대와 파티는 기존 크로스플레이 호환성·플랫폼 권한·개인정보 설정에 따른다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-49dee088465c5e691d48ab3a",
+            "quote": "Whilst the CryID Friends List allows you to connect with players across different platforms, game invitations and party formation remain subject to existing cross-play compatibility, platform permissions and player privacy settings."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "jobId": "job-3f23c5b5a8bc07fd7dfa3156",
+  "sourceHash": "199d499169e50b9dd4a77147a6bdd7186e14aa3a24a61aa5766e7a74e2c65ee9",
+  "reviewedExtractionHash": "62187f19938755114b7aa79b971bc4a3c7bc302de5f2ebb548316bc00ef222cd",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "제목·58111 게시물 범위와 일치하며 무기 자체로 병합하지 않는다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "aim",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "정조준 선호와 개인차라는 작성자 평가를 유지했다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "ammo",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "고속탄 보유량 비교를 작성자 주장으로 한정했다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "rate",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "0.11초 차이의 체감 평가이며 공인 수치로 확정하지 않는다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "reload",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "잔탄 폐기와 쓴 탄 교체를 대비한 작성자의 선호를 반영한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "capacity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "일반 리볼버보다 2발 부족하다는 작성자 평가와 일치한다. 제공 원문과 후보의 AI 의미 검토이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

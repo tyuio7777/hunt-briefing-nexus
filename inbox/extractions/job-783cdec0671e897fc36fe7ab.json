@@ -1,0 +1,238 @@
+{
+  "jobId": "job-783cdec0671e897fc36fe7ab",
+  "sourceHash": "61e3e1e76c4038ca963481cf96c4f5aba9674ffa842125266de1c1b686477522",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-d26e9e7ab2c59e7f90b9ea7d",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Hunt: Showdown 1896 stats tracker The Bayou Roster"
+          }
+        ],
+        "group": "sources",
+        "key": "roster",
+        "kind": "system",
+        "label": "The Bayou Roster",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-de785a598a74d9ea196063ac",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ],
+        "group": "sources",
+        "key": "index",
+        "kind": "system",
+        "label": "The Bayou Index",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-7498e490b9f4411e974caa20",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Contractor adds a Company tab to the dossier"
+          }
+        ],
+        "group": "sources",
+        "key": "contractor",
+        "kind": "topic",
+        "label": "Contractor",
+        "scope": "Bayou Roster 후원 기능 소개"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-0522de88490009b3ed44c422",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Banisher gets up to five\noverlays with 15 art styles"
+          }
+        ],
+        "group": "sources",
+        "key": "banisher",
+        "kind": "topic",
+        "label": "Banisher",
+        "scope": "Bayou Roster 후원 기능 소개"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Contractor adds a Company tab to the dossier"
+          }
+        ],
+        "group": "sources",
+        "key": "company",
+        "kind": "topic",
+        "label": "Company",
+        "scope": "Bayou Roster dossier 탭"
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "서비스 소개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Leaderboard and player stats for Hunt: Showdown 1896"
+          }
+        ],
+        "key": "tracker",
+        "statement": "수집된 Bayou Roster 화면은 Hunt: Showdown 1896 리더보드와 플레이어 통계 서비스로 소개한다.",
+        "subject": "roster",
+        "supersedes": [],
+        "value": "리더보드와 플레이어 통계"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "서비스 소개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Sep 28 The Bayou Index - a knowledge base for Hunt: Showdown 1896"
+          }
+        ],
+        "key": "index-purpose",
+        "statement": "페이지 뉴스는 The Bayou Index를 Hunt: Showdown 1896 지식 기반으로 소개한다.",
+        "subject": "index",
+        "supersedes": [],
+        "value": "Hunt 지식 기반"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "뉴스에 소개된 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates."
+          }
+        ],
+        "key": "achievements",
+        "statement": "11월 17일 뉴스 요약은 Hunter가 업적을 획득한다고 설명한다. 연도나 게임 자체 업적 변경으로 확대하지 않는다.",
+        "subject": "roster",
+        "supersedes": [],
+        "value": "업적"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "뉴스에 소개된 후원 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Hunters now earn achievements, and a paid supporter can share their perks with\nteammates."
+          }
+        ],
+        "key": "perks",
+        "statement": "뉴스 요약은 유료 후원자가 팀원과 혜택을 공유할 수 있다고 설명한다.",
+        "subject": "roster",
+        "supersedes": [],
+        "value": "팀원과 혜택 공유"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "뉴스에 소개된 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Contractor adds a Company tab to the dossier"
+          }
+        ],
+        "key": "company-tab",
+        "statement": "Contractor는 dossier에 Company 탭을 추가한다고 소개된다.",
+        "subject": "contractor",
+        "supersedes": [],
+        "value": "Company 탭"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "뉴스에 소개된 기능",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "Banisher gets up to five\noverlays with 15 art styles"
+          }
+        ],
+        "key": "overlays",
+        "statement": "Banisher는 최대 5개의 오버레이와 15개의 아트 스타일을 제공한다고 소개된다.",
+        "subject": "banisher",
+        "supersedes": [],
+        "value": "최대 5개 오버레이·15개 아트 스타일"
+      },
+      {
+        "applicability": "historical",
+        "aspect": "뉴스에 소개된 언어",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "and both sites read in Portuguese and Italian."
+          }
+        ],
+        "key": "languages",
+        "statement": "뉴스 요약은 두 사이트가 포르투갈어와 이탈리아어를 지원한다고 설명한다.",
+        "subject": "roster",
+        "supersedes": [],
+        "value": "포르투갈어·이탈리아어"
+      },
+      {
+        "key": "period-filter",
+        "subject": "roster",
+        "aspect": "수집 화면의 통계 기간 선택",
+        "value": "시즌별 기간 필터",
+        "statement": "Blood Testament 통계 페이지에는 All-time과 네 시즌의 기간 선택 항목이 표시된다. 시즌 진행 상태나 개별 이용자 순위의 현재성을 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-769fc287339842698567b974",
+            "quote": "All-time 📲 Carrion's Call 🩸 Blood Testament 🛣️ Road to Hell 🔥 Devil's Trail Search hunters by alias or full SteamID"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
