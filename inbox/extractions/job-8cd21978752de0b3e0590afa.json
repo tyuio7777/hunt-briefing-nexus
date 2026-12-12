@@ -1,0 +1,83 @@
+{
+  "jobId": "job-8cd21978752de0b3e0590afa",
+  "sourceHash": "c8f5b66fd1374bd83f880eb3d9bd3a3331cc3644ab0b2c702cfb6cb2c8f3fe86",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "랭케스터 도저히 못쓸정도",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 58107",
+        "entityId": "entity-c1b758d600cd30ef15ad7ba9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-da2065a7eac4d379a2507a03",
+            "quote": "[잡담] 랭케스터 도저히 못쓸정도"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "capacity",
+        "subject": "post",
+        "aspect": "작성자 장탄수 평가",
+        "value": "싱글 4발·페어 8발이 애매하다는 평가",
+        "statement": "작성자는 싱글 4발·페어 8발의 장탄수를 애매하다고 평가한다. 현재 공식 성능 확정이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-da2065a7eac4d379a2507a03",
+            "quote": "장탄수가 싱글4 페어8인게 굉장히 애매함"
+          }
+        ]
+      },
+      {
+        "key": "reload",
+        "subject": "post",
+        "aspect": "작성자 장전 평가",
+        "value": "탄창 소진 후 장전이 느리다는 평가",
+        "statement": "작성자는 탄창을 모두 비우면 장전이 느린 점을 불편해한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-da2065a7eac4d379a2507a03",
+            "quote": "탄창 다 비우면 장전이 느린것도 걸리고 이거 쓰느니"
+          }
+        ]
+      },
+      {
+        "key": "alternative",
+        "subject": "post",
+        "aspect": "작성자 대안 선호",
+        "value": "싱글 스핏파이어·페어 FMJ 체인피스톨",
+        "statement": "작성자는 싱글에는 스핏파이어, 페어에는 FMJ 체인피스톨을 선호한다고 결론 낸다. 보편적 성능 우위로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-da2065a7eac4d379a2507a03",
+            "quote": "싱글로 쓸거면 스핏파이어, 페어로 쓸거면 fmj끼고 체인피스톨 난사\n하는게 더 좋겠다는 결론"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

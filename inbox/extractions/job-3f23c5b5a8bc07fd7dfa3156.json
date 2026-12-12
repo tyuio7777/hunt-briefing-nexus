@@ -1,0 +1,121 @@
+{
+  "jobId": "job-3f23c5b5a8bc07fd7dfa3156",
+  "sourceHash": "199d499169e50b9dd4a77147a6bdd7186e14aa3a24a61aa5766e7a74e2c65ee9",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "렝커스터만의 특장점은 뭐가 있을거 같음?",
+        "kind": "topic",
+        "group": "sources",
+        "scope": "DCInside 공개 게시물 58111",
+        "entityId": "entity-c223bc664a913ecd9a64e4c2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "[잡담] 렝커스터만의 특장점은 뭐가 있을거 같음?모바일에서 작성"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "aim",
+        "subject": "post",
+        "aspect": "작성자 비교 평가",
+        "value": "정조준 선호",
+        "statement": "작성자는 랭커스터의 정조준을 더 낫게 느꼈으나 개인차가 있다고 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "정조준은 차라리 랭커스터가 더 나은감이 있긴 한데 이건 사바사고."
+          }
+        ]
+      },
+      {
+        "key": "ammo",
+        "subject": "post",
+        "aspect": "작성자 탄약 비교 주장",
+        "value": "고속탄 보유량 동일 주장",
+        "statement": "작성자는 고속탄 탄통으로 쓸 때 스핏과 랭커스터의 탄약량이 같다고 주장한다. 공식 수치로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "고속탄 탄통으로 쓸때 탄약도 스핏이나 랭커스터나 양이 똑같고"
+          }
+        ]
+      },
+      {
+        "key": "rate",
+        "subject": "post",
+        "aspect": "작성자 체감 평가",
+        "value": "0.11초 차이를 크게 체감하지 못함",
+        "statement": "작성자는 발사 딜레이 0.11초 차이를 크게 체감하지 못했다고 말한다. 수치 자체의 독립 검증은 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "발사 속도는 나로선 딜레이 0.11초 차이가 크게 체감되진 않았고."
+          }
+        ]
+      },
+      {
+        "key": "reload",
+        "subject": "post",
+        "aspect": "작성자 장전 비교 평가",
+        "value": "스핏 장전 방식 선호",
+        "statement": "작성자는 랭커스터가 잔탄을 버리고 스핏은 쏜 것만 교체한다고 설명하며 스핏의 장전 방식을 선호한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "가격도 거기서 거기인데다 장전 방식은 오히려 잔탄이 남든가 말든가 쿨하게 다 버리는 랭커스터 보단 잔탄 있으면 쏜 것만 교체하는 스핏이 더 낫고."
+          }
+        ]
+      },
+      {
+        "key": "capacity",
+        "subject": "post",
+        "aspect": "작성자 장탄수 평가",
+        "value": "일반 리볼버보다 2발 부족하다는 평가",
+        "statement": "작성자는 랭커스터의 장탄수가 일반 리볼버보다 2발 부족한 점을 열세로 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2e77b751c1a9fbe58214de36",
+            "quote": "특히 랭커스터 장탄수가 일반적인 리볼버 보다 2발이나 부족하다는게 큰 열세인듯."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
