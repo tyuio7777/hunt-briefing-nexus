@@ -1,0 +1,46 @@
+{
+  "jobId": "job-a99ff09c902a80f61bc44246",
+  "sourceHash": "080f6ab94765a022eb5d2cc5810144391b5e685f18c04bb1a702f047c8451627",
+  "reviewedExtractionHash": "0dead45aaf9a93671d2a8126ce6fa455b27f4d75f595fb78250a64ee04cb3221",
+  "review": {
+    "decisions": [
+      {
+        "key": "guide",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 본문 제목·2026.10.28 표기와 게시물 57666이 기존 범위와 일치한다."
+      },
+      {
+        "key": "taker",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 본문이 헤드 테이커를 보상 명칭으로 직접 언급한다. 해당 게시글 범위로 한정되어 다른 회차와 합치지 않는다."
+      },
+      {
+        "key": "turner",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 본문이 헤드 터너를 별도로 언급하며 헤드 테이커와 구별한다. 게시글 보상 명칭 범위가 일치한다."
+      },
+      {
+        "key": "reward-check",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 드랍스 페이지에서 두 보상 획득 여부를 확인하라는 문장과 일치한다. 과거 안내에 귀속되어 현재 이용 가능을 주장하지 않는다."
+      },
+      {
+        "key": "deadline-report",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 10월 30일 금요일 오후 11시 59분과 1주차 종료가 직접 명시된다. 시간대 미상 한계를 유지하고 절대 적용일을 만들지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

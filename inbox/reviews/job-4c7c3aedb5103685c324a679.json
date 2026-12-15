@@ -1,0 +1,25 @@
+{
+  "jobId": "job-4c7c3aedb5103685c324a679",
+  "sourceHash": "4309e65fbf7c726b2e851df479998309554e1946e7c1e565d4216248ad51f577",
+  "reviewedExtractionHash": "e4f44e34e720daea5b3f1942fe8df45a8167b4b30f5e08490da9eb3b82e44478",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 제목과 본문 작성일 2026.11.10이 기존 게시글 범위와 일치한다."
+      },
+      {
+        "key": "pacing-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 스테이지3·배급·시즌 길이에 대한 불만이 본문에 있다. 특정 이벤트 회차나 공식 기간으로 확장하지 않은 당시 의견이다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

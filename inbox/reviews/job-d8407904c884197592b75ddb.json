@@ -1,0 +1,25 @@
+{
+  "jobId": "job-d8407904c884197592b75ddb",
+  "sourceHash": "9600c416d1b3e98cdd36801959ee5924db8f97013475b217ada57f4c8cf4ccfc",
+  "reviewedExtractionHash": "ade4c89598a2e13179b82e5b4d056b28fa6c4e8483ad4497c59bc064b13aa83d",
+  "review": {
+    "decisions": [
+      {
+        "key": "season-question",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 게시물 58155의 제목을 별도 주제로 식별한다. 시즌 자체나 다른 회차로 합치지 않는다."
+      },
+      {
+        "key": "question",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 제목의 질문을 그대로 요약하고 2주로부터 종료일·시즌·공식 예고 부재를 추론하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

@@ -1,0 +1,39 @@
+{
+  "jobId": "job-61da7b33dea44ad0a25fc619",
+  "sourceHash": "6d822764954d1727b74d702a82f3444db575c1d526fa48bbd92fd25ee38dc297",
+  "reviewedExtractionHash": "fd5ba1836842e0739512eaf9d50f4f51836f4d73236e2fb2ac7576a2e3f09708",
+  "review": {
+    "decisions": [
+      {
+        "key": "opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 게시물 58094 제목과 2026.11.22 표기가 기존 의견 주제와 일치한다."
+      },
+      {
+        "key": "advantages",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 중거리 투탭·스핏파이어 대비 연사력·가늠좌 평가를 작성자 의견으로 유지한다. 검증된 현재 수치로 확대하지 않는다."
+      },
+      {
+        "key": "drawbacks",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 탄버리기와 4발이라는 단점 표현이 본문에 직접 있다. 당시 평가로 한정한다."
+      },
+      {
+        "key": "pairing",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 센테리얼과 궁합이 괜찮다는 작성자의 명시적 의견이다. 객관적인 무기 관계로 만들지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

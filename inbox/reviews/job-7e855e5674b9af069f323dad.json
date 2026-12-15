@@ -1,0 +1,123 @@
+{
+  "jobId": "job-7e855e5674b9af069f323dad",
+  "sourceHash": "d18e4cd33653c1bb37c95b8f88e06f6dd3ec8740c695d6174b258834ce01e391",
+  "reviewedExtractionHash": "f61eb7555d4f15b22e29ddab461a052745c008f965624de9f24887c91f81093f",
+  "review": {
+    "decisions": [
+      {
+        "key": "weekly",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 제목과 47th week of 2026이 주간 보고 범위와 일치한다."
+      },
+      {
+        "key": "blood",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 2026-W47 본문에서 Blood Testament 이벤트를 명시한다. 2026 회차와 일치하며 현재 상태는 부여하지 않는다."
+      },
+      {
+        "key": "event-week",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 해당 주간을 11주차로 소개한 팬 사이트 서술과 일치하며 현재 진행 중으로 바꾸지 않았다."
+      },
+      {
+        "key": "news-count",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 설명과 From Crytek 1이 소식 1건 집계를 지지한다."
+      },
+      {
+        "key": "maintenance-report",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 인용 공지가 지역 전환 문제와 패킷 손실의 원인을 데이터센터 긴급 유지보수로 설명한다. 재인용된 당시 설명으로 한정했다."
+      },
+      {
+        "key": "weekly-peak",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 최고 26,667과 Nov 22가 본문에 명시되어 있다. 현재 접속자로 해석하지 않는다."
+      },
+      {
+        "key": "weekly-average",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 average 12,279 표기를 그대로 귀속시킨 역사적 집계다."
+      },
+      {
+        "key": "measurement",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): Steam PC, 30분 간격, 콘솔 제외가 직접 명시된다."
+      },
+      {
+        "key": "daily-16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-20",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-21",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "daily-22",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 주간 제목이 2026년을 명시하며 해당 일자의 peak·average 숫자와 후보의 날짜·수치가 일치한다. 팬 사이트의 당시 Steam 집계로 한정한다."
+      },
+      {
+        "key": "site-status",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 사이트 하단의 비공식·비제휴·비보증 고지가 진술을 지지한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

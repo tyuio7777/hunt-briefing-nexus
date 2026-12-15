@@ -1,0 +1,74 @@
+{
+  "jobId": "job-1a3b8c4759c4e2e09f14e816",
+  "sourceHash": "c3a3a3a58e2d98a240463706116e47adb16ed5c7dc0c65e25e3f315fd86e53ca",
+  "reviewedExtractionHash": "edbc20e4a15a0188405d51647ed916697cea7054820e3550a1eb35e0ef029a12",
+  "review": {
+    "decisions": [
+      {
+        "key": "loadout",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 게시물 57951 제목과 URL이 기존 대상과 일치한다."
+      },
+      {
+        "key": "quiet",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 첫 구성 명칭과 2026.11.12 게시물 범위가 일치한다. 개별 무기 변형으로 단정하지 않는다."
+      },
+      {
+        "key": "sparks-lemat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 둘째 구성 명칭과 게시물 범위가 일치하며 다른 무기 개체와 병합하지 않는다."
+      },
+      {
+        "key": "quiet-cost",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 첫 구성에 102원이라는 무장값이 명시된다. 게임 내 비용 맥락이며 당시 작성자의 표기로 한정한다."
+      },
+      {
+        "key": "quiet-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 프론티어 소음기·밴달의 탄약 및 레버링 목적, 근거리 레버링·중거리 조준 운용이 본문과 일치한다."
+      },
+      {
+        "key": "sparks-cost",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 둘째 구성의 무장값 263원 표기와 일치하고 현재 가격으로 주장하지 않는다."
+      },
+      {
+        "key": "sparks-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 중거리 스팍스, 회복 중 상대 월샷, 근접 르멧 샷건 운용을 작성자 경험으로 요약했다."
+      },
+      {
+        "key": "tools",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 창·붕대 및 교란용 신관·신호탄 선택과 목적이 본문에 직접 있다."
+      },
+      {
+        "key": "shots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 의미 대조(독립 사실 확인 아님): 작은 재생 주사를 피격 후 사용하고 스테미나 주사를 필수로 본다는 당시 개인 선택과 일치한다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
