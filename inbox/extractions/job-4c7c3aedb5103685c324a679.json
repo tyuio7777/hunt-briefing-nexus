@@ -1,0 +1,45 @@
+{
+  "jobId": "job-4c7c3aedb5103685c324a679",
+  "sourceHash": "4309e65fbf7c726b2e851df479998309554e1946e7c1e565d4216248ad51f577",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "이벤트를 겁나 띄엄띄엄 내네 ㅇㅇ",
+        "kind": "topic",
+        "scope": "디시인사이드 공개 게시글 · 2026-11-10",
+        "group": "sources",
+        "entityId": "entity-13560972568eb908da99de8b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-e538ab434a43df1455b122ad",
+            "quote": "이벤트를 겁나 띄엄띄엄 내네 ㅇㅇ"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "pacing-opinion",
+        "subject": "post",
+        "aspect": "작성자의 이벤트 진행 평가",
+        "value": "간격과 시즌 길이에 대한 불만",
+        "statement": "작성자는 당시 스테이지 3도 배급이라고 표현하며 이벤트 간격과 붉은달을 곁들인 시즌의 길이에 불만을 표시했다. 구체적인 이벤트 회차나 공식 기간을 확정하는 근거로 삼지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-e538ab434a43df1455b122ad",
+            "quote": "어차피 이번 스테이지3도 그냥 배급이던데\n띄엄띄엄 내면 양이 늘어나보이나\n붉은달 곁들인 플레인 시즌 3개월 졸라 길다"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

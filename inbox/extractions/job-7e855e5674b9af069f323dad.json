@@ -1,0 +1,307 @@
+{
+  "jobId": "job-7e855e5674b9af069f323dad",
+  "sourceHash": "d18e4cd33653c1bb37c95b8f88e06f6dd3ec8740c695d6174b258834ce01e391",
+  "extraction": {
+    "entities": [
+      {
+        "key": "weekly",
+        "label": "This week in Hunt: Nov 16–22, 2026",
+        "kind": "topic",
+        "scope": "showdown.com.ua 2026-W47",
+        "group": "sources",
+        "entityId": "entity-b4652ff4793c56c31562756d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "This week in Hunt: Nov 16–22, 2026"
+          }
+        ]
+      },
+      {
+        "key": "blood",
+        "label": "Blood Testament",
+        "kind": "event",
+        "scope": "2026",
+        "group": "events",
+        "entityId": "entity-fa0e0cabd8776433c3740a38",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Week of Nov 16–22, 2026 in Hunt: Showdown 1896: 1 news post from Crytek, the 11th week of the Blood Testament event."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "event-week",
+        "subject": "blood",
+        "aspect": "2026-W47 주간 보고",
+        "value": "11주차로 소개",
+        "statement": "팬 사이트의 2026년 11월 16~22일 주간 보고는 Blood Testament를 11주차로 소개했다. 현재 진행 상태를 뜻하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Week of Nov 16–22, 2026 in Hunt: Showdown 1896: 1 news post from Crytek, the 11th week of the Blood Testament event."
+          }
+        ]
+      },
+      {
+        "key": "news-count",
+        "subject": "weekly",
+        "aspect": "주간 Crytek 소식 집계",
+        "value": "1건",
+        "statement": "팬 사이트는 해당 주간 Crytek 소식을 1건으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Week of Nov 16–22, 2026 in Hunt: Showdown 1896: 1 news post from Crytek, the 11th week of the Blood Testament event."
+          }
+        ]
+      },
+      {
+        "key": "maintenance-report",
+        "subject": "weekly",
+        "aspect": "긴급 유지보수 소식 인용",
+        "value": "지역 전환 문제 및 평소보다 높은 패킷 손실",
+        "statement": "주간 보고가 인용한 공지는 일부 플레이어의 지역 전환 문제와 평소보다 높은 패킷 손실을 데이터센터 제공업체의 긴급 유지보수 때문이라고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "⚠️Heads up, Hunters! We know some players may be having trouble switching regions and experiencing higher-than-normal packet loss today. This was caused by emergency maintenance that our data center provider needed to perform…"
+          }
+        ]
+      },
+      {
+        "key": "weekly-peak",
+        "subject": "weekly",
+        "aspect": "주간 Steam 최고 동시접속 집계",
+        "value": "26,667명 · 11월 22일",
+        "statement": "팬 사이트는 해당 주간 Steam 최고 동시접속을 11월 22일 26,667명으로 보고했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "peak 26,667 (Sun, Nov 22) · average 12,279 · ▼ 4% vs the previous week"
+          }
+        ]
+      },
+      {
+        "key": "weekly-average",
+        "subject": "weekly",
+        "aspect": "주간 Steam 평균 집계",
+        "value": "12,279명",
+        "statement": "팬 사이트의 해당 주간 Steam 평균 집계는 12,279명이었다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "peak 26,667 (Sun, Nov 22) · average 12,279 · ▼ 4% vs the previous week"
+          }
+        ]
+      },
+      {
+        "key": "measurement",
+        "subject": "weekly",
+        "aspect": "플레이어 수 측정 범위",
+        "value": "Steam PC · 30분 간격 · 콘솔 제외",
+        "statement": "팬 사이트는 Steam PC 데이터를 30분 간격으로 측정하며 콘솔을 제외한다고 명시했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "daily peak · daily average · Steam (PC) data every 30 min\nSteam (PC) only, consoles not included."
+          }
+        ]
+      },
+      {
+        "key": "daily-16",
+        "subject": "weekly",
+        "aspect": "2026-11-16 Steam 집계",
+        "value": "최고 19,841명 · 평균 11,073명",
+        "statement": "팬 사이트는 2026년 11월 16일 Steam 동시접속을 최고 19,841명, 평균 11,073명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 16: peak 19,841, average 11,073"
+          }
+        ]
+      },
+      {
+        "key": "daily-17",
+        "subject": "weekly",
+        "aspect": "2026-11-17 Steam 집계",
+        "value": "최고 21,791명 · 평균 11,522명",
+        "statement": "팬 사이트는 2026년 11월 17일 Steam 동시접속을 최고 21,791명, 평균 11,522명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 17: peak 21,791, average 11,522"
+          }
+        ]
+      },
+      {
+        "key": "daily-18",
+        "subject": "weekly",
+        "aspect": "2026-11-18 Steam 집계",
+        "value": "최고 20,889명 · 평균 11,208명",
+        "statement": "팬 사이트는 2026년 11월 18일 Steam 동시접속을 최고 20,889명, 평균 11,208명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 18: peak 20,889, average 11,208"
+          }
+        ]
+      },
+      {
+        "key": "daily-19",
+        "subject": "weekly",
+        "aspect": "2026-11-19 Steam 집계",
+        "value": "최고 18,806명 · 평균 10,428명",
+        "statement": "팬 사이트는 2026년 11월 19일 Steam 동시접속을 최고 18,806명, 평균 10,428명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 19: peak 18,806, average 10,428"
+          }
+        ]
+      },
+      {
+        "key": "daily-20",
+        "subject": "weekly",
+        "aspect": "2026-11-20 Steam 집계",
+        "value": "최고 21,434명 · 평균 11,730명",
+        "statement": "팬 사이트는 2026년 11월 20일 Steam 동시접속을 최고 21,434명, 평균 11,730명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 20: peak 21,434, average 11,730"
+          }
+        ]
+      },
+      {
+        "key": "daily-21",
+        "subject": "weekly",
+        "aspect": "2026-11-21 Steam 집계",
+        "value": "최고 24,577명 · 평균 14,379명",
+        "statement": "팬 사이트는 2026년 11월 21일 Steam 동시접속을 최고 24,577명, 평균 14,379명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 21: peak 24,577, average 14,379"
+          }
+        ]
+      },
+      {
+        "key": "daily-22",
+        "subject": "weekly",
+        "aspect": "2026-11-22 Steam 집계",
+        "value": "최고 26,667명 · 평균 15,656명",
+        "statement": "팬 사이트는 2026년 11월 22일 Steam 동시접속을 최고 26,667명, 평균 15,656명으로 집계했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Nov 22: peak 26,667, average 15,656"
+          }
+        ]
+      },
+      {
+        "key": "site-status",
+        "subject": "weekly",
+        "aspect": "출처 성격",
+        "value": "비공식 팬 사이트",
+        "statement": "해당 사이트는 Crytek의 제휴 또는 보증을 받지 않은 비공식 팬 사이트라고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-54d69def70d8c0152d0fc940",
+            "quote": "Unofficial fan site. Not affiliated with or endorsed by Crytek GmbH."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "jobId": "job-1a3b8c4759c4e2e09f14e816",
+  "sourceHash": "c3a3a3a58e2d98a240463706116e47adb16ed5c7dc0c65e25e3f315fd86e53ca",
+  "extraction": {
+    "entities": [
+      {
+        "key": "loadout",
+        "label": "이쯤에서 적어보는 내 로드아웃",
+        "kind": "topic",
+        "scope": "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=57951&page=1",
+        "group": "sources",
+        "entityId": "entity-8c1f2052f155bb88e7f9f26c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "이쯤에서 적어보는 내 로드아웃"
+          }
+        ]
+      },
+      {
+        "key": "quiet",
+        "label": "소음기 + 아음속",
+        "kind": "topic",
+        "scope": "DCInside 57951 · 2026-11-12 게시글",
+        "group": "equipment",
+        "entityId": "entity-03e4b3944cbf28431fbfdaab",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "1. 소음기 + 아음속 (무장값 102원)"
+          }
+        ]
+      },
+      {
+        "key": "sparks-lemat",
+        "label": "스팍스 + 르멧",
+        "kind": "topic",
+        "scope": "DCInside 57951 · 2026-11-12 게시글",
+        "group": "equipment",
+        "entityId": "entity-f63e2941e69c477d2d6a7fd1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "2. 스팍스 + 르멧 (무장값 263원)"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "quiet-cost",
+        "subject": "quiet",
+        "aspect": "작성자 기재 무장값",
+        "value": "102원",
+        "statement": "작성자는 소음기+아음속 구성의 무장값을 102원이라고 기재했다. 당시 게시글의 게임 내 비용 표기이며 현재 가격으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "1. 소음기 + 아음속 (무장값 102원)"
+          }
+        ]
+      },
+      {
+        "key": "quiet-use",
+        "subject": "quiet",
+        "aspect": "작성자의 구성과 운용",
+        "value": "프론티어 소음기와 밴달 · 레버링 및 중거리 조준",
+        "statement": "작성자는 주로 프론티어 소음기를 사용하고 탄약과 레버링 공유를 위해 밴달을 들었다고 설명했다. 근거리에 레버링, 중거리에 조준 사격을 사용했다고 밝혔다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "주로 프론티어 소음기를 사용하고 밴달은 총알 더 챙기고 레버링 공유하려고 들었음\n근거리에서는 레버링으로 싸우고 중거리 정도되면 줌 키고 헤드 따기 함"
+          }
+        ]
+      },
+      {
+        "key": "sparks-cost",
+        "subject": "sparks-lemat",
+        "aspect": "작성자 기재 무장값",
+        "value": "263원",
+        "statement": "작성자는 스팍스+르멧 구성의 무장값을 263원이라고 기재했다. 현재 가격으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "2. 스팍스 + 르멧 (무장값 263원)"
+          }
+        ]
+      },
+      {
+        "key": "sparks-use",
+        "subject": "sparks-lemat",
+        "aspect": "작성자의 무장 운용",
+        "value": "스팍스 중거리 · 르멧 월샷 및 근접 샷건",
+        "statement": "작성자는 스팍스로 중거리를 대응하고 상대가 회복하러 숨으면 르멧 월샷, 근접하면 르멧 샷건을 사용한다고 설명했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "스팍스로 중거리 커버하고 피 감으려고 숨으면 르멧으로 월샷 때리고\n근접으로 붙었다고 하면 르멧 샷건 쓰는 편임"
+          }
+        ]
+      },
+      {
+        "key": "tools",
+        "subject": "loadout",
+        "aspect": "작성자의 도구 선택",
+        "value": "창·붕대·교란용 신관·신호탄",
+        "statement": "작성자는 창과 붕대를 필수로 들고, 교란용 신관은 활용도 때문에, 신호탄은 시체를 태우기 위해 챙긴다고 밝혔다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "창 붕대는 필수로 들고 감. 이유는 잘알겠지\n그리고 나는 빠르게 피 채우고 다시 붙어서 교전하는 편이라 큰 주사 하나 보다는 작은 주사로 여러 개 챙기는 편\n교란용 신관은 활용도가 높아서 챙기고, 신호탄은 시체 태우기 용으로 매번 챙기고,"
+          }
+        ]
+      },
+      {
+        "key": "shots",
+        "subject": "loadout",
+        "aspect": "작성자의 주사 선택",
+        "value": "작은 재생 주사 · 스테미나 주사기",
+        "statement": "작성자는 작은 재생 주사 하나를 피격 후 사용하며 스테미나 주사기를 필수로 생각한다고 밝혔다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2229c61e3d7cca674e069c1",
+            "quote": "재생 주사는 큰 거는 너무 투 머치라고 생각함. 그래서 작은 거 하나 챙겨서 한대 맞고 뒤늦게 꼽는 편\n스테미나 주사기는 필수라고 생각함"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

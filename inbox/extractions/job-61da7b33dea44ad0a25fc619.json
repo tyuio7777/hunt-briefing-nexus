@@ -1,0 +1,83 @@
+{
+  "jobId": "job-61da7b33dea44ad0a25fc619",
+  "sourceHash": "6d822764954d1727b74d702a82f3444db575c1d526fa48bbd92fd25ee38dc297",
+  "extraction": {
+    "entities": [
+      {
+        "key": "opinion",
+        "label": "랭커스터 좋은데?",
+        "kind": "topic",
+        "scope": "DCInside 58094 · 2026-11-22 게시글",
+        "group": "equipment",
+        "entityId": "entity-ce2c04357800e9fd8d9a34aa",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-842210bff110d35ea4fdf4a8",
+            "quote": "랭커스터 좋은데?"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "advantages",
+        "subject": "opinion",
+        "aspect": "작성자의 랭커스터 장점 평가",
+        "value": "중거리 두 발 피해·스핏파이어 대비 연사력·가늠좌",
+        "statement": "작성자는 랭커스터의 장점을 웬만한 중거리에서 두 발로 처치하는 피해, 스핏파이어보다 빠른 연사력, 쏘기 좋은 가늠좌로 평가했다. 검증된 무기 수치나 현재 성능으로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-842210bff110d35ea4fdf4a8",
+            "quote": "장점:웬만한 중거리안에서 투탭나면 바로 죽는 데미지\n스핏파이어보다 꽤 빠른 연사력\n쏘기좋은 가늠좌"
+          }
+        ]
+      },
+      {
+        "key": "drawbacks",
+        "subject": "opinion",
+        "aspect": "작성자의 랭커스터 단점 평가",
+        "value": "탄버리기·4발",
+        "statement": "작성자는 랭커스터의 단점으로 탄버리기와 4발 구성을 언급했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-842210bff110d35ea4fdf4a8",
+            "quote": "대신에 이만큼 메리트준만큼 탄버리기, 4발짜리 단점준듯"
+          }
+        ]
+      },
+      {
+        "key": "pairing",
+        "subject": "opinion",
+        "aspect": "작성자의 조합 선호",
+        "value": "센테리얼과의 조합 호평",
+        "statement": "작성자는 랭커스터가 충분히 쓸 만하고 특히 센테리얼과의 궁합이 괜찮다고 평가했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-842210bff110d35ea4fdf4a8",
+            "quote": "개인적으로는 충분히 쓸만한듯. 특히 센테리얼하고 궁합이 ㄱㅊ은듯"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

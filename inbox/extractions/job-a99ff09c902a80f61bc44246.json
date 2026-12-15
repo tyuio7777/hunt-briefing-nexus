@@ -1,0 +1,94 @@
+{
+  "jobId": "job-a99ff09c902a80f61bc44246",
+  "sourceHash": "080f6ab94765a022eb5d2cc5810144391b5e685f18c04bb1a702f047c8451627",
+  "extraction": {
+    "entities": [
+      {
+        "key": "guide",
+        "label": "한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법",
+        "kind": "topic",
+        "scope": "DCInside 57666 · 2026-10-28 게시글",
+        "group": "sources",
+        "entityId": "entity-fb403d469db3172e3f7bdbe0",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-210ff4c2ce0b79287ba3a531",
+            "quote": "한국에서 트위치 구독 뚫고 헤드 테이커/터너 받는법"
+          }
+        ]
+      },
+      {
+        "key": "taker",
+        "label": "헤드 테이커",
+        "kind": "topic",
+        "scope": "DCInside 57666의 구독 드랍스 보상 명칭",
+        "group": "events",
+        "entityId": "entity-c2101d9510fb066fe81bd00e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-210ff4c2ce0b79287ba3a531",
+            "quote": "성공하면 그냥 혼자 조용히 ㄱㅇㄷ! 하고 헤드 터너와 헤드 테이커를 즐기면 됨."
+          }
+        ]
+      },
+      {
+        "key": "turner",
+        "label": "헤드 터너",
+        "kind": "topic",
+        "scope": "DCInside 57666의 구독 드랍스 보상 명칭",
+        "group": "events",
+        "entityId": "entity-95a1b8d038afb49d1a64dedb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-210ff4c2ce0b79287ba3a531",
+            "quote": "성공하면 그냥 혼자 조용히 ㄱㅇㄷ! 하고 헤드 터너와 헤드 테이커를 즐기면 됨."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "reward-check",
+        "subject": "guide",
+        "aspect": "구독 보상 확인 안내",
+        "value": "헤드 테이커/헤드 터너 획득 여부 확인",
+        "statement": "게시글은 구독 후 드랍스 페이지에서 헤드 테이커와 헤드 터너 획득 여부를 확인하라고 안내했다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-210ff4c2ce0b79287ba3a531",
+            "quote": "더 확실한건 드랍스 페이지 가서 헤드 테이커/헤드 터너 획득됐는지 확인해보는 거."
+          }
+        ]
+      },
+      {
+        "key": "deadline-report",
+        "subject": "guide",
+        "aspect": "작성 당시 구독 드랍스 종료 안내",
+        "value": "10월 30일 금요일 오후 11시 59분 · 시간대 미명시",
+        "statement": "게시글은 구독 드랍스가 캠페인 1주차 끝인 10월 30일 금요일 오후 11시 59분 종료된다고 안내했다. 시간대가 명시되지 않아 절대 시각과 현재 이용 가능 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-210ff4c2ce0b79287ba3a531",
+            "quote": "구독 드랍스는 10월 30일 금요일 오후 11시 59분, 드랍스 캠페인 1주차 끝날때 종료되니 만약 얻고 싶은 훈따들 있으면 꼭꼭꼭 미리 해놔라"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
