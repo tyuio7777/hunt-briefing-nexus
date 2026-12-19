@@ -1,0 +1,396 @@
+{
+  "jobId": "job-ec47fb1d484b99c625efbd96",
+  "sourceHash": "6959f51a3f84da894aafc2e363b0db289bc6014a134f998cebd3b328af756972",
+  "reviewedExtractionHash": "4ae70ce2b2ccf9846909046b0ba0c43a274421b93fc0390bacb12e8ca8e8ea15",
+  "review": {
+    "decisions": [
+      {
+        "key": "hotfix-deployed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "배포 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hotfix-downtime",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "배포 방식: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hotfix-download",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "다운로드 크기: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hotfix-restart",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "클라이언트 안내: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "recovery-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1 사용 조건 변경: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "vitality-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1 사용 조건 변경: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "weak-vitality-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1 사용 조건 변경: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "recovery-full-health",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1 최대 체력 사용: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 1: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 2: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 3: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 4: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 5: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 6: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 7: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 8: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 9: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 10: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 11: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 12: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 13: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 14: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 15: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 16: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 17: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 18: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-fix-19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "수정 공지: 19: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch-open-issue",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "미해결 문제 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "dlc-availability",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "판매 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "tree-map-basis",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "가이드 출처 설명: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "tree-map-pois",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "가이드 작성자 주장: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hotfix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1.1: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "patch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10.1: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "recovery",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Recovery Shot: 원문에 명칭과 대상 유형이 나타나며 Consumable 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "vitality",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Vitality Shot: 원문에 명칭과 대상 유형이 나타나며 Consumable 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "weak-vitality",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Weak Vitality shot: 원문에 명칭과 대상 유형이 나타나며 Consumable 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "quick-draw",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Quick Draw: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "riggins",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sgt. Riggins: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Pearl of the Bayou: 원문에 명칭과 대상 유형이 나타나며 DLC 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-hunter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl: 원문에 명칭과 대상 유형이 나타나며 Legendary Hunter 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Keystone: 원문에 명칭과 대상 유형이 나타나며 Marathon Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose: 원문에 명칭과 대상 유형이 나타나며 New Army Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Plantation Rose: Swift: 원문에 명칭과 대상 유형이 나타나며 New Army Swift Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Noxious Emerald: 원문에 명칭과 대상 유형이 나타나며 Poison Bomb Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl: 원문에 명칭과 대상 유형이 나타나며 Player Profile Avatar 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Mourning Pearl: 원문에 명칭과 대상 유형이 나타나며 Player Profile Frame 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "tree-map",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Carrion's call Christmas Tree Map: 원문에 명칭과 대상 유형이 나타나며 Steam 가이드 · chorny 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-hunter-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mourning-hunter-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "keystone-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rose-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-swift-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "rose-swift-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "emerald-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-avatar-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mourning-avatar-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mourning-frame-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "mourning-frame-in-dlc: 본문의 구성·보상 목록이 양 끝 대상의 관계를 명시한다. 단순 동시 언급으로 만든 관계가 아니다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

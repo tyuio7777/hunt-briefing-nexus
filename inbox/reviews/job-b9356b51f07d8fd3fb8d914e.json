@@ -1,0 +1,557 @@
+{
+  "jobId": "job-b9356b51f07d8fd3fb8d914e",
+  "sourceHash": "ae74f55758d249713c06bebeeecc1993b6ce8e348763af09f12c2ab6892a56c5",
+  "reviewedExtractionHash": "663577a045e119af120ff0d87b9aa60bd1f35420024ac4a3b8439df6839de299",
+  "review": {
+    "decisions": [
+      {
+        "key": "cryid-registration",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 계정 등록: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-change",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: Alpha 변경 제한: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-platform-friends",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 플랫폼 친구 표시: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-social-crossplatform",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 플랫폼 간 친구 검색: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-separate-friendships",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 친구 관계 구분: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-recent-count",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 최근 플레이어 목록: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-recent-expiry",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 최근 플레이어 보존: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-parallel-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 동시 초대: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-lobbycodes",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 로비 코드: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-crossplay",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 크로스플레이 제한: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-categories",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 목록 분류: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-appear-offline",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 오프라인 표시: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-block-matchmaking",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 차단 제한: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid-future-management",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Alpha 안내: 향후 기능 계획: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-half",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 표시 간격: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-percent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 구간 정의: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-example",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 구간 예시: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr-unchanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 실제 MMR: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "water-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "grunts-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bloodskin-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bileweaver-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "immolators-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bats-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "meatheads-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "scrapbeak-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bots-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "drilling-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-marksman-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-lance-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "frag-arrows-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "krag-silencer-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "tarot-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "firstaid-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "fidget-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bow-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "sticky-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "ranger-swift-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "fusees-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "divine-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "archaeologist-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 수정 공지: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "necrosis-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 시각 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bone-broth-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 시각 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "springfield-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 애니메이션 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "officer-deadeye-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 애니메이션 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "pennyshot-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 애니메이션 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "dolch-precision-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "2.10 애니메이션 수정: 해당 원문 문장의 의미와 조건·수치를 대조했다. 출처에 귀속된 당시 설명이며 현재 적용이나 추가 날짜를 단정하지 않는다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "CryID: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "MMR: 원문에 명칭과 대상 유형이 나타나며 별 표시 · Update 2.10 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Water Bottle: 원문에 명칭과 대상 유형이 나타나며 장비 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "grunts",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Grunts: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bloodskin: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bileweaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bileweaver: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "immolators",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Immolators: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bats: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "meatheads",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Meatheads: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "scrapbeak",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Scrapbeak: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunter bot: 원문에 명칭과 대상 유형이 나타나며 신규 플레이어 미션 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "drilling",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Drilling: 원문에 명칭과 대상 유형이 나타나며 기본형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "lemat-marksman",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "LeMat Carbine Marksman: 원문에 명칭과 대상 유형이 나타나며 Marksman 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bomb-lance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bomb Lance: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "frag-arrows",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Frag Arrows: 원문에 명칭과 대상 유형이 나타나며 탄약 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "krag-silencer",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Krag Silencer: 원문에 명칭과 대상 유형이 나타나며 Silencer 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "tarot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Tarot Cards: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "firstaid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "First Aid Kits: 원문에 명칭과 대상 유형이 나타나며 치료 도구 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "fidget",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fidget Blade: 원문에 명칭과 대상 유형이 나타나며 Throwing Knives Equipment Animation 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunting Bow: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "sticky",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Sticky Bomb: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "ranger-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Ranger 73 Swift: 원문에 명칭과 대상 유형이 나타나며 Swift 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "fusees",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Fusees: 원문에 명칭과 대상 유형이 나타나며 도구 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "divine",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Divine Submission: 원문에 명칭과 대상 유형이 나타나며 Railroad Hammer Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "archaeologist",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Archaeologist: 원문에 명칭과 대상 유형이 나타나며 명시된 대상 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "necrosis",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Necrosis: 원문에 명칭과 대상 유형이 나타나며 Hive Bomb Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bone-broth",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bone Broth: 원문에 명칭과 대상 유형이 나타나며 Hive Bomb Skin 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "springfield",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Springfield 1866: 원문에 명칭과 대상 유형이 나타나며 기본형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "officer-deadeye",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Officer Carbine Deadeye: 원문에 명칭과 대상 유형이 나타나며 Deadeye 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "pennyshot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Derringer Pennyshot: 원문에 명칭과 대상 유형이 나타나며 Pennyshot 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "dolch-precision",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Dolch 96 Precision: 원문에 명칭과 대상 유형이 나타나며 Precision 변형 범위를 확인했다. 동명이거나 다른 변형인 항목과 합치지 않았다. AI 의미 대조이며 독립적 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
