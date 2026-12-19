@@ -1,0 +1,2478 @@
+{
+  "jobId": "job-8060dde1fee8f72fa060b144",
+  "sourceHash": "ae74f55758d249713c06bebeeecc1993b6ce8e348763af09f12c2ab6892a56c5",
+  "extraction": {
+    "entities": [
+      {
+        "key": "hotfix",
+        "label": "2.10.1.1",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We have deployed update 2.10.1.1"
+          }
+        ]
+      },
+      {
+        "key": "patch",
+        "label": "2.10.1",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "2.10.1 Patch Notes"
+          }
+        ]
+      },
+      {
+        "key": "recovery",
+        "label": "Recovery Shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "vitality",
+        "label": "Vitality Shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "weak-vitality",
+        "label": "Weak Vitality shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "quick-draw",
+        "label": "The Quick Draw",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-02d9c6971a94afaa9d9962a9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue causing the coat and part of the body of the Legendary Hunter “The Quick Draw” to disappear in the lobby"
+          }
+        ]
+      },
+      {
+        "key": "riggins",
+        "label": "Sgt. Riggins",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where Sgt. Riggins didn’t have the “masked” voice set"
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue when player becomes blocked from exiting CryID panel while searching for a Soul Survivor Mission"
+          }
+        ]
+      },
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-hunter",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "scope": "Legendary Hunter",
+        "group": "world",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Mourning Pearl (Legendary Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "scope": "Marathon Skin",
+        "group": "equipment",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Keystone (Marathon)"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "scope": "New Army Skin",
+        "group": "equipment",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Plantation Rose (New Army)"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "scope": "New Army Swift Skin",
+        "group": "equipment",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Plantation Rose: Swift (New Army Swift)"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "scope": "Poison Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Noxious Emerald (Poison Bomb)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Avatar",
+        "group": "equipment",
+        "entityId": "entity-3d58bbbab56edecb9172abf8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Mourning Pearl (Avatar)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Frame",
+        "group": "equipment",
+        "entityId": "entity-22a04912b5d633137c5983e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "dll-notice",
+        "label": "Temporary solution for players with blocked DLLs",
+        "kind": "topic",
+        "scope": "Steam 공지 · Update 2.10",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "UPDATED: Temporary solution for players with blocked DLLs"
+          }
+        ]
+      },
+      {
+        "key": "patch210",
+        "label": "2.10 Carrion's Call Patch Notes",
+        "kind": "update",
+        "scope": "Steam 패치 노트 · Update 2.10",
+        "group": "updates",
+        "entityId": "entity-2ae4195b145cc6e73033a7d6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "2.10 Carrion's Call Patch Notes"
+          }
+        ]
+      },
+      {
+        "key": "vulture",
+        "label": "The Vulture",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-8acca70c4799f31e5c4abdd3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Carrion’s Call is live now! The Vulture has arrived, and he’s ready to take back what was stolen from him."
+          }
+        ]
+      },
+      {
+        "key": "winter",
+        "label": "Winter’s Gift",
+        "kind": "event",
+        "scope": "Carrion's Call · 2026년 12월 공동 이벤트",
+        "group": "events",
+        "entityId": "entity-aa76a27319392f7d6d7c33eb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026"
+          }
+        ]
+      },
+      {
+        "key": "lawless",
+        "label": "Lawless Noon",
+        "kind": "event",
+        "scope": "Carrion's Call · Story Challenge",
+        "group": "events",
+        "entityId": "entity-0be8d9ba54172327834ba66e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Lawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman."
+          }
+        ]
+      },
+      {
+        "key": "antonia-bandito",
+        "label": "Antonia Higuera: Bandito",
+        "kind": "character",
+        "scope": "Lawless Noon 보상 · Antonia Higuera: Bandito",
+        "group": "world",
+        "entityId": "entity-8e083867a5057f5a0deb330a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Antonia Higuera: Bandito (Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "oliver-bandito",
+        "label": "Oliver Whitman: Bandito",
+        "kind": "character",
+        "scope": "Lawless Noon 보상 · Oliver Whitman: Bandito",
+        "group": "world",
+        "entityId": "entity-16de83a436b74734a444e15b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Oliver Whitman: Bandito (Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "partners",
+        "label": "Partners In Crime",
+        "kind": "topic",
+        "scope": "Lawless Noon 보상 · Partners In Crime",
+        "group": "equipment",
+        "entityId": "entity-31795517e81dbf046ffcb359",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Partners In Crime (Player Profile Avatar)"
+          }
+        ]
+      },
+      {
+        "key": "widower",
+        "label": "Widower",
+        "kind": "topic",
+        "scope": "Lawless Noon 보상 · Widower",
+        "group": "equipment",
+        "entityId": "entity-65b8f600303cedf469584d0f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Widower (Conversion)"
+          }
+        ]
+      },
+      {
+        "key": "bandito-title",
+        "label": "Bandito",
+        "kind": "topic",
+        "scope": "Lawless Noon 보상 · Bandito",
+        "group": "equipment",
+        "entityId": "entity-3f8063d006e1479cd9b48b73",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Bandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "heavy-knife",
+        "label": "Heavy Knife",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-e28c38a29c794519cbbab046",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20"
+          }
+        ]
+      },
+      {
+        "key": "lancaster-cleaver",
+        "label": "Lancaster Cleaver",
+        "kind": "weapon",
+        "scope": "Cleaver 변형",
+        "group": "equipment",
+        "entityId": "entity-b371e646211b98d958dcca3a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20"
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "label": "Knife",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-67254d3df73a09e50e1aff2f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13"
+          }
+        ]
+      },
+      {
+        "key": "mako-claw",
+        "label": "Mako Claw",
+        "kind": "weapon",
+        "scope": "Claw 변형",
+        "group": "equipment",
+        "entityId": "entity-8aa0053fd0cafa1ff9deac53",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage."
+          }
+        ]
+      },
+      {
+        "key": "bomb-lance",
+        "label": "Bomb Lance",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225"
+          }
+        ]
+      },
+      {
+        "key": "lemat-pistol",
+        "label": "LeMat Pistol",
+        "kind": "weapon",
+        "scope": "Pistol",
+        "group": "equipment",
+        "entityId": "entity-0971ed2a3381278291a8f7ac",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345"
+          }
+        ]
+      },
+      {
+        "key": "nitro",
+        "label": "Nitro Express",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-230333cedea62d5b5a5177c1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m"
+          }
+        ]
+      },
+      {
+        "key": "avtomat",
+        "label": "Mosin-Nagant M1891 Avtomat",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-83aaae97069fc215570fc8fc",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850"
+          }
+        ]
+      },
+      {
+        "key": "beetle",
+        "label": "Stalker Beetle",
+        "kind": "topic",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-a3aae05280b9ff6a7e3a3fc6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35"
+          }
+        ]
+      },
+      {
+        "key": "packmule",
+        "label": "Packmule",
+        "kind": "trait",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-89397c1abc00e2644b3d331a",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible)."
+          }
+        ]
+      },
+      {
+        "key": "hive",
+        "label": "Hive",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-86019caf322faa300e3a9031",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Hive has now a fire death animation."
+          }
+        ]
+      },
+      {
+        "key": "bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "scope": "신규 플레이어 미션",
+        "group": "world",
+        "entityId": "entity-66f04fc683aa1b3bdae671d2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15"
+          }
+        ]
+      },
+      {
+        "key": "voices",
+        "label": "Hunter Voices",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-aacebcb9b311633fcbc68848",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices!"
+          }
+        ]
+      },
+      {
+        "key": "tarot",
+        "label": "Tarot Cards",
+        "kind": "topic",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-fc621c89758737818dfd7854",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Tarot Cards in the Shooting Range: Players can now find certain types of Tarot Cards on a table in the Shooting Range."
+          }
+        ]
+      },
+      {
+        "key": "military",
+        "label": "Military Supply",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-e71c210a083e01ced28bf456",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Every Military Supply contains two guaranteed Scarce Ammo swap boxes."
+          }
+        ]
+      },
+      {
+        "key": "medical",
+        "label": "Medical Supply",
+        "kind": "location",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-86ec1a3587d08695a5e1bb00",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added one new possible location per map for the Military Supply and Medical Supply."
+          }
+        ]
+      },
+      {
+        "key": "clockmaker",
+        "label": "Clockmaker’s Supply",
+        "kind": "location",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-686ac09dda782fcc5441354b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added two new possible locations per map for the Postal Supply and Clockmaker’s Supply."
+          }
+        ]
+      },
+      {
+        "key": "firefighter",
+        "label": "Firefighter Supply",
+        "kind": "location",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-bb822651732df428ded93a53",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added one new possible location per map for the Firefighter Supply. Available only during the “Inferno” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "dial",
+        "label": "Destiny’s Dial",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-a917f0af6084c6bee58e2243",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Destiny’s Dial reward of Hunt Dollars has been adjusted to match that of a normal cash register."
+          }
+        ]
+      },
+      {
+        "key": "map-fragment",
+        "label": "Map Fragment",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-ffbc034f050cd10714df041f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team."
+          }
+        ]
+      },
+      {
+        "key": "looting",
+        "label": "Looting",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-cd89d358fff69660bf76fdf6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Looting Adjustments\nYou can now only loot a downed Hunter’s Tools and Consumables."
+          }
+        ]
+      },
+      {
+        "key": "shadow",
+        "label": "Shadow Leap",
+        "kind": "trait",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-3909565725bca584bde199bd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Shadow Leap” Trait can now synergize with the “Catalyst” Trait"
+          }
+        ]
+      },
+      {
+        "key": "catalyst",
+        "label": "Catalyst",
+        "kind": "trait",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-f4bda4527c25fc3c0119c667",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Shadow Leap” Trait can now synergize with the “Catalyst” Trait"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "hotfix-deployed",
+        "subject": "hotfix",
+        "aspect": "배포 공지",
+        "value": "Steam 공지는 2.10.1.1을 배포했다고 설명한다. 정확한 적용일과 현재 최신 버전 여부는 확정하지 않는다.",
+        "statement": "Steam 공지는 2.10.1.1을 배포했다고 설명한다. 정확한 적용일과 현재 최신 버전 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We have deployed update 2.10.1.1"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-downtime",
+        "subject": "hotfix",
+        "aspect": "배포 방식",
+        "value": "2.10.1.1 공지는 서버 중단이 필요하지 않다고 안내한다.",
+        "statement": "2.10.1.1 공지는 서버 중단이 필요하지 않다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We have deployed update 2.10.1.1\n- No downtime required"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-download",
+        "subject": "hotfix",
+        "aspect": "다운로드 크기",
+        "value": "2.10.1.1 공지는 220 MB 다운로드가 필요하다고 안내한다.",
+        "statement": "2.10.1.1 공지는 220 MB 다운로드가 필요하다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We have deployed update 2.10.1.1\n- No downtime required\n- Small download required (220 MB)"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-restart",
+        "subject": "hotfix",
+        "aspect": "클라이언트 안내",
+        "value": "2.10.1.1 공지는 최신 버전 연결을 위해 게임 클라이언트 재시작을 권한다.",
+        "statement": "2.10.1.1 공지는 최신 버전 연결을 위해 게임 클라이언트 재시작을 권한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We recommend restarting your game client to ensure you're connected to the latest version."
+          }
+        ]
+      },
+      {
+        "key": "recovery-use",
+        "subject": "recovery",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Recovery Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Recovery Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "vitality-use",
+        "subject": "vitality",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Vitality Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Vitality Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "weak-vitality-use",
+        "subject": "weak-vitality",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Weak Vitality shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Weak Vitality shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "recovery-full-health",
+        "subject": "recovery",
+        "aspect": "2.10.1 최대 체력 사용",
+        "value": "2.10.1 패치 노트는 최대 체력에서 Recovery Shot을 사용하면 마지막 체력 칸에 통상적인 Charcoal Effect가 적용되지 않는다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 최대 체력에서 Recovery Shot을 사용하면 마지막 체력 칸에 통상적인 Charcoal Effect가 적용되지 않는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Using a Recovery Shot when at full health will not inflict your last Health Chunk with a Charcoal Effect like it normally would."
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-1",
+        "subject": "patch",
+        "aspect": "수정 공지: 1",
+        "value": "2.10.1 패치 노트는 D-pad 단축키 재지정 중 현재 선택 대신 이전 강조 항목이 지정되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 D-pad 단축키 재지정 중 현재 선택 대신 이전 강조 항목이 지정되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where, when re-assigning a D-pad shortcut and trying to highlight, the previously highlighted item is assigned instead of the current selection"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-2",
+        "subject": "patch",
+        "aspect": "수정 공지: 2",
+        "value": "2.10.1 패치 노트는 Microsoft Store 버전 시작 시 DLL 오류를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Microsoft Store 버전 시작 시 DLL 오류를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue with DLL error on startup for Microsoft Store"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-3",
+        "subject": "patch",
+        "aspect": "수정 공지: 3",
+        "value": "2.10.1 패치 노트는 The Quick Draw의 코트와 신체 일부가 로비에서 사라지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 The Quick Draw의 코트와 신체 일부가 로비에서 사라지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue causing the coat and part of the body of the Legendary Hunter “The Quick Draw” to disappear in the lobby"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-4",
+        "subject": "patch",
+        "aspect": "수정 공지: 4",
+        "value": "2.10.1 패치 노트는 Soul Survivor 미션 검색 중 CryID 패널에서 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Soul Survivor 미션 검색 중 CryID 패널에서 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue when player becomes blocked from exiting CryID panel while searching for a Soul Survivor Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-5",
+        "subject": "patch",
+        "aspect": "수정 공지: 5",
+        "value": "2.10.1 패치 노트는 최근 플레이어 목록의 차단된 플레이어에게 친구 요청 버튼이 표시되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 최근 플레이어 목록의 차단된 플레이어에게 친구 요청 버튼이 표시되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue when the Friend Request button would be present for a Blocked Player in Recent Players"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-6",
+        "subject": "patch",
+        "aspect": "수정 공지: 6",
+        "value": "2.10.1 패치 노트는 미션을 떠난 뒤 사망 화면에서 로비로 돌아갈 때 CryCloud 오류가 표시되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션을 떠난 뒤 사망 화면에서 로비로 돌아갈 때 CryCloud 오류가 표시되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue causing a CryCloud error pop up to appear on loading back to the lobby from the Death Screen after players leave Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-7",
+        "subject": "patch",
+        "aspect": "수정 공지: 7",
+        "value": "2.10.1 패치 노트는 미션에서 로비로 돌아온 뒤 팀을 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션에서 로비로 돌아온 뒤 팀을 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue making it impossible to leave team after unloading from a Mission back to Lobby"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-8",
+        "subject": "patch",
+        "aspect": "수정 공지: 8",
+        "value": "2.10.1 패치 노트는 Region Unavailable 팝업을 닫으면 지역 핑이 사라지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Region Unavailable 팝업을 닫으면 지역 핑이 사라지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue with region pings getting removed after closing “Region Unavailable” pop-up"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-9",
+        "subject": "patch",
+        "aspect": "수정 공지: 9",
+        "value": "2.10.1 패치 노트는 미션 탈출 뒤 고해상도에서 팝업 알림의 상호작용 영역이 어긋나던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션 탈출 뒤 고해상도에서 팝업 알림의 상호작용 영역이 어긋나던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue of the pop-up notification interactable area misaligned on higher resolutions after extracting from a Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-10",
+        "subject": "patch",
+        "aspect": "수정 공지: 10",
+        "value": "2.10.1 패치 노트는 초대받은 플레이어가 Play 외의 탭에 있을 때 선택 게임 모드가 갱신되지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대받은 플레이어가 Play 외의 탭에 있을 때 선택 게임 모드가 갱신되지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue of selected Game Mode not updating for invited players in tabs other than Play"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-11",
+        "subject": "patch",
+        "aspect": "수정 공지: 11",
+        "value": "2.10.1 패치 노트는 여러 친구·게임 초대 아이콘을 선택하면 Sent 상태에 남던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 여러 친구·게임 초대 아이콘을 선택하면 Sent 상태에 남던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of selecting multiple Friend and Game Invite Icons, causing them to remain in the “Sent” status"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-12",
+        "subject": "patch",
+        "aspect": "수정 공지: 12",
+        "value": "2.10.1 패치 노트는 초대한 듀오가 무작위 세 번째 팀원을 찾는 파티에서 이탈할 때 그룹 페널티가 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대한 듀오가 무작위 세 번째 팀원을 찾는 파티에서 이탈할 때 그룹 페널티가 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of player not getting a group penalty for leaving a party that is formed by invited Duo searching for a random third teammate"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-13",
+        "subject": "patch",
+        "aspect": "수정 공지: 13",
+        "value": "2.10.1 패치 노트는 헌터를 장착하지 않으면 Player Options에 접근할 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 헌터를 장착하지 않으면 Player Options에 접근할 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of Player Options not being accessible while no Hunter is equipped"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-14",
+        "subject": "patch",
+        "aspect": "수정 공지: 14",
+        "value": "2.10.1 패치 노트는 ESC 화면에서 팀원의 장비에 마우스를 올려도 툴팁이 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 ESC 화면에서 팀원의 장비에 마우스를 올려도 툴팁이 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of hover-over tooltips missing in ESC screen when player hovers over gear of their teammate"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-15",
+        "subject": "patch",
+        "aspect": "수정 공지: 15",
+        "value": "2.10.1 패치 노트는 초대받아 로비에 합류한 플레이어의 닉네임이 표시되지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대받아 로비에 합류한 플레이어의 닉네임이 표시되지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of invited player who joins the lobby having no nickname displayed"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-16",
+        "subject": "patch",
+        "aspect": "수정 공지: 16",
+        "value": "2.10.1 패치 노트는 CryID 초대로 합류할 수 없고 초대가 다른 플레이어 로비로 전송되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 CryID 초대로 합류할 수 없고 초대가 다른 플레이어 로비로 전송되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the issue of player unable to join with a CryID invite, and the invite is sent to another player's lobby instead"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-17",
+        "subject": "patch",
+        "aspect": "수정 공지: 17",
+        "value": "2.10.1 패치 노트는 창 모드와 테두리 없는 모드에서 팝업 알림 해상도 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 창 모드와 테두리 없는 모드에서 팝업 알림 해상도 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed the pop-up notification resolution issue in windowed and borderless modes"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-18",
+        "subject": "patch",
+        "aspect": "수정 공지: 18",
+        "value": "2.10.1 패치 노트는 특정 재접속 상황에서 플레이어가 약 1분 동안 같은 자리에 멈추던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 특정 재접속 상황에서 플레이어가 약 1분 동안 같은 자리에 멈추던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed reconnecting issue that led players to freeze for ~1 minute in same place, happening in certain cases."
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-19",
+        "subject": "patch",
+        "aspect": "수정 공지: 19",
+        "value": "2.10.1 패치 노트는 Sgt. Riggins에게 masked 음성 세트가 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Sgt. Riggins에게 masked 음성 세트가 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where Sgt. Riggins didn’t have the “masked” voice set"
+          }
+        ]
+      },
+      {
+        "key": "patch-open-issue",
+        "subject": "patch",
+        "aspect": "미해결 문제 공지",
+        "value": "2.10.1 패치 노트는 검색 숨김 개인정보 설정이 켜져 있을 때 신고를 위한 플랫폼 프로필 열기가 안 되는 문제를 아직 수정 중이라고 설명한다.",
+        "statement": "2.10.1 패치 노트는 검색 숨김 개인정보 설정이 켜져 있을 때 신고를 위한 플랫폼 프로필 열기가 안 되는 문제를 아직 수정 중이라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Platform profile cannot be opened when the privacy setting is turned on to report cheaters hiding from search function. We are currently still working out a fix for that."
+          }
+        ]
+      },
+      {
+        "key": "dlc-availability",
+        "subject": "dlc",
+        "aspect": "판매 공지",
+        "value": "Steam 공지는 Pearl of the Bayou DLC가 당시 이용 가능하다고 안내한다. 현시점 판매 여부나 최초 출시일을 새로 확정하지 않는다.",
+        "statement": "Steam 공지는 Pearl of the Bayou DLC가 당시 이용 가능하다고 안내한다. 현시점 판매 여부나 최초 출시일을 새로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now."
+          }
+        ]
+      },
+      {
+        "key": "dll-fix-build",
+        "subject": "dll-notice",
+        "aspect": "수정 빌드 예고",
+        "value": "업데이트된 공지는 Steam의 DLL 문제 수정 빌드와 9.1 MB 다운로드를 예고한다. 현재 설치 상태는 확정하지 않는다.",
+        "statement": "업데이트된 공지는 Steam의 DLL 문제 수정 빌드와 9.1 MB 다운로드를 예고한다. 현재 설치 상태는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "To all the Hunters playing on Steam: we will be releasing a new build that includes a fix to the DLL issue. Please make sure you download this 9.1MB update."
+          }
+        ]
+      },
+      {
+        "key": "dll-beta-progress",
+        "subject": "dll-notice",
+        "aspect": "임시 빌드 진행도",
+        "value": "DLL 문제 임시 Steam 빌드 안내는 라이브 버전과 공개 베타 사이에 진행도가 양방향으로 이어진다고 설명한다.",
+        "statement": "DLL 문제 임시 Steam 빌드 안내는 라이브 버전과 공개 베타 사이에 진행도가 양방향으로 이어진다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Your progress on the live version carries over into the public beta and vice versa."
+          }
+        ]
+      },
+      {
+        "key": "winter-planned",
+        "subject": "winter",
+        "aspect": "시작 예정 공지",
+        "value": "2.10 패치 노트는 Winter’s Gift를 2026년 12월 15일 시작 예정인 새 공동 이벤트로 안내한다. 실제 시작 완료 여부는 이 예정 문구로 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift를 2026년 12월 15일 시작 예정인 새 공동 이벤트로 안내한다. 실제 시작 완료 여부는 이 예정 문구로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Winter’s Gift is planned to kick off one week after the release of Update 2.10 on December 15th, 2026 and will offer a plethora of valuable rewards for the whole community."
+          }
+        ]
+      },
+      {
+        "key": "winter-stage-1",
+        "subject": "winter",
+        "aspect": "안내된 1단계 보상",
+        "value": "2.10 패치 노트는 Winter’s Gift 1단계 보상을 무작위 플레이어 프로필 아바타로 안내한다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift 1단계 보상을 무작위 플레이어 프로필 아바타로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stage 1: Random Player Profile Avatar"
+          }
+        ]
+      },
+      {
+        "key": "winter-stage-2",
+        "subject": "winter",
+        "aspect": "안내된 2단계 보상",
+        "value": "2.10 패치 노트는 Winter’s Gift 2단계 보상을 무작위 장식품로 안내한다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift 2단계 보상을 무작위 장식품로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stage 2: Random Charm"
+          }
+        ]
+      },
+      {
+        "key": "winter-stage-3",
+        "subject": "winter",
+        "aspect": "안내된 3단계 보상",
+        "value": "2.10 패치 노트는 Winter’s Gift 3단계 보상을 Frostflower 프로필 배지로 안내한다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift 3단계 보상을 Frostflower 프로필 배지로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stage 3: Frostflower (Player Profile Badge)"
+          }
+        ]
+      },
+      {
+        "key": "winter-stage-4",
+        "subject": "winter",
+        "aspect": "안내된 4단계 보상",
+        "value": "2.10 패치 노트는 Winter’s Gift 4단계 보상을 무작위 Legendary Skin로 안내한다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift 4단계 보상을 무작위 Legendary Skin로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stage 4: Random Legendary Skin"
+          }
+        ]
+      },
+      {
+        "key": "winter-stage-5",
+        "subject": "winter",
+        "aspect": "안내된 5단계 보상",
+        "value": "2.10 패치 노트는 Winter’s Gift 5단계 보상을 무작위 Legendary Hunter로 안내한다.",
+        "statement": "2.10 패치 노트는 Winter’s Gift 5단계 보상을 무작위 Legendary Hunter로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stage 5: Random Legendary Hunter"
+          }
+        ]
+      },
+      {
+        "key": "winter-reward-pool",
+        "subject": "winter",
+        "aspect": "무작위 보상 풀",
+        "value": "2.10 패치 노트는 무작위 보상 풀을 게임 상점에서 Blood Bonds로 구매 가능한 콘텐츠로 제한한다고 설명한다.",
+        "statement": "2.10 패치 노트는 무작위 보상 풀을 게임 상점에서 Blood Bonds로 구매 가능한 콘텐츠로 제한한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The draw pools for random rewards only include content which can be purchased through the in-game store for Blood Bonds."
+          }
+        ]
+      },
+      {
+        "key": "winter-exclusions",
+        "subject": "winter",
+        "aspect": "보상 제외",
+        "value": "2.10 패치 노트는 과거 기간 한정 Mythic 및 Dark Tribute의 Bad Hand·Union Suit 같은 기능 전용 콘텐츠를 보상 풀에서 제외한다고 설명한다.",
+        "statement": "2.10 패치 노트는 과거 기간 한정 Mythic 및 Dark Tribute의 Bad Hand·Union Suit 같은 기능 전용 콘텐츠를 보상 풀에서 제외한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Past limited-time exclusives (Mythics) or feature-specific content (e.g., the Bad Hand or Union Suit Hunters from Dark Tribute) will not be part of this reward pool."
+          }
+        ]
+      },
+      {
+        "key": "winter-login",
+        "subject": "winter",
+        "aspect": "보상 수령 조건",
+        "value": "2.10 패치 노트는 공동 달성 단계 보상을 받으려면 공동 이벤트 종료 전에 게임에 로그인해야 한다고 설명한다.",
+        "statement": "2.10 패치 노트는 공동 달성 단계 보상을 받으려면 공동 이벤트 종료 전에 게임에 로그인해야 한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "In order to earn rewards for a Stage that has been cleared by the community, the player needs to log in to the game before the Community Event has ended."
+          }
+        ]
+      },
+      {
+        "key": "lawless-permanent",
+        "subject": "lawless",
+        "aspect": "도입 안내",
+        "value": "2.10 패치 노트는 Lawless Noon을 Antonia Higuera와 Oliver Whitman의 행적을 다루는 새로운 영구 Story Challenge로 소개한다.",
+        "statement": "2.10 패치 노트는 Lawless Noon을 Antonia Higuera와 Oliver Whitman의 행적을 다루는 새로운 영구 Story Challenge로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Lawless Noon is a brand-new permanent Story Challenge that focuses on the mischievous deeds of bandits Antonia Higuera and Oliver Whitman."
+          }
+        ]
+      },
+      {
+        "key": "lawless-free",
+        "subject": "lawless",
+        "aspect": "이용 계획",
+        "value": "2.10 패치 노트는 Lawless Noon이 Update 2.10 시작부터 모든 플레이어에게 무료로 제공될 것이라고 안내한다.",
+        "statement": "2.10 패치 노트는 Lawless Noon이 Update 2.10 시작부터 모든 플레이어에게 무료로 제공될 것이라고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "This Story Challenge will be available for free to all players from the start of Update 2.10."
+          }
+        ]
+      },
+      {
+        "key": "lawless-chapters",
+        "subject": "lawless",
+        "aspect": "구성",
+        "value": "2.10 패치 노트는 Lawless Noon을 3개 챕터와 5개 보상으로 안내한다.",
+        "statement": "2.10 패치 노트는 Lawless Noon을 3개 챕터와 5개 보상으로 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Structure Overview\nPermanent\nChapters: 3\nRewards: 5"
+          }
+        ]
+      },
+      {
+        "key": "heavy-knife-210",
+        "subject": "heavy-knife",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Heavy Knife에 관해 강한 근접 공격 스태미나 소모를 25에서 20으로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Heavy Knife에 관해 강한 근접 공격 스태미나 소모를 25에서 20으로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20"
+          }
+        ]
+      },
+      {
+        "key": "lancaster-cleaver-210",
+        "subject": "lancaster-cleaver",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Lancaster Cleaver에 관해 강한 근접 공격 스태미나 소모를 25에서 20으로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Lancaster Cleaver에 관해 강한 근접 공격 스태미나 소모를 25에서 20으로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy Knife + Lancaster Cleaver\nHeavy melee stamina drain decreased from 25 to 20"
+          }
+        ]
+      },
+      {
+        "key": "knife-210",
+        "subject": "knife",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Knife에 관해 약한 근접 공격 스태미나 소모를 20에서 13으로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Knife에 관해 약한 근접 공격 스태미나 소모를 20에서 13으로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13"
+          }
+        ]
+      },
+      {
+        "key": "mako-claw-210",
+        "subject": "mako-claw",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Mako Claw에 관해 이번 Knife·Claw·Striker 조정에서 Mako Claw는 변경하지 않았다고 설명한다.",
+        "statement": "2.10 패치 노트는 Mako Claw에 관해 이번 Knife·Claw·Striker 조정에서 Mako Claw는 변경하지 않았다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Mako Claw is unchanged here, as its rules are slightly different and it already has a higher damage."
+          }
+        ]
+      },
+      {
+        "key": "bomb-lance-210",
+        "subject": "bomb-lance",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Bomb Lance에 관해 약한 근접 공격 피해를 180에서 225로 높였다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bomb Lance에 관해 약한 근접 공격 피해를 180에서 225로 높였다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Bomb Lance Adjustments\nLight melee damage increased from 180 to 225"
+          }
+        ]
+      },
+      {
+        "key": "lemat-pistol-210",
+        "subject": "lemat-pistol",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 LeMat Pistol에 관해 기본 탄약 피해를 97에서 87로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Pistol에 관해 기본 탄약 피해를 97에서 87로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345"
+          }
+        ]
+      },
+      {
+        "key": "nitro-210",
+        "subject": "nitro",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Nitro Express에 관해 팔 적중 피해를 높여 최대 15 m에서 헌터를 처치할 수 있도록 했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Nitro Express에 관해 팔 적중 피해를 높여 최대 15 m에서 헌터를 처치할 수 있도록 했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Nitro Express Adjustments\nIncreased damage to arms\nHits to arms will now kill Hunters up to 15m"
+          }
+        ]
+      },
+      {
+        "key": "avtomat-210",
+        "subject": "avtomat",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Mosin-Nagant M1891 Avtomat에 관해 가격을 1250에서 850 Hunt Dollars로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Mosin-Nagant M1891 Avtomat에 관해 가격을 1250에서 850 Hunt Dollars로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Mosin-Nagant M1891 Avtomat Adjustments\nPrice in Hunt Dollars drops from 1250 to 850"
+          }
+        ]
+      },
+      {
+        "key": "beetle-210",
+        "subject": "beetle",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Stalker Beetle에 관해 피해를 50에서 35로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Stalker Beetle에 관해 피해를 50에서 35로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Stalker Beetle Adjustment\nDecreased damage from 50 to 35"
+          }
+        ]
+      },
+      {
+        "key": "packmule-210",
+        "subject": "packmule",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Packmule에 관해 가능한 경우 Tool 또는 Consumable 1개를 추가로 루팅하도록 했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Packmule에 관해 가능한 경우 Tool 또는 Consumable 1개를 추가로 루팅하도록 했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "With the “Packmule” Trait, you will loot 1 additional Tool or Consumable (if possible)."
+          }
+        ]
+      },
+      {
+        "key": "hive-210",
+        "subject": "hive",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Hive에 관해 불에 의한 사망 애니메이션을 추가했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Hive에 관해 불에 의한 사망 애니메이션을 추가했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Hive has now a fire death animation."
+          }
+        ]
+      },
+      {
+        "key": "bots-210",
+        "subject": "bots",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Hunter bot에 관해 헌터 봇 미션의 범위를 Bloodline Rank 15까지 확대했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Hunter bot에 관해 헌터 봇 미션의 범위를 Bloodline Rank 15까지 확대했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Hunter bot Missions have been expanded to Bloodline Rank 15"
+          }
+        ]
+      },
+      {
+        "key": "voices-210",
+        "subject": "voices",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Hunter Voices에 관해 헌터 음성을 추가했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Hunter Voices에 관해 헌터 음성을 추가했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Hunter Voices\nIntroducing additional Hunter voices!"
+          }
+        ]
+      },
+      {
+        "key": "tarot-210",
+        "subject": "tarot",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Tarot Cards에 관해 사격장 탁자에 일부 유형의 Tarot Cards를 배치했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Tarot Cards에 관해 사격장 탁자에 일부 유형의 Tarot Cards를 배치했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Tarot Cards in the Shooting Range: Players can now find certain types of Tarot Cards on a table in the Shooting Range."
+          }
+        ]
+      },
+      {
+        "key": "military-210",
+        "subject": "military",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Military Supply에 관해 각 Military Supply에 Scarce Ammo 교환 상자 2개가 보장되도록 했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Military Supply에 관해 각 Military Supply에 Scarce Ammo 교환 상자 2개가 보장되도록 했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Every Military Supply contains two guaranteed Scarce Ammo swap boxes."
+          }
+        ]
+      },
+      {
+        "key": "medical-210",
+        "subject": "medical",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Medical Supply에 관해 맵마다 Medical Supply가 배치될 수 있는 위치 1개를 추가했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Medical Supply에 관해 맵마다 Medical Supply가 배치될 수 있는 위치 1개를 추가했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added one new possible location per map for the Military Supply and Medical Supply."
+          }
+        ]
+      },
+      {
+        "key": "clockmaker-210",
+        "subject": "clockmaker",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Clockmaker’s Supply에 관해 맵마다 Clockmaker’s Supply가 배치될 수 있는 위치 2개를 추가했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Clockmaker’s Supply에 관해 맵마다 Clockmaker’s Supply가 배치될 수 있는 위치 2개를 추가했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added two new possible locations per map for the Postal Supply and Clockmaker’s Supply."
+          }
+        ]
+      },
+      {
+        "key": "firefighter-210",
+        "subject": "firefighter",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Firefighter Supply에 관해 맵마다 Firefighter Supply의 가능한 위치 1개를 추가하며 Inferno 시간대에만 이용할 수 있다고 안내했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Firefighter Supply에 관해 맵마다 Firefighter Supply의 가능한 위치 1개를 추가하며 Inferno 시간대에만 이용할 수 있다고 안내했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added one new possible location per map for the Firefighter Supply. Available only during the “Inferno” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "dial-210",
+        "subject": "dial",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Destiny’s Dial에 관해 Hunt Dollars 보상을 일반 금전등록기와 같도록 조정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Destiny’s Dial에 관해 Hunt Dollars 보상을 일반 금전등록기와 같도록 조정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Destiny’s Dial reward of Hunt Dollars has been adjusted to match that of a normal cash register."
+          }
+        ]
+      },
+      {
+        "key": "map-fragment-210",
+        "subject": "map-fragment",
+        "aspect": "2.10 변경 안내",
+        "value": "2.10 패치 노트는 Map Fragment에 관해 상호작용하면 팀 전체에 Hidden Location 1곳을 공개하는 Map Fragment를 추가했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Map Fragment에 관해 상호작용하면 팀 전체에 Hidden Location 1곳을 공개하는 Map Fragment를 추가했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Added a new Map Fragment interactable:\nUpon interaction, this will reveal one Hidden Location on the map for your whole team."
+          }
+        ]
+      },
+      {
+        "key": "knife-damage",
+        "subject": "knife",
+        "aspect": "2.10 약한 근접 피해",
+        "value": "2.10 패치 노트는 Knife·Claw·Striker 묶음의 약한 근접 피해를 52에서 59로 높였다고 설명한다.",
+        "statement": "2.10 패치 노트는 Knife·Claw·Striker 묶음의 약한 근접 피해를 52에서 59로 높였다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Knife, Claws, and Strikers\nLight melee stamina drain decreased from 20 to 13\n5 swipes instead of 8 with full stamina\nLight melee damage increased from 52 to 59"
+          }
+        ]
+      },
+      {
+        "key": "bomb-heavy",
+        "subject": "bomb-lance",
+        "aspect": "2.10 강한 근접 피해",
+        "value": "2.10 패치 노트는 Bomb Lance의 강한 근접 피해를 360에서 450으로 변경했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bomb Lance의 강한 근접 피해를 360에서 450으로 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy melee damage from 360 to 450"
+          }
+        ]
+      },
+      {
+        "key": "bomb-stamina",
+        "subject": "bomb-lance",
+        "aspect": "2.10 강한 근접 소모",
+        "value": "2.10 패치 노트는 Bomb Lance의 강한 근접 스태미나 소모를 50에서 25로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bomb Lance의 강한 근접 스태미나 소모를 50에서 25로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Heavy melee stamina drain decreased from 50 to 25"
+          }
+        ]
+      },
+      {
+        "key": "bomb-spread",
+        "subject": "bomb-lance",
+        "aspect": "2.10 산탄 확산",
+        "value": "2.10 패치 노트는 Bomb Lance의 확산 수치를 37.5에서 25로 낮춰 Bomb Launcher와 맞췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bomb Lance의 확산 수치를 37.5에서 25로 낮춰 Bomb Launcher와 맞췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Decreased overall spread to match the Bomb Launcher\nSpread stat decreased from 37.5 to 25"
+          }
+        ]
+      },
+      {
+        "key": "lemat-base-velocity",
+        "subject": "lemat-pistol",
+        "aspect": "2.10 기본 탄속",
+        "value": "2.10 패치 노트는 LeMat Pistol의 기본 탄속을 375에서 345로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Pistol의 기본 탄속을 375에서 345로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "LeMat Pistol Adjustments\nBase Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 375 to 345"
+          }
+        ]
+      },
+      {
+        "key": "lemat-fmj",
+        "subject": "lemat-pistol",
+        "aspect": "2.10 FMJ 탄약 변경",
+        "value": "2.10 패치 노트는 LeMat Pistol FMJ 탄약의 피해를 97에서 87, 탄속을 335에서 305로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Pistol FMJ 탄약의 피해를 97에서 87, 탄속을 335에서 305로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "FMJ Ammo\nDamage drops from 97 to 87\nMuzzle velocity drops from 335 to 305"
+          }
+        ]
+      },
+      {
+        "key": "lemat-hv",
+        "subject": "lemat-pistol",
+        "aspect": "2.10 High Velocity 탄약 변경",
+        "value": "2.10 패치 노트는 LeMat Pistol High Velocity 탄약의 피해를 92에서 81, 탄속을 450에서 420으로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Pistol High Velocity 탄약의 피해를 92에서 81, 탄속을 450에서 420으로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "High Velocity Ammo\nDamage drops from 92 to 81\nMuzzle velocity drops from 450 to 420"
+          }
+        ]
+      },
+      {
+        "key": "lemat-shell",
+        "subject": "lemat-pistol",
+        "aspect": "2.10 산탄 예비 탄약",
+        "value": "2.10 패치 노트는 LeMat Pistol의 기본 산탄·Dragonbreath·Starshell 예비 탄약 표기를 1/2에서 1/1, Slugs를 1/1에서 1/0으로 줄였다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Pistol의 기본 산탄·Dragonbreath·Starshell 예비 탄약 표기를 1/2에서 1/1, Slugs를 1/1에서 1/0으로 줄였다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Basic Shotgun\nSpare ammo reduced from 1/2 to 1/1\nSlugs\nSpare ammo reduced from 1/1 to 1/0\nDragonbreath\nSpare ammo reduced from 1/2 to 1/1\nStarshell\nSpare ammo reduced from 1/2 to 1/1"
+          }
+        ]
+      },
+      {
+        "key": "nitro-price",
+        "subject": "nitro",
+        "aspect": "2.10 가격 조정",
+        "value": "2.10 패치 노트는 Nitro Express 가격을 1015에서 715 Hunt Dollars로 낮췄다고 설명한다.",
+        "statement": "2.10 패치 노트는 Nitro Express 가격을 1015에서 715 Hunt Dollars로 낮췄다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Price in Hunt Dollars drops from 1015 to 715"
+          }
+        ]
+      },
+      {
+        "key": "bots-mixed",
+        "subject": "bots",
+        "aspect": "2.10 혼합 로비",
+        "value": "2.10 패치 노트는 Bloodline Rank 16~50 플레이어의 혼합 로비가 서로 대립하는 플레이어 팀 2개와 여러 헌터 봇 팀으로 구성된다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bloodline Rank 16~50 플레이어의 혼합 로비가 서로 대립하는 플레이어 팀 2개와 여러 헌터 봇 팀으로 구성된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "From Bloodline Rank 16 until 50, players will now load into mixed lobbies\nMixed lobbies consist of 2 opposing player teams and different numbers of Hunter bot teams."
+          }
+        ]
+      },
+      {
+        "key": "bots-highrank",
+        "subject": "bots",
+        "aspect": "2.10 고랭크 팀원 예외",
+        "value": "2.10 패치 노트는 Bloodline Rank 50을 넘는 팀원과 함께하면 일반 미션에 들어간다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bloodline Rank 50을 넘는 팀원과 함께하면 일반 미션에 들어간다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "When in a team with a player beyond Bloodline Rank 50 (by random matchmaking or by teaming up with a friend), players will load into normal Missions."
+          }
+        ]
+      },
+      {
+        "key": "voices-count",
+        "subject": "voices",
+        "aspect": "2.10 음성 세트 수",
+        "value": "2.10 패치 노트는 새 음성 세트 4개를 추가해 총 6개로 만들었다고 설명한다.",
+        "statement": "2.10 패치 노트는 새 음성 세트 4개를 추가해 총 6개로 만들었다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "We have added four new voice sets, making six total."
+          }
+        ]
+      },
+      {
+        "key": "voices-settings",
+        "subject": "voices",
+        "aspect": "2.10 설정 선택",
+        "value": "2.10 패치 노트는 원래 음성만 듣도록 설정에서 새 음성을 비활성화할 수 있다고 설명한다.",
+        "statement": "2.10 패치 노트는 원래 음성만 듣도록 설정에서 새 음성을 비활성화할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new voices can be disabled in the Settings if you only want to hear the original ones."
+          }
+        ]
+      },
+      {
+        "key": "fragment-use",
+        "subject": "map-fragment",
+        "aspect": "2.10 사용 횟수",
+        "value": "2.10 패치 노트는 Map Fragment 상호작용 항목마다 팀당 1회 사용할 수 있다고 설명한다.",
+        "statement": "2.10 패치 노트는 Map Fragment 상호작용 항목마다 팀당 1회 사용할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "It can be used once per team per interactable."
+          }
+        ]
+      },
+      {
+        "key": "loot-items",
+        "subject": "looting",
+        "aspect": "2.10 대상 제한",
+        "value": "2.10 패치 노트는 쓰러진 헌터에게서 Tools와 Consumables만 루팅할 수 있다고 설명한다.",
+        "statement": "2.10 패치 노트는 쓰러진 헌터에게서 Tools와 Consumables만 루팅할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "You can now only loot a downed Hunter’s Tools and Consumables."
+          }
+        ]
+      },
+      {
+        "key": "loot-default",
+        "subject": "looting",
+        "aspect": "2.10 기본 수량",
+        "value": "2.10 패치 노트는 가능한 경우 기본적으로 Consumable 1개와 Tool 1개를 루팅한다고 설명한다.",
+        "statement": "2.10 패치 노트는 가능한 경우 기본적으로 Consumable 1개와 Tool 1개를 루팅한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "You will loot 1 Consumable and 1 Tool by default if possible."
+          }
+        ]
+      },
+      {
+        "key": "shadow-catalyst",
+        "subject": "shadow",
+        "aspect": "2.10 연계 변경",
+        "value": "2.10 패치 노트는 Shadow Leap과 Catalyst를 모두 장착하면 Meathead·Brute·Ursa Mortis에게 Shadow Leap을 사용할 수 있다고 설명한다.",
+        "statement": "2.10 패치 노트는 Shadow Leap과 Catalyst를 모두 장착하면 Meathead·Brute·Ursa Mortis에게 Shadow Leap을 사용할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Shadow Leap” Trait can now synergize with the “Catalyst” Trait\nWhen both Traits are equipped, the player will be able to Shadow Leap into Meatheads, Brutes, and Ursa Mortises."
+          }
+        ]
+      },
+      {
+        "key": "cryid-alpha",
+        "subject": "cryid",
+        "aspect": "2.10 Alpha 도입",
+        "value": "2.10 패치 노트는 다른 플랫폼 플레이어도 게임 안에서 찾고 친구로 추가할 수 있는 CryID Friends List를 Alpha로 소개한다. 이는 PC·콘솔 간 게임 크로스플레이 도입 확인이 아니다.",
+        "statement": "2.10 패치 노트는 다른 플랫폼 플레이어도 게임 안에서 찾고 친구로 추가할 수 있는 CryID Friends List를 Alpha로 소개한다. 이는 PC·콘솔 간 게임 크로스플레이 도입 확인이 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "CryID Friends List (Alpha)\nWe're introducing the CryID Friends List, a new way to connect with other Hunt players directly in-game, including players on other platforms."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "mourning-hunter-in-dlc",
+        "from": "mourning-hunter",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Legendary Hunter)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "keystone-in-dlc",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "The Keystone (Marathon)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose-in-dlc",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Plantation Rose (New Army)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift-in-dlc",
+        "from": "rose-swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Plantation Rose: Swift (New Army Swift)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "emerald-in-dlc",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Noxious Emerald (Poison Bomb)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar-in-dlc",
+        "from": "mourning-avatar",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Avatar)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame-in-dlc",
+        "from": "mourning-frame",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Frame)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "lawless-reward-antonia-bandito",
+        "from": "lawless",
+        "to": "antonia-bandito",
+        "type": "rewards",
+        "statement": "Lawless Noon의 보상 목록에 Antonia Higuera: Bandito (Hunter)가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Rewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "lawless-reward-oliver-bandito",
+        "from": "lawless",
+        "to": "oliver-bandito",
+        "type": "rewards",
+        "statement": "Lawless Noon의 보상 목록에 Oliver Whitman: Bandito (Hunter)가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Rewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "lawless-reward-partners",
+        "from": "lawless",
+        "to": "partners",
+        "type": "rewards",
+        "statement": "Lawless Noon의 보상 목록에 Partners In Crime (Player Profile Avatar)가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Rewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "lawless-reward-widower",
+        "from": "lawless",
+        "to": "widower",
+        "type": "rewards",
+        "statement": "Lawless Noon의 보상 목록에 Widower (Conversion)가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Rewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)"
+          }
+        ]
+      },
+      {
+        "key": "lawless-reward-bandito-title",
+        "from": "lawless",
+        "to": "bandito-title",
+        "type": "rewards",
+        "statement": "Lawless Noon의 보상 목록에 Bandito (Player Profile Title)가 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Rewards: 5\nAntonia Higuera: Bandito (Hunter)\nOliver Whitman: Bandito (Hunter)\nPartners In Crime (Player Profile Avatar)\nWidower (Conversion)\nBandito (Player Profile Title)"
+          }
+        ]
+      }
+    ]
+  }
+}

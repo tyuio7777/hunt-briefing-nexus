@@ -1,0 +1,1369 @@
+{
+  "jobId": "job-b9356b51f07d8fd3fb8d914e",
+  "sourceHash": "ae74f55758d249713c06bebeeecc1993b6ce8e348763af09f12c2ab6892a56c5",
+  "extraction": {
+    "entities": [
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The CryID Friends List introduces new ways to establish and manage friendships directly within Hunt, without relying solely on your platform's social functionality."
+          }
+        ]
+      },
+      {
+        "key": "mmr",
+        "label": "MMR",
+        "kind": "system",
+        "scope": "별 표시 · Update 2.10",
+        "group": "updates",
+        "entityId": "entity-4d5b83328997a324839b3781",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Improved MMR Star Rating Display"
+          }
+        ]
+      },
+      {
+        "key": "water",
+        "label": "Water Bottle",
+        "kind": "topic",
+        "scope": "장비",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where hitting an ignited barrel directly with a Water Bottle could cause it to explode."
+          }
+        ]
+      },
+      {
+        "key": "grunts",
+        "label": "Grunts",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Grunts did not properly surround the player."
+          }
+        ]
+      },
+      {
+        "key": "bloodskin",
+        "label": "Bloodskin",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress."
+          }
+        ]
+      },
+      {
+        "key": "bileweaver",
+        "label": "Bileweaver",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-27e84c3af7841441460be7ab",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles."
+          }
+        ]
+      },
+      {
+        "key": "immolators",
+        "label": "Immolators",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Immolators did not knock down other monsters."
+          }
+        ]
+      },
+      {
+        "key": "bats",
+        "label": "Bats",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Bats could not be killed using Concertina Bombs."
+          }
+        ]
+      },
+      {
+        "key": "meatheads",
+        "label": "Meatheads",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor."
+          }
+        ]
+      },
+      {
+        "key": "scrapbeak",
+        "label": "Scrapbeak",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where Scrapbeak's feather effects could appear excessively dense depending on system specifications."
+          }
+        ]
+      },
+      {
+        "key": "bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "scope": "신규 플레이어 미션",
+        "group": "world",
+        "entityId": "entity-66f04fc683aa1b3bdae671d2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several issues where Hunter bots could switch weapons without an animation or delay, shoot through walls without a clear line of sight, or kill other Hunter bots far away from the player."
+          }
+        ]
+      },
+      {
+        "key": "drilling",
+        "label": "Drilling",
+        "kind": "weapon",
+        "scope": "기본형",
+        "group": "equipment",
+        "entityId": "entity-41c6b69c31519456d755bbab",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting."
+          }
+        ]
+      },
+      {
+        "key": "lemat-marksman",
+        "label": "LeMat Carbine Marksman",
+        "kind": "weapon",
+        "scope": "Marksman 변형",
+        "group": "equipment",
+        "entityId": "entity-428b79829e9e9039878a72bd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties."
+          }
+        ]
+      },
+      {
+        "key": "bomb-lance",
+        "label": "Bomb Lance",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles."
+          }
+        ]
+      },
+      {
+        "key": "frag-arrows",
+        "label": "Frag Arrows",
+        "kind": "topic",
+        "scope": "탄약",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Frag Arrows did not detonate upon contact with fire."
+          }
+        ]
+      },
+      {
+        "key": "krag-silencer",
+        "label": "Krag Silencer",
+        "kind": "weapon",
+        "scope": "Silencer 변형",
+        "group": "equipment",
+        "entityId": "entity-18e406643f22693585804036",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait."
+          }
+        ]
+      },
+      {
+        "key": "tarot",
+        "label": "Tarot Cards",
+        "kind": "topic",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-fc621c89758737818dfd7854",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions."
+          }
+        ]
+      },
+      {
+        "key": "firstaid",
+        "label": "First Aid Kits",
+        "kind": "topic",
+        "scope": "치료 도구",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water."
+          }
+        ]
+      },
+      {
+        "key": "fidget",
+        "label": "Fidget Blade",
+        "kind": "topic",
+        "scope": "Throwing Knives Equipment Animation",
+        "group": "equipment",
+        "entityId": "entity-05abd700020b0a483fad246d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives."
+          }
+        ]
+      },
+      {
+        "key": "bow",
+        "label": "Hunting Bow",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-b71011257b6aa85db31e0f98",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where parts of certain Skins for the Hunting Bow could remain visible in first person after throwing a Throwing Spear."
+          }
+        ]
+      },
+      {
+        "key": "sticky",
+        "label": "Sticky Bomb",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-d8d6a0f1d2b6372a93616c67",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues affecting Sticky Bombs, including missing geometry when placed on the ground or on Supply Point crates."
+          }
+        ]
+      },
+      {
+        "key": "ranger-swift",
+        "label": "Ranger 73 Swift",
+        "kind": "weapon",
+        "scope": "Swift 변형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue where Subsonic Ammo textures were missing during the Ranger 73 Swift's speed-loading animation."
+          }
+        ]
+      },
+      {
+        "key": "fusees",
+        "label": "Fusees",
+        "kind": "topic",
+        "scope": "도구",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue where Fusees appeared excessively bright during darker Times of Day."
+          }
+        ]
+      },
+      {
+        "key": "divine",
+        "label": "Divine Submission",
+        "kind": "topic",
+        "scope": "Railroad Hammer Skin",
+        "group": "equipment",
+        "entityId": "entity-f713ae1691696d6d1f9abee8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer."
+          }
+        ]
+      },
+      {
+        "key": "archaeologist",
+        "label": "The Archaeologist",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-2d3c09e4fa4b8bf7e562bafd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist."
+          }
+        ]
+      },
+      {
+        "key": "necrosis",
+        "label": "Necrosis",
+        "kind": "topic",
+        "scope": "Hive Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-73324c250101e03db0018f90",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "bone-broth",
+        "label": "Bone Broth",
+        "kind": "topic",
+        "scope": "Hive Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-c7d6e08731d01f0648ab6457",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "springfield",
+        "label": "Springfield 1866",
+        "kind": "weapon",
+        "scope": "기본형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "officer-deadeye",
+        "label": "Officer Carbine Deadeye",
+        "kind": "weapon",
+        "scope": "Deadeye 변형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "pennyshot",
+        "label": "Derringer Pennyshot",
+        "kind": "weapon",
+        "scope": "Pennyshot 변형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "dolch-precision",
+        "label": "Dolch 96 Precision",
+        "kind": "weapon",
+        "scope": "Precision 변형",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "cryid-registration",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 계정 등록",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 별도 계정 등록이 필요하지 않다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 별도 계정 등록이 필요하지 않다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "No separate account registration is required."
+          }
+        ]
+      },
+      {
+        "key": "cryid-change",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: Alpha 변경 제한",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 Alpha 기간에는 사용자가 직접 CryID를 변경할 수 없고 내부 팀의 지원이 필요하다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 Alpha 기간에는 사용자가 직접 CryID를 변경할 수 없고 내부 팀의 지원이 필요하다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "During the Alpha release, you will not be able to change your CryID yourself. Any changes will require assistance from our internal team."
+          }
+        ]
+      },
+      {
+        "key": "cryid-platform-friends",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 플랫폼 친구 표시",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 기존 플랫폼 친구가 CryID 친구 목록에 자동으로 나타난다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 기존 플랫폼 친구가 CryID 친구 목록에 자동으로 나타난다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Your existing platform friends will automatically appear in your CryID Friends List."
+          }
+        ]
+      },
+      {
+        "key": "cryid-social-crossplatform",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 플랫폼 간 친구 검색",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 다른 플랫폼의 Hunt 플레이어도 CryID 검색으로 찾아 친구로 추가할 수 있다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 다른 플랫폼의 Hunt 플레이어도 CryID 검색으로 찾아 친구로 추가할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Find and add other Hunt players, including those on different platforms, by searching for their CryID."
+          }
+        ]
+      },
+      {
+        "key": "cryid-separate-friendships",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 친구 관계 구분",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플랫폼 친구 관계와 CryID 친구 관계는 별개이며 일부 동작은 플랫폼 기능·권한·개인정보 설정의 적용을 받는다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플랫폼 친구 관계와 CryID 친구 관계는 별개이며 일부 동작은 플랫폼 기능·권한·개인정보 설정의 적용을 받는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Platform friendships and CryID friendships are separate relationships, with certain social actions remaining subject to your platform's functionality, permissions, and privacy settings."
+          }
+        ]
+      },
+      {
+        "key": "cryid-recent-count",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 최근 플레이어 목록",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 만난 플레이어 30명을 저장하고 새로운 만남이 생기면 오래된 항목을 대체한다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 만난 플레이어 30명을 저장하고 새로운 만남이 생기면 오래된 항목을 대체한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Your 30 most recent player encounters are stored, with older entries automatically replaced as you encounter new players."
+          }
+        ]
+      },
+      {
+        "key": "cryid-recent-expiry",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 최근 플레이어 보존",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 플레이어 목록에는 시간에 따른 만료가 없다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 플레이어 목록에는 시간에 따른 만료가 없다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "There is no time-based expiration for players within your Recently Played list."
+          }
+        ]
+      },
+      {
+        "key": "cryid-parallel-invites",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 동시 초대",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 응답을 기다리지 않고 여러 게임 초대를 동시에 보낼 수 있다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 응답을 기다리지 않고 여러 게임 초대를 동시에 보낼 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Send multiple game invitations in parallel, without needing to wait for individual players to respond before inviting another Hunter."
+          }
+        ]
+      },
+      {
+        "key": "cryid-lobbycodes",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 로비 코드",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 추가 없이 로비로 초대하는 Lobby Codes가 계속 제공된다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 추가 없이 로비로 초대하는 Lobby Codes가 계속 제공된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Lobby Codes remain available, allowing you to invite other Hunters to your lobby without adding them as friends."
+          }
+        ]
+      },
+      {
+        "key": "cryid-crossplay",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 크로스플레이 제한",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 CryID 친구 목록은 PC와 콘솔 사이의 크로스플레이를 도입하지 않으며 기존 호환성과 팀 크기 제한은 유지된다고 명시한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 CryID 친구 목록은 PC와 콘솔 사이의 크로스플레이를 도입하지 않으며 기존 호환성과 팀 크기 제한은 유지된다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "CryID Friends List does not introduce crossplay between PC and console. Existing crossplay compatibility and team size restrictions remain unchanged."
+          }
+        ]
+      },
+      {
+        "key": "cryid-categories",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 목록 분류",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 목록은 Online·Offline·Blocked로 나뉜다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 목록은 Online·Offline·Blocked로 나뉜다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Your Friends List is organized into three categories: Online, Offline, and Blocked."
+          }
+        ]
+      },
+      {
+        "key": "cryid-appear-offline",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 오프라인 표시",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 프로필에서 Appear Offline을 선택할 수 있다고 설명한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 프로필에서 Appear Offline을 선택할 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Prefer to keep your in-game online status private? You can select Appear Offline from your player profile."
+          }
+        ]
+      },
+      {
+        "key": "cryid-block-matchmaking",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 차단 제한",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 차단은 무작위 매치메이킹에서 그 플레이어와 만나는 것을 막지 않는다고 명시한다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 차단은 무작위 매치메이킹에서 그 플레이어와 만나는 것을 막지 않는다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Please note: Blocking a player does not prevent you from being matched with them through random matchmaking."
+          }
+        ]
+      },
+      {
+        "key": "cryid-future-management",
+        "subject": "cryid",
+        "aspect": "Alpha 안내: 향후 기능 계획",
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 향후 업데이트에 CryID 계정 관리 기능을 포함할 계획이라고 설명한다. 구현 완료 여부는 확정하지 않는다.",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 향후 업데이트에 CryID 계정 관리 기능을 포함할 계획이라고 설명한다. 구현 완료 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Future updates will include dedicated CryID account management functionality, giving players greater control over their in-game identity."
+          }
+        ]
+      },
+      {
+        "key": "mmr-half",
+        "subject": "mmr",
+        "aspect": "2.10 표시 간격",
+        "value": "2.10 패치 노트는 미션 후 팀 상세 화면의 개인 별 등급을 반 별 단위로 표시한다고 설명한다.",
+        "statement": "2.10 패치 노트는 미션 후 팀 상세 화면의 개인 별 등급을 반 별 단위로 표시한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Personal star rating shown in post-Mission team details screen are now shown as half stars."
+          }
+        ]
+      },
+      {
+        "key": "mmr-percent",
+        "subject": "mmr",
+        "aspect": "2.10 구간 정의",
+        "value": "2.10 패치 노트는 별 등급 구간을 활동 플레이어 인구의 백분율로 정의한다고 설명한다.",
+        "statement": "2.10 패치 노트는 별 등급 구간을 활동 플레이어 인구의 백분율로 정의한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Star rating brackets are now defined as a percentage of the active player base."
+          }
+        ]
+      },
+      {
+        "key": "mmr-example",
+        "subject": "mmr",
+        "aspect": "2.10 구간 예시",
+        "value": "2.10 패치 노트는 6성은 활동 인구 상위 3%, 5.5성은 상위 3~7%라는 예시를 제시한다.",
+        "statement": "2.10 패치 노트는 6성은 활동 인구 상위 3%, 5.5성은 상위 3~7%라는 예시를 제시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "As an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population."
+          }
+        ]
+      },
+      {
+        "key": "mmr-unchanged",
+        "subject": "mmr",
+        "aspect": "2.10 실제 MMR",
+        "value": "2.10 패치 노트는 별 등급 표시가 조정되더라도 실제 플레이어 MMR은 변경하지 않는다고 명시한다.",
+        "statement": "2.10 패치 노트는 별 등급 표시가 조정되더라도 실제 플레이어 MMR은 변경하지 않는다고 명시한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "This will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched."
+          }
+        ]
+      },
+      {
+        "key": "water-fix",
+        "subject": "water",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 점화된 통을 Water Bottle로 직접 맞히면 폭발하던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 점화된 통을 Water Bottle로 직접 맞히면 폭발하던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where hitting an ignited barrel directly with a Water Bottle could cause it to explode."
+          }
+        ]
+      },
+      {
+        "key": "grunts-fix",
+        "subject": "grunts",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Grunt가 플레이어를 적절히 둘러싸지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Grunt가 플레이어를 적절히 둘러싸지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Grunts did not properly surround the player."
+          }
+        ]
+      },
+      {
+        "key": "bloodskin-fix",
+        "subject": "bloodskin",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 죽은 Bloodskin 촉수에 가한 피해가 도전 진행도로 계산되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 죽은 Bloodskin 촉수에 가한 피해가 도전 진행도로 계산되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress."
+          }
+        ]
+      },
+      {
+        "key": "bileweaver-fix",
+        "subject": "bileweaver",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Bileweaver가 고체 장애물을 통과하던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bileweaver가 고체 장애물을 통과하던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles."
+          }
+        ]
+      },
+      {
+        "key": "immolators-fix",
+        "subject": "immolators",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Immolator가 다른 몬스터를 넘어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Immolator가 다른 몬스터를 넘어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Immolators did not knock down other monsters."
+          }
+        ]
+      },
+      {
+        "key": "bats-fix",
+        "subject": "bats",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Concertina Bomb으로 박쥐를 죽일 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Concertina Bomb으로 박쥐를 죽일 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Bats could not be killed using Concertina Bombs."
+          }
+        ]
+      },
+      {
+        "key": "meatheads-fix",
+        "subject": "meatheads",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Soul Survivor에서 처치된 Meathead가 Trait를 떨어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Soul Survivor에서 처치된 Meathead가 Trait를 떨어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor."
+          }
+        ]
+      },
+      {
+        "key": "scrapbeak-fix",
+        "subject": "scrapbeak",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 시스템 사양에 따라 Scrapbeak 깃털 효과가 지나치게 조밀하게 보이던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 시스템 사양에 따라 Scrapbeak 깃털 효과가 지나치게 조밀하게 보이던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where Scrapbeak's feather effects could appear excessively dense depending on system specifications."
+          }
+        ]
+      },
+      {
+        "key": "bots-fix",
+        "subject": "bots",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 헌터 봇이 애니메이션·지연 없이 무기를 바꾸거나 명확한 시야 없이 벽 너머로 사격하거나 플레이어에서 먼 다른 봇을 죽이던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 헌터 봇이 애니메이션·지연 없이 무기를 바꾸거나 명확한 시야 없이 벽 너머로 사격하거나 플레이어에서 먼 다른 봇을 죽이던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several issues where Hunter bots could switch weapons without an animation or delay, shoot through walls without a clear line of sight, or kill other Hunter bots far away from the player."
+          }
+        ]
+      },
+      {
+        "key": "drilling-fix",
+        "subject": "drilling",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Drilling의 점프 사격 명중률이 100%였던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Drilling의 점프 사격 명중률이 100%였던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting."
+          }
+        ]
+      },
+      {
+        "key": "lemat-marksman-fix",
+        "subject": "lemat-marksman",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 LeMat Carbine Marksman의 High Velocity 탄약에 FMJ 속성이 적용되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 LeMat Carbine Marksman의 High Velocity 탄약에 FMJ 속성이 적용되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties."
+          }
+        ]
+      },
+      {
+        "key": "bomb-lance-fix",
+        "subject": "bomb-lance",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Choke Cloud가 Bomb Lance 투사체를 즉시 폭발시키던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Choke Cloud가 Bomb Lance 투사체를 즉시 폭발시키던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles."
+          }
+        ]
+      },
+      {
+        "key": "frag-arrows-fix",
+        "subject": "frag-arrows",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Frag Arrow가 불에 닿아도 폭발하지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Frag Arrow가 불에 닿아도 폭발하지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Frag Arrows did not detonate upon contact with fire."
+          }
+        ]
+      },
+      {
+        "key": "krag-silencer-fix",
+        "subject": "krag-silencer",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Subsonic 탄약을 사용하는 Krag Silencer가 Blast Sense로 감지되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Subsonic 탄약을 사용하는 Krag Silencer가 Blast Sense로 감지되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait."
+          }
+        ]
+      },
+      {
+        "key": "tarot-fix",
+        "subject": "tarot",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 특정 동작 뒤 Tarot Card가 효과 없이 소모되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 특정 동작 뒤 Tarot Card가 효과 없이 소모되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions."
+          }
+        ]
+      },
+      {
+        "key": "firstaid-fix",
+        "subject": "firstaid",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 깊은 물에 선 팀원을 First Aid Kit로 치료할 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 깊은 물에 선 팀원을 First Aid Kit로 치료할 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water."
+          }
+        ]
+      },
+      {
+        "key": "fidget-fix",
+        "subject": "fidget",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 일부 Throwing Knives 스킨에서 Fidget Blade 장비 애니메이션이 작동하지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 일부 Throwing Knives 스킨에서 Fidget Blade 장비 애니메이션이 작동하지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives."
+          }
+        ]
+      },
+      {
+        "key": "bow-fix",
+        "subject": "bow",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Throwing Spear를 던진 뒤 일부 Hunting Bow 스킨이 1인칭 화면에 남던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Throwing Spear를 던진 뒤 일부 Hunting Bow 스킨이 1인칭 화면에 남던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where parts of certain Skins for the Hunting Bow could remain visible in first person after throwing a Throwing Spear."
+          }
+        ]
+      },
+      {
+        "key": "sticky-fix",
+        "subject": "sticky",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 바닥이나 Supply Point 상자에 놓인 Sticky Bomb의 형상 누락 등 시각 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 바닥이나 Supply Point 상자에 놓인 Sticky Bomb의 형상 누락 등 시각 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues affecting Sticky Bombs, including missing geometry when placed on the ground or on Supply Point crates."
+          }
+        ]
+      },
+      {
+        "key": "ranger-swift-fix",
+        "subject": "ranger-swift",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Ranger 73 Swift 고속 장전 애니메이션에서 Subsonic 탄약 텍스처가 빠지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Ranger 73 Swift 고속 장전 애니메이션에서 Subsonic 탄약 텍스처가 빠지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue where Subsonic Ammo textures were missing during the Ranger 73 Swift's speed-loading animation."
+          }
+        ]
+      },
+      {
+        "key": "fusees-fix",
+        "subject": "fusees",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 어두운 시간대에 Fusee가 지나치게 밝게 보이던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 어두운 시간대에 Fusee가 지나치게 밝게 보이던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue where Fusees appeared excessively bright during darker Times of Day."
+          }
+        ]
+      },
+      {
+        "key": "divine-fix",
+        "subject": "divine",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Railroad Hammer의 Divine Submission 스킨에 부착한 Charm의 겹침 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Railroad Hammer의 Divine Submission 스킨에 부착한 Charm의 겹침 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer."
+          }
+        ]
+      },
+      {
+        "key": "archaeologist-fix",
+        "subject": "archaeologist",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist."
+          }
+        ]
+      },
+      {
+        "key": "necrosis-fix",
+        "subject": "necrosis",
+        "aspect": "2.10 시각 수정",
+        "value": "2.10 패치 노트는 Necrosis Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Necrosis Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "bone-broth-fix",
+        "subject": "bone-broth",
+        "aspect": "2.10 시각 수정",
+        "value": "2.10 패치 노트는 Bone Broth Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Bone Broth Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb."
+          }
+        ]
+      },
+      {
+        "key": "springfield-animation",
+        "subject": "springfield",
+        "aspect": "2.10 애니메이션 수정",
+        "value": "2.10 패치 노트는 Springfield 1866의 Fast Fingers 조합에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Springfield 1866의 Fast Fingers 조합에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "officer-deadeye-animation",
+        "subject": "officer-deadeye",
+        "aspect": "2.10 애니메이션 수정",
+        "value": "2.10 패치 노트는 Officer Carbine Deadeye에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Officer Carbine Deadeye에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "pennyshot-animation",
+        "subject": "pennyshot",
+        "aspect": "2.10 애니메이션 수정",
+        "value": "2.10 패치 노트는 Derringer Pennyshot에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Derringer Pennyshot에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      },
+      {
+        "key": "dolch-precision-animation",
+        "subject": "dolch-precision",
+        "aspect": "2.10 애니메이션 수정",
+        "value": "2.10 패치 노트는 Dolch 96 Precision에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Dolch 96 Precision에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

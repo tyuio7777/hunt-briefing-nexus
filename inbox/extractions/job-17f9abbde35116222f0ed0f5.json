@@ -1,0 +1,968 @@
+{
+  "jobId": "job-17f9abbde35116222f0ed0f5",
+  "sourceHash": "54732b3c8fa5c4bf3d2201659f8cdecaab4efb0800fba09d5a2331d91a4dc6d3",
+  "extraction": {
+    "entities": [
+      {
+        "key": "hotfix",
+        "label": "2.10.1.1",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "We have deployed update 2.10.1.1"
+          }
+        ]
+      },
+      {
+        "key": "patch",
+        "label": "2.10.1",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "2.10.1 Patch Notes"
+          }
+        ]
+      },
+      {
+        "key": "recovery",
+        "label": "Recovery Shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "vitality",
+        "label": "Vitality Shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "weak-vitality",
+        "label": "Weak Vitality shot",
+        "kind": "topic",
+        "scope": "Consumable",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "quick-draw",
+        "label": "The Quick Draw",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-02d9c6971a94afaa9d9962a9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue causing the coat and part of the body of the Legendary Hunter “The Quick Draw” to disappear in the lobby"
+          }
+        ]
+      },
+      {
+        "key": "riggins",
+        "label": "Sgt. Riggins",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue where Sgt. Riggins didn’t have the “masked” voice set"
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue when player becomes blocked from exiting CryID panel while searching for a Soul Survivor Mission"
+          }
+        ]
+      },
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-hunter",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "scope": "Legendary Hunter",
+        "group": "world",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Mourning Pearl (Legendary Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "scope": "Marathon Skin",
+        "group": "equipment",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The Keystone (Marathon)"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "scope": "New Army Skin",
+        "group": "equipment",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Plantation Rose (New Army)"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "scope": "New Army Swift Skin",
+        "group": "equipment",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Plantation Rose: Swift (New Army Swift)"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "scope": "Poison Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Noxious Emerald (Poison Bomb)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Avatar",
+        "group": "equipment",
+        "entityId": "entity-3d58bbbab56edecb9172abf8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Mourning Pearl (Avatar)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Frame",
+        "group": "equipment",
+        "entityId": "entity-22a04912b5d633137c5983e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "tree-map",
+        "label": "Carrion's call Christmas Tree Map",
+        "kind": "topic",
+        "scope": "Steam 가이드 · chorny",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Carrion's call Christmas Tree Map\nThe map is based on Retry youtube video. https://www.youtube.com/watch?v=8gm9dh7rk7w All of the POIs are present on the map simultaniously."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "hotfix-deployed",
+        "subject": "hotfix",
+        "aspect": "배포 공지",
+        "value": "Steam 공지는 2.10.1.1을 배포했다고 설명한다. 정확한 적용일과 현재 최신 버전 여부는 확정하지 않는다.",
+        "statement": "Steam 공지는 2.10.1.1을 배포했다고 설명한다. 정확한 적용일과 현재 최신 버전 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "We have deployed update 2.10.1.1"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-downtime",
+        "subject": "hotfix",
+        "aspect": "배포 방식",
+        "value": "2.10.1.1 공지는 서버 중단이 필요하지 않다고 안내한다.",
+        "statement": "2.10.1.1 공지는 서버 중단이 필요하지 않다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "We have deployed update 2.10.1.1\n- No downtime required"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-download",
+        "subject": "hotfix",
+        "aspect": "다운로드 크기",
+        "value": "2.10.1.1 공지는 220 MB 다운로드가 필요하다고 안내한다.",
+        "statement": "2.10.1.1 공지는 220 MB 다운로드가 필요하다고 안내한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "We have deployed update 2.10.1.1\n- No downtime required\n- Small download required (220 MB)"
+          }
+        ]
+      },
+      {
+        "key": "hotfix-restart",
+        "subject": "hotfix",
+        "aspect": "클라이언트 안내",
+        "value": "2.10.1.1 공지는 최신 버전 연결을 위해 게임 클라이언트 재시작을 권한다.",
+        "statement": "2.10.1.1 공지는 최신 버전 연결을 위해 게임 클라이언트 재시작을 권한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "We recommend restarting your game client to ensure you're connected to the latest version."
+          }
+        ]
+      },
+      {
+        "key": "recovery-use",
+        "subject": "recovery",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Recovery Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Recovery Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "vitality-use",
+        "subject": "vitality",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Vitality Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Vitality Shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "weak-vitality-use",
+        "subject": "weak-vitality",
+        "aspect": "2.10.1 사용 조건 변경",
+        "value": "2.10.1 패치 노트는 Weak Vitality shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Weak Vitality shot의 사용 조건이 충족되지 않아도 사용하여 원하지 않는 소모품을 인벤토리에서 비울 수 있도록 변경했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Adjusted logic for Recovery Shot, Vitality Shot, and Weak Vitality shot so they can be used even when their use conditions are not met, allowing you to clear unwanted instances of these Consumables from your inventory."
+          }
+        ]
+      },
+      {
+        "key": "recovery-full-health",
+        "subject": "recovery",
+        "aspect": "2.10.1 최대 체력 사용",
+        "value": "2.10.1 패치 노트는 최대 체력에서 Recovery Shot을 사용하면 마지막 체력 칸에 통상적인 Charcoal Effect가 적용되지 않는다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 최대 체력에서 Recovery Shot을 사용하면 마지막 체력 칸에 통상적인 Charcoal Effect가 적용되지 않는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Using a Recovery Shot when at full health will not inflict your last Health Chunk with a Charcoal Effect like it normally would."
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-1",
+        "subject": "patch",
+        "aspect": "수정 공지: 1",
+        "value": "2.10.1 패치 노트는 D-pad 단축키 재지정 중 현재 선택 대신 이전 강조 항목이 지정되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 D-pad 단축키 재지정 중 현재 선택 대신 이전 강조 항목이 지정되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue where, when re-assigning a D-pad shortcut and trying to highlight, the previously highlighted item is assigned instead of the current selection"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-2",
+        "subject": "patch",
+        "aspect": "수정 공지: 2",
+        "value": "2.10.1 패치 노트는 Microsoft Store 버전 시작 시 DLL 오류를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Microsoft Store 버전 시작 시 DLL 오류를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue with DLL error on startup for Microsoft Store"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-3",
+        "subject": "patch",
+        "aspect": "수정 공지: 3",
+        "value": "2.10.1 패치 노트는 The Quick Draw의 코트와 신체 일부가 로비에서 사라지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 The Quick Draw의 코트와 신체 일부가 로비에서 사라지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue causing the coat and part of the body of the Legendary Hunter “The Quick Draw” to disappear in the lobby"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-4",
+        "subject": "patch",
+        "aspect": "수정 공지: 4",
+        "value": "2.10.1 패치 노트는 Soul Survivor 미션 검색 중 CryID 패널에서 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Soul Survivor 미션 검색 중 CryID 패널에서 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue when player becomes blocked from exiting CryID panel while searching for a Soul Survivor Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-5",
+        "subject": "patch",
+        "aspect": "수정 공지: 5",
+        "value": "2.10.1 패치 노트는 최근 플레이어 목록의 차단된 플레이어에게 친구 요청 버튼이 표시되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 최근 플레이어 목록의 차단된 플레이어에게 친구 요청 버튼이 표시되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue when the Friend Request button would be present for a Blocked Player in Recent Players"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-6",
+        "subject": "patch",
+        "aspect": "수정 공지: 6",
+        "value": "2.10.1 패치 노트는 미션을 떠난 뒤 사망 화면에서 로비로 돌아갈 때 CryCloud 오류가 표시되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션을 떠난 뒤 사망 화면에서 로비로 돌아갈 때 CryCloud 오류가 표시되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue causing a CryCloud error pop up to appear on loading back to the lobby from the Death Screen after players leave Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-7",
+        "subject": "patch",
+        "aspect": "수정 공지: 7",
+        "value": "2.10.1 패치 노트는 미션에서 로비로 돌아온 뒤 팀을 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션에서 로비로 돌아온 뒤 팀을 나갈 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue making it impossible to leave team after unloading from a Mission back to Lobby"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-8",
+        "subject": "patch",
+        "aspect": "수정 공지: 8",
+        "value": "2.10.1 패치 노트는 Region Unavailable 팝업을 닫으면 지역 핑이 사라지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Region Unavailable 팝업을 닫으면 지역 핑이 사라지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue with region pings getting removed after closing “Region Unavailable” pop-up"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-9",
+        "subject": "patch",
+        "aspect": "수정 공지: 9",
+        "value": "2.10.1 패치 노트는 미션 탈출 뒤 고해상도에서 팝업 알림의 상호작용 영역이 어긋나던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 미션 탈출 뒤 고해상도에서 팝업 알림의 상호작용 영역이 어긋나던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue of the pop-up notification interactable area misaligned on higher resolutions after extracting from a Mission"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-10",
+        "subject": "patch",
+        "aspect": "수정 공지: 10",
+        "value": "2.10.1 패치 노트는 초대받은 플레이어가 Play 외의 탭에 있을 때 선택 게임 모드가 갱신되지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대받은 플레이어가 Play 외의 탭에 있을 때 선택 게임 모드가 갱신되지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue of selected Game Mode not updating for invited players in tabs other than Play"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-11",
+        "subject": "patch",
+        "aspect": "수정 공지: 11",
+        "value": "2.10.1 패치 노트는 여러 친구·게임 초대 아이콘을 선택하면 Sent 상태에 남던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 여러 친구·게임 초대 아이콘을 선택하면 Sent 상태에 남던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of selecting multiple Friend and Game Invite Icons, causing them to remain in the “Sent” status"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-12",
+        "subject": "patch",
+        "aspect": "수정 공지: 12",
+        "value": "2.10.1 패치 노트는 초대한 듀오가 무작위 세 번째 팀원을 찾는 파티에서 이탈할 때 그룹 페널티가 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대한 듀오가 무작위 세 번째 팀원을 찾는 파티에서 이탈할 때 그룹 페널티가 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of player not getting a group penalty for leaving a party that is formed by invited Duo searching for a random third teammate"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-13",
+        "subject": "patch",
+        "aspect": "수정 공지: 13",
+        "value": "2.10.1 패치 노트는 헌터를 장착하지 않으면 Player Options에 접근할 수 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 헌터를 장착하지 않으면 Player Options에 접근할 수 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of Player Options not being accessible while no Hunter is equipped"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-14",
+        "subject": "patch",
+        "aspect": "수정 공지: 14",
+        "value": "2.10.1 패치 노트는 ESC 화면에서 팀원의 장비에 마우스를 올려도 툴팁이 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 ESC 화면에서 팀원의 장비에 마우스를 올려도 툴팁이 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of hover-over tooltips missing in ESC screen when player hovers over gear of their teammate"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-15",
+        "subject": "patch",
+        "aspect": "수정 공지: 15",
+        "value": "2.10.1 패치 노트는 초대받아 로비에 합류한 플레이어의 닉네임이 표시되지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 초대받아 로비에 합류한 플레이어의 닉네임이 표시되지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of invited player who joins the lobby having no nickname displayed"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-16",
+        "subject": "patch",
+        "aspect": "수정 공지: 16",
+        "value": "2.10.1 패치 노트는 CryID 초대로 합류할 수 없고 초대가 다른 플레이어 로비로 전송되던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 CryID 초대로 합류할 수 없고 초대가 다른 플레이어 로비로 전송되던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the issue of player unable to join with a CryID invite, and the invite is sent to another player's lobby instead"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-17",
+        "subject": "patch",
+        "aspect": "수정 공지: 17",
+        "value": "2.10.1 패치 노트는 창 모드와 테두리 없는 모드에서 팝업 알림 해상도 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 창 모드와 테두리 없는 모드에서 팝업 알림 해상도 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed the pop-up notification resolution issue in windowed and borderless modes"
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-18",
+        "subject": "patch",
+        "aspect": "수정 공지: 18",
+        "value": "2.10.1 패치 노트는 특정 재접속 상황에서 플레이어가 약 1분 동안 같은 자리에 멈추던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 특정 재접속 상황에서 플레이어가 약 1분 동안 같은 자리에 멈추던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed reconnecting issue that led players to freeze for ~1 minute in same place, happening in certain cases."
+          }
+        ]
+      },
+      {
+        "key": "patch-fix-19",
+        "subject": "patch",
+        "aspect": "수정 공지: 19",
+        "value": "2.10.1 패치 노트는 Sgt. Riggins에게 masked 음성 세트가 없던 문제를 수정했다고 설명한다.",
+        "statement": "2.10.1 패치 노트는 Sgt. Riggins에게 masked 음성 세트가 없던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Fixed an issue where Sgt. Riggins didn’t have the “masked” voice set"
+          }
+        ]
+      },
+      {
+        "key": "patch-open-issue",
+        "subject": "patch",
+        "aspect": "미해결 문제 공지",
+        "value": "2.10.1 패치 노트는 검색 숨김 개인정보 설정이 켜져 있을 때 신고를 위한 플랫폼 프로필 열기가 안 되는 문제를 아직 수정 중이라고 설명한다.",
+        "statement": "2.10.1 패치 노트는 검색 숨김 개인정보 설정이 켜져 있을 때 신고를 위한 플랫폼 프로필 열기가 안 되는 문제를 아직 수정 중이라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Platform profile cannot be opened when the privacy setting is turned on to report cheaters hiding from search function. We are currently still working out a fix for that."
+          }
+        ]
+      },
+      {
+        "key": "dlc-availability",
+        "subject": "dlc",
+        "aspect": "판매 공지",
+        "value": "Steam 공지는 Pearl of the Bayou DLC가 당시 이용 가능하다고 안내한다. 현시점 판매 여부나 최초 출시일을 새로 확정하지 않는다.",
+        "statement": "Steam 공지는 Pearl of the Bayou DLC가 당시 이용 가능하다고 안내한다. 현시점 판매 여부나 최초 출시일을 새로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now."
+          }
+        ]
+      },
+      {
+        "key": "tree-map-basis",
+        "subject": "tree-map",
+        "aspect": "가이드 출처 설명",
+        "value": "chorny의 Steam 가이드 발췌는 Retry의 YouTube 영상 8gm9dh7rk7w에 기반한 지도라고 설명한다.",
+        "statement": "chorny의 Steam 가이드 발췌는 Retry의 YouTube 영상 8gm9dh7rk7w에 기반한 지도라고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Carrion's call Christmas Tree Map\nThe map is based on Retry youtube video. https://www.youtube.com/watch?v=8gm9dh7rk7w All of the POIs are present on the map simultaniously."
+          }
+        ]
+      },
+      {
+        "key": "tree-map-pois",
+        "subject": "tree-map",
+        "aspect": "가이드 작성자 주장",
+        "value": "chorny의 가이드 발췌는 지도상의 모든 POI가 동시에 존재한다고 주장한다. 게임 상태를 독립적으로 확인한 결과는 아니다.",
+        "statement": "chorny의 가이드 발췌는 지도상의 모든 POI가 동시에 존재한다고 주장한다. 게임 상태를 독립적으로 확인한 결과는 아니다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "Carrion's call Christmas Tree Map\nThe map is based on Retry youtube video. https://www.youtube.com/watch?v=8gm9dh7rk7w All of the POIs are present on the map simultaniously."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "mourning-hunter-in-dlc",
+        "from": "mourning-hunter",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Legendary Hunter)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "keystone-in-dlc",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "The Keystone (Marathon)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose-in-dlc",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Plantation Rose (New Army)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose-swift-in-dlc",
+        "from": "rose-swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Plantation Rose: Swift (New Army Swift)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "emerald-in-dlc",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Noxious Emerald (Poison Bomb)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-avatar-in-dlc",
+        "from": "mourning-avatar",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Avatar)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "mourning-frame-in-dlc",
+        "from": "mourning-frame",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "Mourning Pearl (Frame)는 Pearl of the Bayou DLC의 구성 항목으로 명시된다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-d2214bdb12845923f3cf4d09",
+            "quote": "The new DLC, Pearl of the Bayou, is available now. It includes:\nMourning Pearl (Legendary Hunter)\nThe Keystone (Marathon)\nPlantation Rose (New Army)\nPlantation Rose: Swift (New Army Swift)\nNoxious Emerald (Poison Bomb)\nMourning Pearl (Avatar)\nMourning Pearl (Frame)"
+          }
+        ]
+      }
+    ]
+  }
+}

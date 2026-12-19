@@ -1,0 +1,1239 @@
+{
+  "jobId": "job-24c2a95e496c4dd689f9ab3d",
+  "sourceHash": "ae74f55758d249713c06bebeeecc1993b6ce8e348763af09f12c2ab6892a56c5",
+  "extraction": {
+    "entities": [
+      {
+        "key": "highwayman",
+        "label": "The Highwayman",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-cadade8624fff945ce4a20ed",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "romanov",
+        "label": "Sascha Romanov",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "antonia-survivor",
+        "label": "Antonia Higuera: Survivor",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "antonia-veteran",
+        "label": "Antonia Higuera: Veteran",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "tabitha",
+        "label": "Sister Tabitha",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-a25b30c928f11fb20595d85b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "riggins",
+        "label": "Sgt. Riggins",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "ronin",
+        "label": "The Ronin",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "rat",
+        "label": "The Drowned Rat",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "morgan-survivor",
+        "label": "Tennessee Morgan: Survivor",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "morgan-veteran",
+        "label": "Tennessee Morgan: Veteran",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "fool",
+        "label": "The Fool: Outlaw",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where secondary weapons could appear to float in the air, including the Cavalry Saber while using The Fool: Outlaw."
+          }
+        ]
+      },
+      {
+        "key": "archaeologist",
+        "label": "The Archaeologist",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-2d3c09e4fa4b8bf7e562bafd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist."
+          }
+        ]
+      },
+      {
+        "key": "burgess",
+        "label": "Burgess",
+        "kind": "weapon",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "topic-f2dd86e34cc18d360abb0b3e",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed missing Burgess equip sounds in the Lobby."
+          }
+        ]
+      },
+      {
+        "key": "desperado",
+        "label": "Desperado's Dance",
+        "kind": "topic",
+        "scope": "Equipment Animation",
+        "group": "equipment",
+        "entityId": "entity-51276c69c65f5b792b1890c7",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Desperado's Dance” Equipment Animation's inspect audio did not stop correctly when the animation was triggered again."
+          }
+        ]
+      },
+      {
+        "key": "assassin",
+        "label": "Assassin",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Assassin's swarm audio could briefly remain in the same position."
+          }
+        ]
+      },
+      {
+        "key": "immolators",
+        "label": "Immolators",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where hitting Immolators with a Sledgehammer or Railroad Hammer could play incorrect impact sounds."
+          }
+        ]
+      },
+      {
+        "key": "sea-wolf",
+        "label": "Sea Wolf",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-97461bbaca38d798e6ce7a47",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Sea Wolf” Hunter’s name could display a localization placeholder."
+          }
+        ]
+      },
+      {
+        "key": "traitorous",
+        "label": "The Traitorous Moon",
+        "kind": "event",
+        "scope": "Chapter III Challenge · 2.10 수정 기록",
+        "group": "events",
+        "entityId": "entity-3671e234c5a94092d248236c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "bloodmoon",
+        "label": "Blood Moon",
+        "kind": "system",
+        "scope": "",
+        "group": "events",
+        "entityId": "topic-b44ca75574633c0fd172fcd5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where default HDR settings could result in an excessively bright image compared to default SDR settings during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "bots",
+        "label": "Hunter bot",
+        "kind": "system",
+        "scope": "신규 플레이어 미션",
+        "group": "world",
+        "entityId": "entity-66f04fc683aa1b3bdae671d2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Hunter bot corpses disappeared shortly after being killed."
+          }
+        ]
+      },
+      {
+        "key": "acquired",
+        "label": "An Acquired Taste",
+        "kind": "event",
+        "scope": "Story Challenge",
+        "group": "events",
+        "entityId": "entity-d17686f93266101e6c41101b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Introduction” heading for the “An Acquired Taste” Story Challenge is displayed in English in some localized versions."
+          }
+        ]
+      },
+      {
+        "key": "beetle",
+        "label": "Stalker Beetle",
+        "kind": "topic",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "entity-a3aae05280b9ff6a7e3a3fc6",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "A loading screen image still shows the old, red version of the Stalker Beetle."
+          }
+        ]
+      },
+      {
+        "key": "cryid",
+        "label": "CryID",
+        "kind": "system",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "hellborn",
+        "label": "Hellborn",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Hellborn's fire effects can appear static during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "hanged",
+        "label": "The Hanged Man",
+        "kind": "topic",
+        "scope": "Tarot Card",
+        "group": "equipment",
+        "entityId": "entity-a7b55e180da7bc6c53fd3ad8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "devil",
+        "label": "The Devil",
+        "kind": "topic",
+        "scope": "Tarot Card",
+        "group": "equipment",
+        "entityId": "entity-88f60473b3d79838b5e34910",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "lancaster",
+        "label": "Lancaster",
+        "kind": "weapon",
+        "scope": "기본형",
+        "group": "equipment",
+        "entityId": "entity-c746b1e0cbd212f3a80e121c",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition."
+          }
+        ]
+      },
+      {
+        "key": "demon",
+        "label": "Demon’s Bane",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-d702bc532a9043293e91f153",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight."
+          }
+        ]
+      },
+      {
+        "key": "crimson",
+        "label": "Among Crimson Shadows",
+        "kind": "topic",
+        "scope": "Starter Pack",
+        "group": "equipment",
+        "entityId": "entity-0d2850d0c50e315a12014f1f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "crow-pack",
+        "label": "The Crow's Calling",
+        "kind": "topic",
+        "scope": "Starter Pack",
+        "group": "equipment",
+        "entityId": "entity-5d9cb52ba5fc2afb52184df5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "update210",
+        "label": "Update 2.10",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-cea8d3e27cb93a2a6ccb32fb",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The live servers will be taken down at 9am CET on December 8 so that we can roll out Update 2.10 and our newest Event, Carrion’s Call."
+          }
+        ]
+      },
+      {
+        "key": "carrion",
+        "label": "Carrion's Call",
+        "kind": "event",
+        "scope": "12월 8일 시작 예고 회차",
+        "group": "events",
+        "entityId": "entity-fa2762ed34a1313fb3fb51c9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Join us for Carrion's Call starting December 8th."
+          }
+        ]
+      },
+      {
+        "key": "update27",
+        "label": "Update 2.7",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-3af9f1d18806b669fd04bcda",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "update28",
+        "label": "Update 2.8",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-46b0d50b38b6b1d10fad98e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "update29",
+        "label": "Update 2.9",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-c646ec21bcfd5ec6873c4491",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "highwayman-outfit",
+        "subject": "highwayman",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 The Highwayman를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 The Highwayman를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "romanov-outfit",
+        "subject": "romanov",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Sascha Romanov를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Sascha Romanov를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "antonia-survivor-outfit",
+        "subject": "antonia-survivor",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Antonia Higuera: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Antonia Higuera: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "antonia-veteran-outfit",
+        "subject": "antonia-veteran",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Antonia Higuera: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Antonia Higuera: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "tabitha-outfit",
+        "subject": "tabitha",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Sister Tabitha를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Sister Tabitha를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "riggins-outfit",
+        "subject": "riggins",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Sgt. Riggins를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Sgt. Riggins를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "ronin-outfit",
+        "subject": "ronin",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 The Ronin를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 The Ronin를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "rat-outfit",
+        "subject": "rat",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 The Drowned Rat를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 The Drowned Rat를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "morgan-survivor-outfit",
+        "subject": "morgan-survivor",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Tennessee Morgan: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Tennessee Morgan: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "morgan-veteran-outfit",
+        "subject": "morgan-veteran",
+        "aspect": "2.10 외형 수정",
+        "value": "2.10 패치 노트는 Tennessee Morgan: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "statement": "2.10 패치 노트는 Tennessee Morgan: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran."
+          }
+        ]
+      },
+      {
+        "key": "fool-fix",
+        "subject": "fool",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 The Fool: Outlaw를 사용할 때 Cavalry Saber를 비롯한 보조 무기가 공중에 뜨던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 The Fool: Outlaw를 사용할 때 Cavalry Saber를 비롯한 보조 무기가 공중에 뜨던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where secondary weapons could appear to float in the air, including the Cavalry Saber while using The Fool: Outlaw."
+          }
+        ]
+      },
+      {
+        "key": "archaeologist-fix",
+        "subject": "archaeologist",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist."
+          }
+        ]
+      },
+      {
+        "key": "burgess-fix",
+        "subject": "burgess",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 로비의 Burgess 장착 음성 누락를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 로비의 Burgess 장착 음성 누락를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed missing Burgess equip sounds in the Lobby."
+          }
+        ]
+      },
+      {
+        "key": "desperado-fix",
+        "subject": "desperado",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Desperado's Dance 애니메이션을 다시 실행할 때 검사 음향이 제대로 멈추지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Desperado's Dance 애니메이션을 다시 실행할 때 검사 음향이 제대로 멈추지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Desperado's Dance” Equipment Animation's inspect audio did not stop correctly when the animation was triggered again."
+          }
+        ]
+      },
+      {
+        "key": "assassin-fix",
+        "subject": "assassin",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Assassin 무리의 음향이 잠시 같은 위치에 남던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Assassin 무리의 음향이 잠시 같은 위치에 남던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the Assassin's swarm audio could briefly remain in the same position."
+          }
+        ]
+      },
+      {
+        "key": "immolators-fix",
+        "subject": "immolators",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Sledgehammer 또는 Railroad Hammer로 Immolator를 타격할 때 잘못된 충격음이 나던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Sledgehammer 또는 Railroad Hammer로 Immolator를 타격할 때 잘못된 충격음이 나던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where hitting Immolators with a Sledgehammer or Railroad Hammer could play incorrect impact sounds."
+          }
+        ]
+      },
+      {
+        "key": "sea-wolf-fix",
+        "subject": "sea-wolf",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Sea Wolf 이름에 현지화 자리표시자가 나타나던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Sea Wolf 이름에 현지화 자리표시자가 나타나던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where the “Sea Wolf” Hunter’s name could display a localization placeholder."
+          }
+        ]
+      },
+      {
+        "key": "traitorous-fix",
+        "subject": "traitorous",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Blood Wells 상호작용이 The Traitorous Moon의 Chapter III Challenge에 계산되지 않던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Blood Wells 상호작용이 The Traitorous Moon의 Chapter III Challenge에 계산되지 않던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where interacting with Blood Wells did not count toward the Chapter III Challenge of The Traitorous Moon."
+          }
+        ]
+      },
+      {
+        "key": "bloodmoon-fix",
+        "subject": "bloodmoon",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 Blood Moon 시간대에 기본 HDR 화면이 기본 SDR보다 지나치게 밝아질 수 있던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 Blood Moon 시간대에 기본 HDR 화면이 기본 SDR보다 지나치게 밝아질 수 있던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed an issue where default HDR settings could result in an excessively bright image compared to default SDR settings during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "bots-fix",
+        "subject": "bots",
+        "aspect": "2.10 수정 공지",
+        "value": "2.10 패치 노트는 튜토리얼에서 헌터 봇 시체가 처치 직후 사라지던 문제를 수정했다고 설명한다.",
+        "statement": "2.10 패치 노트는 튜토리얼에서 헌터 봇 시체가 처치 직후 사라지던 문제를 수정했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Fixed a bug where Hunter bot corpses disappeared shortly after being killed."
+          }
+        ]
+      },
+      {
+        "key": "acquired-unresolved",
+        "subject": "acquired",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 일부 현지화 버전에서 An Acquired Taste의 Introduction 제목이 영어로 표시되는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 일부 현지화 버전에서 An Acquired Taste의 Introduction 제목이 영어로 표시되는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Introduction” heading for the “An Acquired Taste” Story Challenge is displayed in English in some localized versions."
+          }
+        ]
+      },
+      {
+        "key": "beetle-unresolved",
+        "subject": "beetle",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 로딩 화면 이미지에 예전의 빨간 Stalker Beetle이 남아 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 로딩 화면 이미지에 예전의 빨간 Stalker Beetle이 남아 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "A loading screen image still shows the old, red version of the Stalker Beetle."
+          }
+        ]
+      },
+      {
+        "key": "cryid-unresolved",
+        "subject": "cryid",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 CryID 친구 목록 패널을 닫으면 로그아웃되고 친구가 중복 표시될 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 CryID 친구 목록 패널을 닫으면 로그아웃되고 친구가 중복 표시될 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Closing the CryID Friends List social panel can sign the user out and cause duplicate friends to appear."
+          }
+        ]
+      },
+      {
+        "key": "hellborn-unresolved",
+        "subject": "hellborn",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 Blood Moon 시간대에 Hellborn의 불 효과가 정지해 보일 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 Blood Moon 시간대에 Hellborn의 불 효과가 정지해 보일 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The Hellborn's fire effects can appear static during the “Blood Moon” Time of Day."
+          }
+        ]
+      },
+      {
+        "key": "hanged-unresolved",
+        "subject": "hanged",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 The Hanged Man 타로 카드를 두 번째 사용하면 검은 화면으로 적 헌터를 관전하지 못할 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 The Hanged Man 타로 카드를 두 번째 사용하면 검은 화면으로 적 헌터를 관전하지 못할 수 있는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Using the “The Hanged Man” Tarot Card a second time can result in a black screen, preventing players from spectating enemy Hunters."
+          }
+        ]
+      },
+      {
+        "key": "devil-unresolved",
+        "subject": "devil",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 일부 무기에서 The Devil 타로 카드가 흔들림과 확산을 제대로 줄이지 못하는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 일부 무기에서 The Devil 타로 카드가 흔들림과 확산을 제대로 줄이지 못하는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “The Devil” Tarot Card does not correctly reduce weapon sway and spread for certain weapon types."
+          }
+        ]
+      },
+      {
+        "key": "lancaster-unresolved",
+        "subject": "lancaster",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 Lancaster의 High Velocity 탄약이 표준 탄약과 같은 탄약 풀을 사용하는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 Lancaster의 High Velocity 탄약이 표준 탄약과 같은 탄약 풀을 사용하는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "High Velocity Ammo for the Lancaster shares the same ammunition pool as its standard ammunition."
+          }
+        ]
+      },
+      {
+        "key": "demon-unresolved",
+        "subject": "demon",
+        "aspect": "2.10 미해결 문제",
+        "value": "2.10 패치 노트는 Demon’s Bane 손의 파란 불 효과가 사망 화면에 없고 일부 상호작용에서 일관되지 않게 보이는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "statement": "2.10 패치 노트는 Demon’s Bane 손의 파란 불 효과가 사망 화면에 없고 일부 상호작용에서 일관되지 않게 보이는 문제를 미해결로 나열한다. 현시점 지속 여부는 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The blue fire effects on the “Demon’s Bane” Hunter’s hands are missing from the Death Screen and can appear inconsistent when performing certain interactions in and outside of Dark Sight."
+          }
+        ]
+      },
+      {
+        "key": "cryid-xbox-freeze",
+        "subject": "cryid",
+        "aspect": "2.10 미해결 문제: XBOX",
+        "value": "2.10 패치 노트는 XBOX의 CryID 친구 목록 로비에서 Contract를 빠르게 전환하면 게임이 무기한 멈출 수 있다고 미해결 문제로 기록한다.",
+        "statement": "2.10 패치 노트는 XBOX의 CryID 친구 목록 로비에서 Contract를 빠르게 전환하면 게임이 무기한 멈출 수 있다고 미해결 문제로 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "On XBOX, rapidly switching Contracts in a CryID Friends List Lobby can cause the game to freeze indefinitely."
+          }
+        ]
+      },
+      {
+        "key": "cryid-store-invites",
+        "subject": "cryid",
+        "aspect": "2.10 미해결 문제: Microsoft Store",
+        "value": "2.10 패치 노트는 Microsoft Store 플레이어의 게임 초대 수신이 친구 목록 대신 XBOX 앱에만 표시되는 문제를 기록한다.",
+        "statement": "2.10 패치 노트는 Microsoft Store 플레이어의 게임 초대 수신이 친구 목록 대신 XBOX 앱에만 표시되는 문제를 기록한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "For Microsoft Store players, receiving game invites is only shown through the XBOX App and not through the Friends List."
+          }
+        ]
+      },
+      {
+        "key": "crimson-removal-plan",
+        "subject": "crimson",
+        "aspect": "판매 중단 예고",
+        "value": "2.10 패치 노트는 Among Crimson Shadows Starter Pack을 2026년 12월 8일부터 상점에서 제거하고 구매할 수 없게 할 예정이라고 안내한다. 실제 제거 완료나 현재 상태는 별도 확인하지 않았다.",
+        "statement": "2.10 패치 노트는 Among Crimson Shadows Starter Pack을 2026년 12월 8일부터 상점에서 제거하고 구매할 수 없게 할 예정이라고 안내한다. 실제 제거 완료나 현재 상태는 별도 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "crow-pack-removal-plan",
+        "subject": "crow-pack",
+        "aspect": "판매 중단 예고",
+        "value": "2.10 패치 노트는 The Crow's Calling Starter Pack을 2026년 12월 8일부터 상점에서 제거하고 구매할 수 없게 할 예정이라고 안내한다. 실제 제거 완료나 현재 상태는 별도 확인하지 않았다.",
+        "statement": "2.10 패치 노트는 The Crow's Calling Starter Pack을 2026년 12월 8일부터 상점에서 제거하고 구매할 수 없게 할 예정이라고 안내한다. 실제 제거 완료나 현재 상태는 별도 확인하지 않았다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The “Among Crimson Shadows” and “The Crow's Calling” Starter Packs will be removed from the store and will no longer be available for purchase as of December 8th, 2026."
+          }
+        ]
+      },
+      {
+        "key": "downtime-plan",
+        "subject": "update210",
+        "aspect": "서버 점검 예고",
+        "value": "별도의 서버 점검 공지는 Update 2.10과 Carrion’s Call 배포를 위해 12월 8일 오전 9시 CET에 서버를 중단하며 약 4시간을 예상한다고 안내한다. 이 공지 구간에 연도가 없어 적용일은 지정하지 않는다.",
+        "statement": "별도의 서버 점검 공지는 Update 2.10과 Carrion’s Call 배포를 위해 12월 8일 오전 9시 CET에 서버를 중단하며 약 4시간을 예상한다고 안내한다. 이 공지 구간에 연도가 없어 적용일은 지정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "The live servers will be taken down at 9am CET on December 8 so that we can roll out Update 2.10 and our newest Event, Carrion’s Call.\nEstimated downtime: 4 hours"
+          }
+        ]
+      },
+      {
+        "key": "carrion-start-plan",
+        "subject": "carrion",
+        "aspect": "시작 예고",
+        "value": "별도의 예고 공지는 Carrion's Call을 12월 8일 시작한다고 안내한다. 이 문구만으로 연도나 실제 시작 완료를 확정하지 않는다.",
+        "statement": "별도의 예고 공지는 Carrion's Call을 12월 8일 시작한다고 안내한다. 이 문구만으로 연도나 실제 시작 완료를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Join us for Carrion's Call starting December 8th."
+          }
+        ]
+      },
+      {
+        "key": "update27-recap",
+        "subject": "update27",
+        "aspect": "2026년 도입 회고",
+        "value": "2026년 회고 공지는 Update 2.7이 Devil’s Trail을 열었다고 설명한다.",
+        "statement": "2026년 회고 공지는 Update 2.7이 Devil’s Trail을 열었다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "update28-recap",
+        "subject": "update28",
+        "aspect": "2026년 도입 회고",
+        "value": "2026년 회고 공지는 Update 2.8이 Road to Hell과 함께 인벤토리 슬롯 개편, 새 Stronghold, 레벨 디자인 개선을 도입했다고 설명한다.",
+        "statement": "2026년 회고 공지는 Update 2.8이 Road to Hell과 함께 인벤토리 슬롯 개편, 새 Stronghold, 레벨 디자인 개선을 도입했다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      },
+      {
+        "key": "update29-recap",
+        "subject": "update29",
+        "aspect": "2026년 도입 회고",
+        "value": "2026년 회고 공지는 Update 2.9가 Blood Testament, 새 보스, 새 산탄총 및 밸런스 변경을 도입했다고 설명한다. 보스나 산탄총의 이름은 이 문장으로 특정하지 않는다.",
+        "statement": "2026년 회고 공지는 Update 2.9가 Blood Testament, 새 보스, 새 산탄총 및 밸런스 변경을 도입했다고 설명한다. 보스나 산탄총의 이름은 이 문장으로 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0eb530486a9b7c77128c83a7",
+            "quote": "Eight years of mud, blood and gunsmoke, and 2026 was one of our biggest yet. Update 2.7 opened Devil’s Trail. Update 2.8 launched Road to Hell alongside the inventory slot rework, new Strongholds and level design improvements. Update 2.9 brought Blood Testament, a new Boss, a new shotgun and a round of balance changes."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}
