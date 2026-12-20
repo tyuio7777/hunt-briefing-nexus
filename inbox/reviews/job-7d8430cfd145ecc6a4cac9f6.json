@@ -1,0 +1,32 @@
+{
+  "jobId": "job-7d8430cfd145ecc6a4cac9f6",
+  "sourceHash": "77e4e6ad627be8da313a023708eb3619b0374951c3684245b92b3a36bd0fc2cb",
+  "reviewedExtractionHash": "1edfa9374dc7f1963b0cd73feb97311a8c022567d87721fea1cd3d5f1120120b",
+  "review": {
+    "decisions": [
+      {
+        "key": "match-experience",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문은 3성 친구와의 평소 플레이 및 6성 두 명과의 낮은 킬 성적을 개인 회고로 서술한다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "positioning-reflection",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "반복 사망 후 소극적 플레이와 엄폐 활용 부족이라는 작성자의 자기 평가를 보존했다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "빨간약 한사발 드링킹 했다의 명칭과 사이트·게시물 범위가 원문 및 기존 개체와 일치하며 다른 대상과 병합하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

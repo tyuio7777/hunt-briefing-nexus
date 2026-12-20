@@ -1,0 +1,25 @@
+{
+  "jobId": "job-912aa9a59a6acb2e052dcbb2",
+  "sourceHash": "b057beb1b4ad31c8671186e39863c7e2accaaaeeeae34db2da6d64b93f1d05e7",
+  "reviewedExtractionHash": "1d40b0acd4476b125916cf647197874ad417eeacd8a148d8c3db58ee97cfc389",
+  "review": {
+    "decisions": [
+      {
+        "key": "age-warning",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Gore와 연령 경고가 원문에 명시되어 있고 판매 상태나 날짜를 추정하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "game",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Hunt: Showdown 1896의 명칭과 사이트·게시물 범위가 원문 및 기존 개체와 일치하며 다른 대상과 병합하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

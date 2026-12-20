@@ -1,0 +1,60 @@
+{
+  "jobId": "job-bed2b4924524e4bf9b5bad40",
+  "sourceHash": "03dccd96998522650ded945c300d9d6a95fb7721ebd541a722a2bb15507c53f0",
+  "reviewedExtractionHash": "5b36d353c3c7670cfbd5e24cbfc082e1c693bb7a6ff1d350163ba142f6aeeb1e",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "사이트가 직접 Steam 통계 및 Xbox·PSN 순위표를 안내하며 게임의 공식 통계로 확대하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "default-leaderboard",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Active가 global을 기본 순위표에서 대체했다는 사이트 안내와 일치한다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "console-access",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Xbox·PlayStation 이용자의 Discord 접속 안내를 정확히 귀속했다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "clans-replacement",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Clans replace Party Finder라는 기능 교체 안내와 일치하고 도입일을 추정하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "ledger",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayou Ledger의 명칭과 사이트·게시물 범위가 원문 및 기존 개체와 일치하며 다른 대상과 병합하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 명칭과 사이트·게시물 범위가 원문 및 기존 개체와 일치하며 다른 대상과 병합하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      },
+      {
+        "key": "clans",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Clans의 명칭과 사이트·게시물 범위가 원문 및 기존 개체와 일치하며 다른 대상과 병합하지 않았다. 당시 출처에 한정한 AI 의미 대조이며 독립 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

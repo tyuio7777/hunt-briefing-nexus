@@ -1,0 +1,132 @@
+{
+  "jobId": "job-f24db2deace6f3ad373c98d0",
+  "sourceHash": "0287ee600e48010ccc8ce135bbee7d92cec0b0d7215d55fc2a3b9bcbff54ec98",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-b8f2be1ab0a439a4125afc85",
+        "evidence": [
+          {
+            "quote": "The Bayou Ledger",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "group": "sources",
+        "key": "ledger",
+        "kind": "system",
+        "label": "Bayou Ledger",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-d26e9e7ab2c59e7f90b9ea7d",
+        "evidence": [
+          {
+            "quote": "Hunt: Showdown 1896 stats tracker The Bayou Roster",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "group": "sources",
+        "key": "roster",
+        "kind": "system",
+        "label": "The Bayou Roster",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Clans replace Party Finder.",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "group": "sources",
+        "key": "clans",
+        "kind": "system",
+        "label": "Clans",
+        "scope": "Bayou Ledger"
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "통계 서비스 소개",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Hunt: Showdown 1896 stats tracker The Bayou Roster\nSteam leaderboard and player stats for Hunt: Showdown 1896 See also Xbox and PSN leaderboards",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "key": "roster-description",
+        "statement": "수집 화면은 The Bayou Roster를 Hunt: Showdown 1896 통계 추적기로 소개하며 Steam 순위표·플레이어 통계와 Xbox·PSN 순위표를 안내한다.",
+        "subject": "roster",
+        "supersedes": [],
+        "value": "수집 화면은 The Bayou Roster를 Hunt: Showdown 1896 통계 추적기로 소개하며 Steam 순위표·플레이어 통계와 Xbox·PSN 순위표를 안내한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "기본 순위표 변경 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "The Active leaderboard has replaced the global leaderboard as the default.",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "key": "default-leaderboard",
+        "statement": "Bayou Ledger의 수집 화면은 Active leaderboard가 global leaderboard를 대신해 기본 순위표가 되었다고 안내한다. 게임 자체의 순위표 변경으로 확대하지 않는다.",
+        "subject": "ledger",
+        "supersedes": [],
+        "value": "Bayou Ledger의 수집 화면은 Active leaderboard가 global leaderboard를 대신해 기본 순위표가 되었다고 안내한다. 게임 자체의 순위표 변경으로 확대하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "콘솔 사이트 접속 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Xbox and PlayStation hunters can sign in to the new console site with Discord.",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "key": "console-access",
+        "statement": "Bayou Ledger의 수집 화면은 Xbox·PlayStation 이용자가 Discord로 새 콘솔 사이트에 로그인할 수 있다고 안내한다.",
+        "subject": "ledger",
+        "supersedes": [],
+        "value": "Bayou Ledger의 수집 화면은 Xbox·PlayStation 이용자가 Discord로 새 콘솔 사이트에 로그인할 수 있다고 안내한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "기능 교체 안내",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Clans replace Party Finder.",
+            "sourceId": "source-fa001bc077117fefe702b5df"
+          }
+        ],
+        "key": "clans-replacement",
+        "statement": "Bayou Ledger의 수집 화면은 Clans가 Party Finder를 대체한다고 안내한다. 최초 도입일이나 현재 기능 상태는 별도로 확인하지 않았다.",
+        "subject": "clans",
+        "supersedes": [],
+        "value": "Bayou Ledger의 수집 화면은 Clans가 Party Finder를 대체한다고 안내한다. 최초 도입일이나 현재 기능 상태는 별도로 확인하지 않았다."
+      }
+    ],
+    "relations": []
+  }
+}
