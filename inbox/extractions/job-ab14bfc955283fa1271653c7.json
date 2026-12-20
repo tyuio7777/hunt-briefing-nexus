@@ -1,0 +1,45 @@
+{
+  "jobId": "job-ab14bfc955283fa1271653c7",
+  "sourceHash": "be0e77328867cf69cf879e0eea2e93af8090e68d08c648f26fc6470853642ea7",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "겜 끝나고 봇인지는 알수있음?",
+        "kind": "topic",
+        "scope": "DCInside 공개 게시물 58401",
+        "group": "sources",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-f0a072b42e82cdf36afb1655",
+            "quote": "겜 끝나고 봇인지는 알수있음?"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "bot-question",
+        "subject": "post",
+        "aspect": "작성자의 봇 식별 질문",
+        "value": "작성자는 낮은 MMR의 친구를 포함한 뉴비 트리오에서 게임이 쉬워졌다고 느끼며, 경기 후 '알수없는 플레이어' 표기가 봇 여부를 뜻하는지 질문한다. 이 질문만으로 봇 식별 규칙이나 실제 상대가 봇이었음을 확정하지 않는다.",
+        "statement": "작성자는 낮은 MMR의 친구를 포함한 뉴비 트리오에서 게임이 쉬워졌다고 느끼며, 경기 후 '알수없는 플레이어' 표기가 봇 여부를 뜻하는지 질문한다. 이 질문만으로 봇 식별 규칙이나 실제 상대가 봇이었음을 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-f0a072b42e82cdf36afb1655",
+            "quote": "뉴비 트리오로 돌리는데 한친구가 mmr이 좀 낮아서 그친구끼면 먼가 겜이 쉬운데 매치끝나고 알수없는 플레이어?로 뜨면 봇아니지? 걍 궁굼해서"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

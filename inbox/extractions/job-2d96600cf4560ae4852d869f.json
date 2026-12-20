@@ -1,0 +1,423 @@
+{
+  "jobId": "job-2d96600cf4560ae4852d869f",
+  "sourceHash": "555583a0e7e8a96483bd7a01a2498955c01393aec83fcb1238e068b99db57dce",
+  "extraction": {
+    "entities": [
+      {
+        "key": "dlc",
+        "label": "Pearl of the Bayou",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "entity-8b65cf616073d17dc377134b",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Title: Hunt: Showdown 1896 – Pearl of the Bayou"
+          }
+        ]
+      },
+      {
+        "key": "game",
+        "label": "Hunt: Showdown 1896",
+        "kind": "topic",
+        "scope": "Steam 기본 게임",
+        "group": "sources",
+        "entityId": "entity-063075663690d1c7666cdab8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This content requires the base game Hunt: Showdown 1896 on Steam in order to play."
+          }
+        ]
+      },
+      {
+        "key": "hunter",
+        "label": "Mourning Pearl",
+        "kind": "character",
+        "scope": "Legendary Hunter",
+        "group": "world",
+        "entityId": "entity-222593b5196e6dc97655812f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Mourning Pearl (Hunter)"
+          }
+        ]
+      },
+      {
+        "key": "keystone",
+        "label": "The Keystone",
+        "kind": "topic",
+        "scope": "Marathon Skin",
+        "group": "equipment",
+        "entityId": "entity-49ad4086c7fdfb5b97003325",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "The Keystone (Marathon)"
+          }
+        ]
+      },
+      {
+        "key": "rose",
+        "label": "Plantation Rose",
+        "kind": "topic",
+        "scope": "New Army Skin",
+        "group": "equipment",
+        "entityId": "entity-803a86bfefb182b5bdbb59fe",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Plantation Rose (New Army)"
+          }
+        ]
+      },
+      {
+        "key": "swift",
+        "label": "Plantation Rose: Swift",
+        "kind": "topic",
+        "scope": "New Army Swift Skin",
+        "group": "equipment",
+        "entityId": "entity-40ca594a7ff8b05872b9e4f5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Plantation Rose: Swift (New Army Swift)"
+          }
+        ]
+      },
+      {
+        "key": "emerald",
+        "label": "Noxious Emerald",
+        "kind": "topic",
+        "scope": "Poison Bomb Skin",
+        "group": "equipment",
+        "entityId": "entity-6daab46ebd761ece9d6cd1b2",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Noxious Emerald (Poison Bomb)"
+          }
+        ]
+      },
+      {
+        "key": "avatar",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Avatar",
+        "group": "equipment",
+        "entityId": "entity-3d58bbbab56edecb9172abf8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Mourning Pearl (Avatar)"
+          }
+        ]
+      },
+      {
+        "key": "frame",
+        "label": "Mourning Pearl",
+        "kind": "topic",
+        "scope": "Player Profile Frame",
+        "group": "equipment",
+        "entityId": "entity-22a04912b5d633137c5983e3",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "plantation",
+        "label": "Pearl Plantation",
+        "kind": "location",
+        "scope": "Mourning Pearl 배경 설정",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "She was marrying the young master of Pearl Plantation."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "release-date",
+        "subject": "dlc",
+        "aspect": "상점 출시일 표기",
+        "value": "Steam 상점은 Pearl of the Bayou의 출시일을 2026년 12월 9일로 표시한다. 현재 판매 상태와 구분한다.",
+        "statement": "Steam 상점은 Pearl of the Bayou의 출시일을 2026년 12월 9일로 표시한다. 현재 판매 상태와 구분한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Release Date: Dec 9, 2026"
+          }
+        ]
+      },
+      {
+        "key": "cosmetic",
+        "subject": "dlc",
+        "aspect": "개발자 콘텐츠 설명",
+        "value": "개발자는 이 DLC를 외형 전용 콘텐츠로 설명한다.",
+        "statement": "개발자는 이 DLC를 외형 전용 콘텐츠로 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "While this cosmetic-only DLC does not contain mature content, please note that the base game, Hunt: Showdown 1896, features depictions of violence during gameplay."
+          }
+        ]
+      },
+      {
+        "key": "composition",
+        "subject": "dlc",
+        "aspect": "구성 안내",
+        "value": "상점은 헌터 1개·무기 3개·소모품 1개·아바타 1개·프레임 1개를 포함한다고 설명한다.",
+        "statement": "상점은 헌터 1개·무기 3개·소모품 1개·아바타 1개·프레임 1개를 포함한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "lore-widow",
+        "subject": "hunter",
+        "aspect": "배경 설정",
+        "value": "상점 배경 설정은 Mourning Pearl을 Pearl Plantation의 과부로 묘사하며, 남편에게 정확히 무슨 일이 일어났는지는 아무도 알아내지 못했다고 서술한다. 살해 주체를 확정하지 않는다.",
+        "statement": "상점 배경 설정은 Mourning Pearl을 Pearl Plantation의 과부로 묘사하며, 남편에게 정확히 무슨 일이 일어났는지는 아무도 알아내지 못했다고 서술한다. 살해 주체를 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Baptized in the same Pearl river that she was named after, the widow of Pearl Plantation haunts the grounds of her former glory as though she’s guarding a twisted secret. And maybe she is...nobody ever found out exactly what happened to her husband."
+          }
+        ]
+      },
+      {
+        "key": "emerald-inspiration",
+        "subject": "emerald",
+        "aspect": "외형 배경 설정",
+        "value": "상점은 Noxious Emerald의 Poison Bomb 외형이 Mourning Pearl이 죽은 남편에게서 물려받은 가보에서 영감을 얻었다고 설명한다.",
+        "statement": "상점은 Noxious Emerald의 Poison Bomb 외형이 Mourning Pearl이 죽은 남편에게서 물려받은 가보에서 영감을 얻었다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This Poison Bomb was inspired by an heirloom that Mourning Pearl inherited from her dead husband."
+          }
+        ]
+      },
+      {
+        "key": "plantation-marriage",
+        "subject": "hunter",
+        "aspect": "배경 설정의 혼인",
+        "value": "상점 배경 설정에서 Pearl은 Pearl Plantation의 젊은 주인과 결혼한 것으로 서술된다.",
+        "statement": "상점 배경 설정에서 Pearl은 Pearl Plantation의 젊은 주인과 결혼한 것으로 서술된다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "She was marrying the young master of Pearl Plantation."
+          }
+        ]
+      },
+      {
+        "key": "return-lore",
+        "subject": "hunter",
+        "aspect": "배경 설정의 귀환",
+        "value": "상점 배경 설정은 Pearl이 상속받은 재산을 누리러 New Orleans로 떠났다가 돌아왔다고 서술한다.",
+        "statement": "상점 배경 설정은 Pearl이 상속받은 재산을 누리러 New Orleans로 떠났다가 돌아왔다고 서술한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "Pearl donned the widow’s black and left for a while to enjoy her new inheritance in New Orleans. But it was true, what the priest said. One couldn’t wash the mud of DeSalle off themselves that easily. She was soon back."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "hunter-in-dlc",
+        "from": "hunter",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Mourning Pearl (Hunter)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "keystone-in-dlc",
+        "from": "keystone",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 The Keystone (Marathon)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "rose-in-dlc",
+        "from": "rose",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Plantation Rose (New Army)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "swift-in-dlc",
+        "from": "swift",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Plantation Rose: Swift (New Army Swift)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "emerald-in-dlc",
+        "from": "emerald",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Noxious Emerald (Poison Bomb)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "avatar-in-dlc",
+        "from": "avatar",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Mourning Pearl (Avatar)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "frame-in-dlc",
+        "from": "frame",
+        "to": "dlc",
+        "type": "part_of",
+        "statement": "상점 설명은 Mourning Pearl (Frame)를 Pearl of the Bayou DLC 구성품으로 명시한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This DLC contains one Hunter, three Weapons, one Consumable, one Avatar, and one Frame:\n- Mourning Pearl (Hunter)\n- The Keystone (Marathon)\n- Plantation Rose (New Army)\n- Plantation Rose: Swift (New Army Swift)\n- Noxious Emerald (Poison Bomb)\n- Mourning Pearl (Avatar)\n- Mourning Pearl (Frame)"
+          }
+        ]
+      },
+      {
+        "key": "requires-game",
+        "from": "dlc",
+        "to": "game",
+        "type": "requires",
+        "statement": "Steam 상점은 이 DLC를 플레이하려면 Steam의 Hunt: Showdown 1896 기본 게임이 필요하다고 안내한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-3b6985f15028965a0a754083",
+            "quote": "This content requires the base game Hunt: Showdown 1896 on Steam in order to play."
+          }
+        ]
+      }
+    ]
+  }
+}

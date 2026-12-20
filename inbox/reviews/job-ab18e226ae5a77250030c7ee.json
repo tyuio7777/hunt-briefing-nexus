@@ -1,0 +1,46 @@
+{
+  "jobId": "job-ab18e226ae5a77250030c7ee",
+  "sourceHash": "370c529dfb10296c45e6bdc2a3bd0a55d0f107b3bff30b77890f5d716925f72f",
+  "reviewedExtractionHash": "46d2e286604e96c23ff94e1521776774d9dbf3a15caa7b602950f2f0a64eb591",
+  "review": {
+    "decisions": [
+      {
+        "key": "aim-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "작성자의 조준 평가 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "firing-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "작성자의 발사 간격 체감 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "reload-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "작성자의 장전 방식 평가 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "capacity-opinion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "작성자의 장탄수 평가 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "렝커스터만의 특장점은 뭐가 있을거 같음?의 명칭·종류·DCInside 공개 게시물 58111 범위를 원문과 대조했다. 변형·동명 항목을 혼합하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

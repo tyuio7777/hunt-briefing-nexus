@@ -1,0 +1,60 @@
+{
+  "jobId": "job-f24db2deace6f3ad373c98d0",
+  "sourceHash": "0287ee600e48010ccc8ce135bbee7d92cec0b0d7215d55fc2a3b9bcbff54ec98",
+  "reviewedExtractionHash": "653b8d53d9445bc55b70ca89332498b0306dc71330f8285e87b43c388c043957",
+  "review": {
+    "decisions": [
+      {
+        "key": "roster-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "통계 서비스 소개 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "default-leaderboard",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기본 순위표 변경 안내 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "console-access",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "콘솔 사이트 접속 안내 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "clans-replacement",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기능 교체 안내 진술은 원문 의미와 조건·수치에 부합한다. 당시 출처에 귀속된 설명으로 한정하고 현재 유효성이나 별도 적용일을 추정하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "ledger",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Bayou Ledger의 명칭·종류·대상 범위를 원문과 대조했다. 변형·동명 항목을 혼합하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "roster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "The Bayou Roster의 명칭·종류·대상 범위를 원문과 대조했다. 변형·동명 항목을 혼합하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "clans",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "Clans의 명칭·종류·Bayou Ledger 범위를 원문과 대조했다. 변형·동명 항목을 혼합하지 않는다. AI 의미 대조이며 독립적인 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
