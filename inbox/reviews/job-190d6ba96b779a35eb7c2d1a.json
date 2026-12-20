@@ -1,0 +1,1012 @@
+{
+  "jobId": "job-190d6ba96b779a35eb7c2d1a",
+  "sourceHash": "3c94c93c1c0529906b1212fbf3806d1025687614ea87cb2fb75bf0d29d883e61",
+  "reviewedExtractionHash": "e866be81d14a0c991df202a523d564325330bedcea19eb8ea4abd3c5dd9aa5dd",
+  "review": {
+    "decisions": [
+      {
+        "key": "t5-hotfix-deployed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 배포 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-hotfix-downtime",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 배포 방식: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-hotfix-download",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 다운로드 크기: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-hotfix-restart",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 클라이언트 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-recovery-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1 사용 조건 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-vitality-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1 사용 조건 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-weak-vitality-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1 사용 조건 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-recovery-full-health",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1 최대 체력 사용: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 1: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 2: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 3: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 4: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 5: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-6",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 6: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-7",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 7: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-8",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 8: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-9",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 9: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-10",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 10: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-11",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 11: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-12",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 12: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-13",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 13: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-14",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 14: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-15",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 15: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-16",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 16: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-17",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 17: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-18",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 18: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-fix-19",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 공지: 19: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-patch-open-issue",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 미해결 문제 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-dlc-availability",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 판매 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-dll-fix-build",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 수정 빌드 예고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-dll-beta-progress",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 임시 빌드 진행도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-planned",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 시작 예정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-stage-1",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 안내된 1단계 보상: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-stage-2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 안내된 2단계 보상: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-stage-3",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 안내된 3단계 보상: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-stage-4",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 안내된 4단계 보상: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-stage-5",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 안내된 5단계 보상: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-reward-pool",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 무작위 보상 풀: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-exclusions",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 보상 제외: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-winter-login",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 보상 수령 조건: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lawless-permanent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 도입 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lawless-free",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 이용 계획: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lawless-chapters",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 구성: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-heavy-knife-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lancaster-cleaver-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-knife-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-mako-claw-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bomb-lance-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lemat-pistol-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-nitro-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-avtomat-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-beetle-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-packmule-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-hive-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bots-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-voices-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-tarot-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-military-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-medical-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-clockmaker-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-firefighter-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-dial-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-map-fragment-210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 변경 안내: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-knife-damage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 약한 근접 피해: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bomb-heavy",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 강한 근접 피해: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bomb-stamina",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 강한 근접 소모: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bomb-spread",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 산탄 확산: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lemat-base-velocity",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 기본 탄속: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lemat-fmj",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 FMJ 탄약 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lemat-hv",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 High Velocity 탄약 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-lemat-shell",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 산탄 예비 탄약: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-nitro-price",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 가격 조정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bots-mixed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 혼합 로비: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-bots-highrank",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 고랭크 팀원 예외: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-voices-count",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 음성 세트 수: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-voices-settings",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 설정 선택: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-fragment-use",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 사용 횟수: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-loot-items",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 대상 제한: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-loot-default",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 기본 수량: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-shadow-catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 연계 변경: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-cryid-alpha",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 Alpha 도입: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-registration",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 계정 등록: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t5-hotfix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1.1의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-patch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10.1의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-recovery",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Recovery Shot의 명칭·종류·Consumable 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-vitality",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Vitality Shot의 명칭·종류·Consumable 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-weak-vitality",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Weak Vitality shot의 명칭·종류·Consumable 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-quick-draw",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Quick Draw의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-riggins",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sgt. Riggins의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. CryID의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Pearl of the Bayou의 명칭·종류·DLC 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-mourning-hunter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Mourning Pearl의 명칭·종류·Legendary Hunter 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Keystone의 명칭·종류·Marathon Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Plantation Rose의 명칭·종류·New Army Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-rose-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Plantation Rose: Swift의 명칭·종류·New Army Swift Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Noxious Emerald의 명칭·종류·Poison Bomb Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-mourning-avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Mourning Pearl의 명칭·종류·Player Profile Avatar 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-mourning-frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Mourning Pearl의 명칭·종류·Player Profile Frame 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-dll-notice",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Temporary solution for players with blocked DLLs의 명칭·종류·Steam 공지 · Update 2.10 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-patch210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 Carrion's Call Patch Notes의 명칭·종류·Steam 패치 노트 · Update 2.10 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-vulture",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Vulture의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-winter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Winter’s Gift의 명칭·종류·Carrion's Call · 2026년 12월 공동 이벤트 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-lawless",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Lawless Noon의 명칭·종류·Carrion's Call · Story Challenge 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-antonia-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Antonia Higuera: Bandito의 명칭·종류·Lawless Noon 보상 · Antonia Higuera: Bandito 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-oliver-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Oliver Whitman: Bandito의 명칭·종류·Lawless Noon 보상 · Oliver Whitman: Bandito 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Partners In Crime의 명칭·종류·Lawless Noon 보상 · Partners In Crime 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Widower의 명칭·종류·Lawless Noon 보상 · Widower 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-bandito-title",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bandito의 명칭·종류·Lawless Noon 보상 · Bandito 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-heavy-knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Heavy Knife의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-lancaster-cleaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Lancaster Cleaver의 명칭·종류·Cleaver 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-knife",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Knife의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-mako-claw",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Mako Claw의 명칭·종류·Claw 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-bomb-lance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bomb Lance의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-lemat-pistol",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. LeMat Pistol의 명칭·종류·Pistol 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-nitro",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Nitro Express의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-avtomat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Mosin-Nagant M1891 Avtomat의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Stalker Beetle의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-packmule",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Packmule의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-hive",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hive의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hunter bot의 명칭·종류·신규 플레이어 미션 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-voices",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hunter Voices의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-tarot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Tarot Cards의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-military",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Military Supply의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-medical",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Medical Supply의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-clockmaker",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Clockmaker’s Supply의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-firefighter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Firefighter Supply의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-dial",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Destiny’s Dial의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-map-fragment",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Map Fragment의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-looting",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Looting의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-shadow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Shadow Leap의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-catalyst",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Catalyst의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t5-mourning-hunter-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-keystone-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-rose-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-rose-swift-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-emerald-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-mourning-avatar-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-mourning-frame-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. part_of 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-lawless-reward-antonia-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-lawless-reward-oliver-bandito",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-lawless-reward-partners",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-lawless-reward-widower",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "t5-lawless-reward-bandito-title",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

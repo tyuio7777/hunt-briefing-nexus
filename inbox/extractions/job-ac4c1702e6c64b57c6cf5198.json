@@ -1,0 +1,45 @@
+{
+  "jobId": "job-ac4c1702e6c64b57c6cf5198",
+  "sourceHash": "4c9bc161cb689195015b0162402465adfca8995fe76f7b1f0c28ebc66e6603ea",
+  "extraction": {
+    "entities": [
+      {
+        "key": "dlc",
+        "label": "Sage of Joseon",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-2b059334aecaf7253adf7784",
+            "quote": "Hunt: Showdown 1896 - Sage of Joseon"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "cosmetic-description",
+        "subject": "dlc",
+        "aspect": "상점 개발자 설명",
+        "value": "Sage of Joseon의 Steam 연령 확인 화면에 실린 개발자 설명은 이 DLC를 외형 전용 콘텐츠로 설명한다. 상세 구성·출시일·현재 판매 여부는 이 화면으로 확인하지 않는다.",
+        "statement": "Sage of Joseon의 Steam 연령 확인 화면에 실린 개발자 설명은 이 DLC를 외형 전용 콘텐츠로 설명한다. 상세 구성·출시일·현재 판매 여부는 이 화면으로 확인하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-2b059334aecaf7253adf7784",
+            "quote": "While this cosmetic-only DLC does not contain mature content, please note that the base game, Hunt: Showdown 1896, features depictions of violence during gameplay."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "jobId": "job-e3cc3f19a0b749173d74ef0f",
+  "sourceHash": "5f2a0bc869b8f368a819bbd73cb8c674e3026d2d104c3efa45989ffde060f3f0",
+  "reviewedExtractionHash": "df09671c386a75630ff3b4b461d1bac5ff33dc2a25230f74c8f75ff36f890abf",
+  "review": {
+    "decisions": [
+      {
+        "key": "t6-archaeologist-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-highwayman-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-romanov-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-antonia-survivor-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-antonia-veteran-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-tabitha-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-riggins-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-ronin-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-rat-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-morgan-survivor-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-morgan-veteran-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 외형 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-fool-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-archaeologist-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-burgess-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-desperado-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-assassin-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-immolators-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-sea-wolf-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-traitorous-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-bloodmoon-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-bots-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-acquired-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-beetle-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-cryid-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-hellborn-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-hanged-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-devil-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-lancaster-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-demon-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-cryid-xbox-freeze",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: XBOX: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-cryid-store-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 미해결 문제: Microsoft Store: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-crimson-removal-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 판매 중단 예고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-crow-pack-removal-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 판매 중단 예고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-downtime-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 서버 점검 예고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-carrion-start-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 시작 예고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-update27-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2026년 도입 회고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-update28-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2026년 도입 회고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-update29-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2026년 도입 회고: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-archaeologist",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Archaeologist의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-highwayman",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Highwayman의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-romanov",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sascha Romanov의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-antonia-survivor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Antonia Higuera: Survivor의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-antonia-veteran",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Antonia Higuera: Veteran의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-tabitha",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sister Tabitha의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-riggins",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sgt. Riggins의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-ronin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Ronin의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-rat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Drowned Rat의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-morgan-survivor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Tennessee Morgan: Survivor의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-morgan-veteran",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Tennessee Morgan: Veteran의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-fool",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Fool: Outlaw의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-burgess",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Burgess의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-desperado",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Desperado's Dance의 명칭·종류·Equipment Animation 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-assassin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Assassin의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-immolators",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Immolators의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-sea-wolf",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sea Wolf의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-traitorous",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Traitorous Moon의 명칭·종류·Chapter III Challenge · 2.10 수정 기록 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-bloodmoon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Blood Moon의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hunter bot의 명칭·종류·신규 플레이어 미션 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-acquired",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. An Acquired Taste의 명칭·종류·Story Challenge 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Stalker Beetle의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. CryID의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-hellborn",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hellborn의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Hanged Man의 명칭·종류·Tarot Card 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Devil의 명칭·종류·Tarot Card 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Lancaster의 명칭·종류·기본형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-demon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Demon’s Bane의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Among Crimson Shadows의 명칭·종류·Starter Pack 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-crow-pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Crow's Calling의 명칭·종류·Starter Pack 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-update210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Update 2.10의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-carrion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Carrion's Call의 명칭·종류·12월 8일 시작 예고 회차 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-update27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Update 2.7의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-update28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Update 2.8의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-update29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Update 2.9의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

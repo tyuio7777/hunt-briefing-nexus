@@ -1,0 +1,242 @@
+{
+  "jobId": "job-e1b025cdb06f408b760544ad",
+  "sourceHash": "040194098c300fb05536f187a5b67ab1479b1b6d330b34bbe4bbdd50815417da",
+  "reviewedExtractionHash": "93c1e5c9255f57d18807599e53d08095ae1387fc747f2fd3a22a5adb6466179b",
+  "review": {
+    "decisions": [
+      {
+        "key": "g-event-launch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 과거 시작 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-challenge-launch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 과거 시작 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-unlock",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 당시 해금 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-three-stages",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 공동 도전 단계: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-boss-target",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 분류 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-rotjaw-type",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 분류 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-hellborn-type",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 분류 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-armored",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 첫 전투 단계: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-transform",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 전투 단계 전환: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-phase2",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 두 번째 전투 단계: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-no-return",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 단계 복귀 제한: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-reward",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 처치 보상 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-siphon-function",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 특성 기능 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-wells-mention",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 이벤트 연관 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-banish",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 추방 중 주변 몬스터 행동: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-teaser",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 과거 암시 보도: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-warren-story",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 이벤트 서사: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-dependence",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 이벤트 서사 변화: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-identity-unconfirmed",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Warren Russett와의 동일성 미확인: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "g-bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bloodskin의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-event",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Blood Testament의 명칭·종류·2026 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-challenge",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Make Them Bleed의 명칭·종류·2026 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-rotjaw",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Rotjaw의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-hellborn",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hellborn의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-siphon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Siphon의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-wells",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Blood Wells의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-moon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Blood Moon의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-warren",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Warren Russett의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-lynch",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Lynch의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-update29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Update 2.9의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-gamescom",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Gamescom 2026의 명칭·종류·2026 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "g-boss-rewards-siphon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. rewards 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      },
+      {
+        "key": "g-event-challenge",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. related_to 연결을 원문이 구성 목록·보상·동시 시작으로 명시하며 대상은 구별된다. 적용 날짜를 추정하지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

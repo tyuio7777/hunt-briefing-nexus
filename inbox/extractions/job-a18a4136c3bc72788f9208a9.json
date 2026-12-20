@@ -1,0 +1,45 @@
+{
+  "jobId": "job-a18a4136c3bc72788f9208a9",
+  "sourceHash": "61a9f85111a2d8ee456e7f034197b7cd2889f0f254553c5e2f8322a0f6e30721",
+  "extraction": {
+    "entities": [
+      {
+        "key": "dlc",
+        "label": "Bound by Blood",
+        "kind": "topic",
+        "scope": "DLC",
+        "group": "equipment",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-1259065b5bce32b758cd9226",
+            "quote": "Hunt: Showdown 1896 - Bound by Blood"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "cosmetic-description",
+        "subject": "dlc",
+        "aspect": "상점 개발자 설명",
+        "value": "Bound by Blood의 Steam 연령 확인 화면에 실린 개발자 설명은 이 DLC를 외형 전용 콘텐츠로 설명한다. 상세 구성·출시일·현재 판매 여부는 이 화면으로 확인하지 않는다.",
+        "statement": "Bound by Blood의 Steam 연령 확인 화면에 실린 개발자 설명은 이 DLC를 외형 전용 콘텐츠로 설명한다. 상세 구성·출시일·현재 판매 여부는 이 화면으로 확인하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-1259065b5bce32b758cd9226",
+            "quote": "While this cosmetic-only DLC does not contain mature content, please note that the base game, Hunt: Showdown 1896, features depictions of violence during gameplay."
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "jobId": "job-7e6267925121b7023c579d4d",
+  "sourceHash": "fc411ba08b0026dab79c6458d375c87298795581e14253aa618c0a34a8dec6cc",
+  "reviewedExtractionHash": "979981d8945eb9d021f39ca64bb7bd8910592d81d43b7b9b284201c2a8f6aa80",
+  "review": {
+    "decisions": [
+      {
+        "key": "t6-cryid-registration",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 계정 등록: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-change",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: Alpha 변경 제한: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-platform-friends",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 플랫폼 친구 표시: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-social-crossplatform",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 플랫폼 간 친구 검색: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-separate-friendships",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 친구 관계 구분: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-recent-count",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 최근 플레이어 목록: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-recent-expiry",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 최근 플레이어 보존: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-parallel-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 동시 초대: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-lobbycodes",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 로비 코드: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-crossplay",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 크로스플레이 제한: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-categories",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 목록 분류: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-appear-offline",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 오프라인 표시: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-block-matchmaking",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 차단 제한: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid-future-management",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Alpha 안내: 향후 기능 계획: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-mmr-half",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 표시 간격: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-mmr-percent",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 구간 정의: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-mmr-example",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 구간 예시: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-mmr-unchanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 실제 MMR: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-water-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-grunts-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bloodskin-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bileweaver-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-immolators-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bats-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-meatheads-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-scrapbeak-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bots-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-drilling-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-lemat-marksman-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bomb-lance-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-frag-arrows-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-krag-silencer-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-tarot-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-firstaid-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-fidget-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bow-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-sticky-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-ranger-swift-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-fusees-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-necrosis-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 시각 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-bone-broth-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 시각 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-springfield-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 애니메이션 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-officer-deadeye-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 애니메이션 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-pennyshot-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 애니메이션 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-dolch-precision-animation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 애니메이션 수정: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-divine-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t7-fool-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. 2.10 수정 공지: 원문 문맥과 조건이 주장에 부합한다. 당시 설명·예정·미확인을 구별했고 현재 적용이나 확인되지 않은 날짜를 추가하지 않았다."
+      },
+      {
+        "key": "t6-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. CryID의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-mmr",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. MMR의 명칭·종류·별 표시 · Update 2.10 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-water",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Water Bottle의 명칭·종류·장비 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-grunts",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Grunts의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bloodskin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bloodskin의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bileweaver",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bileweaver의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-immolators",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Immolators의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bats",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bats의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-meatheads",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Meatheads의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-scrapbeak",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Scrapbeak의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bots",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hunter bot의 명칭·종류·신규 플레이어 미션 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-drilling",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Drilling의 명칭·종류·기본형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-lemat-marksman",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. LeMat Carbine Marksman의 명칭·종류·Marksman 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bomb-lance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bomb Lance의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-frag-arrows",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Frag Arrows의 명칭·종류·탄약 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-krag-silencer",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Krag Silencer의 명칭·종류·Silencer 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-tarot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Tarot Cards의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-firstaid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. First Aid Kits의 명칭·종류·치료 도구 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-fidget",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Fidget Blade의 명칭·종류·Throwing Knives Equipment Animation 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Hunting Bow의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-sticky",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Sticky Bomb의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-ranger-swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Ranger 73 Swift의 명칭·종류·Swift 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-fusees",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Fusees의 명칭·종류·도구 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-necrosis",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Necrosis의 명칭·종류·Hive Bomb Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-bone-broth",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Bone Broth의 명칭·종류·Hive Bomb Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-springfield",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Springfield 1866의 명칭·종류·기본형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-officer-deadeye",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Officer Carbine Deadeye의 명칭·종류·Deadeye 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-pennyshot",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Derringer Pennyshot의 명칭·종류·Pennyshot 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-dolch-precision",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Dolch 96 Precision의 명칭·종류·Precision 변형 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t6-divine",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. Divine Submission의 명칭·종류·Railroad Hammer Skin 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      },
+      {
+        "key": "t7-fool",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "AI 원문 대조이며 독립적인 사실 확인은 아니다. The Fool: Outlaw의 명칭·종류·개체 범위가 원문과 맞으며 다른 변형·회차와 합치지 않았다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
