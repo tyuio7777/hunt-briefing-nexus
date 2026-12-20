@@ -1,0 +1,585 @@
+{
+  "jobId": "job-e1b025cdb06f408b760544ad",
+  "sourceHash": "040194098c300fb05536f187a5b67ab1479b1b6d330b34bbe4bbdd50815417da",
+  "extraction": {
+    "entities": [
+      {
+        "key": "g-bloodskin",
+        "label": "Bloodskin",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-event",
+        "label": "Blood Testament",
+        "kind": "event",
+        "scope": "2026",
+        "group": "events",
+        "entityId": "entity-fa0e0cabd8776433c3740a38",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament only launched in Hunt: Showdown 1896 on September 8, 2026, together with the large Make Them Bleed Community Challenge."
+          }
+        ]
+      },
+      {
+        "key": "g-challenge",
+        "label": "Make Them Bleed",
+        "kind": "event",
+        "scope": "2026",
+        "group": "events",
+        "entityId": "entity-ca377fc7c14a5d2824a68d00",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament only launched in Hunt: Showdown 1896 on September 8, 2026, together with the large Make Them Bleed Community Challenge."
+          }
+        ]
+      },
+      {
+        "key": "g-rotjaw",
+        "label": "Rotjaw",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-hellborn",
+        "label": "Hellborn",
+        "kind": "monster",
+        "scope": "",
+        "group": "world",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-siphon",
+        "label": "Siphon",
+        "kind": "trait",
+        "scope": "",
+        "group": "equipment",
+        "entityId": "topic-b8cf9eccda31d3c1dc28292f",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Defeating Bloodskin also rewards you with the Siphon Burn Trait, which you may already know from the Blood Wells introduced with the current event. Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-wells",
+        "label": "Blood Wells",
+        "kind": "system",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-be635e77b2cf44aba2f216d1",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Defeating Bloodskin also rewards you with the Siphon Burn Trait, which you may already know from the Blood Wells introduced with the current event. Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-moon",
+        "label": "Blood Moon",
+        "kind": "system",
+        "scope": "",
+        "group": "events",
+        "entityId": "topic-b44ca75574633c0fd172fcd5",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Their behavior resembles the intense phase of the Blood Moon and remains active throughout the banish."
+          }
+        ]
+      },
+      {
+        "key": "g-warren",
+        "label": "Warren Russett",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-bacb77ddffefa93356e4f386",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament revolves around the Hunter Warren Russett, who lost everything to the Corruption. Lynch eventually offers him a newly developed blood serum."
+          }
+        ]
+      },
+      {
+        "key": "g-lynch",
+        "label": "Lynch",
+        "kind": "character",
+        "scope": "",
+        "group": "world",
+        "entityId": "entity-56e6671e4d50034fcb8a78b8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament revolves around the Hunter Warren Russett, who lost everything to the Corruption. Lynch eventually offers him a newly developed blood serum."
+          }
+        ]
+      },
+      {
+        "key": "g-update29",
+        "label": "Update 2.9",
+        "kind": "update",
+        "scope": "",
+        "group": "updates",
+        "entityId": "entity-c646ec21bcfd5ec6873c4491",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Instead, the team pointed toward Update 2.9 and a previously unrevealed “new nightmare“ that would be unleashed during Blood Testament."
+          }
+        ]
+      },
+      {
+        "key": "g-gamescom",
+        "label": "Gamescom 2026",
+        "kind": "event",
+        "scope": "2026",
+        "group": "events",
+        "entityId": "",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "The reveal is especially interesting for us because Crytek had essentially been hiding the new boss right in front of us at Gamescom 2026."
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "g-event-launch",
+        "subject": "g-event",
+        "aspect": "과거 시작 보도",
+        "value": "Guided 기사는 Blood Testament가 2026년 9월 8일 시작됐다고 보도한다. 다른 연도·회차나 현시점 진행 상태로 확대하지 않는다.",
+        "statement": "Guided 기사는 Blood Testament가 2026년 9월 8일 시작됐다고 보도한다. 다른 연도·회차나 현시점 진행 상태로 확대하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament only launched in Hunt: Showdown 1896 on September 8, 2026, together with the large Make Them Bleed Community Challenge."
+          }
+        ]
+      },
+      {
+        "key": "g-challenge-launch",
+        "subject": "g-challenge",
+        "aspect": "과거 시작 보도",
+        "value": "Guided 기사는 Make Them Bleed 공동 도전이 Blood Testament와 함께 2026년 9월 8일 시작됐다고 보도한다.",
+        "statement": "Guided 기사는 Make Them Bleed 공동 도전이 Blood Testament와 함께 2026년 9월 8일 시작됐다고 보도한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament only launched in Hunt: Showdown 1896 on September 8, 2026, together with the large Make Them Bleed Community Challenge."
+          }
+        ]
+      },
+      {
+        "key": "g-unlock",
+        "subject": "g-bloodskin",
+        "aspect": "당시 해금 보도",
+        "value": "Guided 기사는 공동 이벤트의 마지막 단계를 달성해 새 보스 Bloodskin을 해금했다고 보도한다. 정확한 해금일이나 현시점 이용 가능성은 지정하지 않는다.",
+        "statement": "Guided 기사는 공동 이벤트의 마지막 단계를 달성해 새 보스 Bloodskin을 해금했다고 보도한다. 정확한 해금일이나 현시점 이용 가능성은 지정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "The mystery of Blood Testament has been solved: The Hunt Showdown community has reached the final stage of the Community Event and unleashed the previously teased nightmare. It turns out to be an entirely new boss called Bloodskin."
+          }
+        ]
+      },
+      {
+        "key": "g-three-stages",
+        "subject": "g-event",
+        "aspect": "공동 도전 단계",
+        "value": "Guided 기사는 플레이어들이 세 번째이자 마지막 단계에 도달했다고 보도한다.",
+        "statement": "Guided 기사는 플레이어들이 세 번째이자 마지막 단계에 도달했다고 보도한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Just a few days later, players have already reached the third and final stage."
+          }
+        ]
+      },
+      {
+        "key": "g-boss-target",
+        "subject": "g-bloodskin",
+        "aspect": "분류 보도",
+        "value": "Guided 기사는 Bloodskin을 Rotjaw·Hellborn 같은 Wild Target과 구분되는 Boss Target으로 소개한다.",
+        "statement": "Guided 기사는 Bloodskin을 Rotjaw·Hellborn 같은 Wild Target과 구분되는 Boss Target으로 소개한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-rotjaw-type",
+        "subject": "g-rotjaw",
+        "aspect": "분류 보도",
+        "value": "Guided 기사는 Rotjaw를 Wild Target의 예로 든다. Bloodskin과 동일 개체로 보지 않는다.",
+        "statement": "Guided 기사는 Rotjaw를 Wild Target의 예로 든다. Bloodskin과 동일 개체로 보지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-hellborn-type",
+        "subject": "g-hellborn",
+        "aspect": "분류 보도",
+        "value": "Guided 기사는 Hellborn을 Wild Target의 예로 든다. Bloodskin과 동일 개체로 보지 않는다.",
+        "statement": "Guided 기사는 Hellborn을 Wild Target의 예로 든다. Bloodskin과 동일 개체로 보지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Bloodskin is not simply another monster or Wild Target like Rotjaw or Hellborn. Crytek introduces the creature as a proper Boss Target."
+          }
+        ]
+      },
+      {
+        "key": "g-armored",
+        "subject": "g-bloodskin",
+        "aspect": "첫 전투 단계",
+        "value": "Guided 기사는 첫 단계의 Bloodskin이 두꺼운 갑옷으로 보호되고 비교적 느리게 움직이지만 근접전에서 큰 피해를 줄 수 있다고 설명한다.",
+        "statement": "Guided 기사는 첫 단계의 Bloodskin이 두꺼운 갑옷으로 보호되고 비교적 느리게 움직이지만 근접전에서 큰 피해를 줄 수 있다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "At the beginning, Bloodskin is protected by heavy armor. In this state, the boss moves relatively slowly, but can deal heavy damage in close combat."
+          }
+        ]
+      },
+      {
+        "key": "g-transform",
+        "subject": "g-bloodskin",
+        "aspect": "전투 단계 전환",
+        "value": "Guided 기사는 전투가 진행되며 보호 껍질이 파괴되고 Bloodskin이 변신한다고 설명한다.",
+        "statement": "Guided 기사는 전투가 진행되며 보호 껍질이 파괴되고 Bloodskin이 변신한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "As the fight progresses, its protective shell is destroyed and Bloodskin transforms."
+          }
+        ]
+      },
+      {
+        "key": "g-phase2",
+        "subject": "g-bloodskin",
+        "aspect": "두 번째 전투 단계",
+        "value": "Guided 기사는 두 번째 단계의 Bloodskin이 더 빠르고 민첩해지며 순간이동으로 둥지 안의 헌터를 기습해 근거리에서 공격한다고 설명한다.",
+        "statement": "Guided 기사는 두 번째 단계의 Bloodskin이 더 빠르고 민첩해지며 순간이동으로 둥지 안의 헌터를 기습해 근거리에서 공격한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "During the second phase, the previously sluggish enemy becomes considerably faster and more agile. Bloodskin can now teleport and uses this ability to surprise Hunters inside its lair before attacking them at close range."
+          }
+        ]
+      },
+      {
+        "key": "g-no-return",
+        "subject": "g-bloodskin",
+        "aspect": "단계 복귀 제한",
+        "value": "Guided 기사는 두 번째 단계에 들어간 Bloodskin이 갑옷 형태로 돌아가지 않는다고 설명한다.",
+        "statement": "Guided 기사는 두 번째 단계에 들어간 Bloodskin이 갑옷 형태로 돌아가지 않는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Once the second phase has begun, the boss will not return to its armored form."
+          }
+        ]
+      },
+      {
+        "key": "g-reward",
+        "subject": "g-bloodskin",
+        "aspect": "처치 보상 보도",
+        "value": "Guided 기사는 Bloodskin 처치 보상으로 Siphon Burn Trait를 받는다고 설명한다.",
+        "statement": "Guided 기사는 Bloodskin 처치 보상으로 Siphon Burn Trait를 받는다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Defeating Bloodskin also rewards you with the Siphon Burn Trait, which you may already know from the Blood Wells introduced with the current event. Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-siphon-function",
+        "subject": "g-siphon",
+        "aspect": "특성 기능 보도",
+        "value": "Guided 기사는 Siphon을 적 헌터를 루팅할 때 Scarce Trait를 훔칠 수 있는 특성으로 설명한다.",
+        "statement": "Guided 기사는 Siphon을 적 헌터를 루팅할 때 Scarce Trait를 훔칠 수 있는 특성으로 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-wells-mention",
+        "subject": "g-wells",
+        "aspect": "이벤트 연관 보도",
+        "value": "Guided 기사는 Blood Wells가 당시 이벤트와 함께 도입됐으며 Siphon을 얻는 맥락에서 이미 알려진 대상으로 설명한다. 정확한 도입일은 특정하지 않는다.",
+        "statement": "Guided 기사는 Blood Wells가 당시 이벤트와 함께 도입됐으며 Siphon을 얻는 맥락에서 이미 알려진 대상으로 설명한다. 정확한 도입일은 특정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Defeating Bloodskin also rewards you with the Siphon Burn Trait, which you may already know from the Blood Wells introduced with the current event. Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-banish",
+        "subject": "g-bloodskin",
+        "aspect": "추방 중 주변 몬스터 행동",
+        "value": "Guided 기사는 Bloodskin의 추방을 시작하면 주변 몬스터가 더 공격적으로 변하며, Blood Moon의 강렬한 단계와 비슷한 행동이 추방 내내 이어진다고 설명한다. Blood Moon 자체가 발생한다고 단정하지 않는다.",
+        "statement": "Guided 기사는 Bloodskin의 추방을 시작하면 주변 몬스터가 더 공격적으로 변하며, Blood Moon의 강렬한 단계와 비슷한 행동이 추방 내내 이어진다고 설명한다. Blood Moon 자체가 발생한다고 단정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Once you begin banishing Bloodskin, monsters in the surrounding area become more aggressive. Their behavior resembles the intense phase of the Blood Moon and remains active throughout the banish."
+          }
+        ]
+      },
+      {
+        "key": "g-teaser",
+        "subject": "g-update29",
+        "aspect": "과거 암시 보도",
+        "value": "Guided 기사는 Gamescom 인터뷰 당시 Crytek이 새 보스 질문에 직접 확답하지 않고 Update 2.9와 Blood Testament에서 해방될 'new nightmare'를 언급했다고 회고한다.",
+        "statement": "Guided 기사는 Gamescom 인터뷰 당시 Crytek이 새 보스 질문에 직접 확답하지 않고 Update 2.9와 Blood Testament에서 해방될 'new nightmare'를 언급했다고 회고한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "During our interview, we directly asked the developers when Hunt: Showdown 1896 would finally receive another new boss. Crytek did not want to give us a clear answer. Instead, the team pointed toward Update 2.9 and a previously unrevealed “new nightmare“ that would be unleashed during Blood Testament."
+          }
+        ]
+      },
+      {
+        "key": "g-warren-story",
+        "subject": "g-warren",
+        "aspect": "이벤트 서사",
+        "value": "Guided 기사는 Blood Testament가 Corruption으로 모든 것을 잃은 헌터 Warren Russett를 중심으로 전개되며 Lynch가 새 혈청을 제안한다고 설명한다.",
+        "statement": "Guided 기사는 Blood Testament가 Corruption으로 모든 것을 잃은 헌터 Warren Russett를 중심으로 전개되며 Lynch가 새 혈청을 제안한다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament revolves around the Hunter Warren Russett, who lost everything to the Corruption. Lynch eventually offers him a newly developed blood serum."
+          }
+        ]
+      },
+      {
+        "key": "g-dependence",
+        "subject": "g-warren",
+        "aspect": "이벤트 서사 변화",
+        "value": "Guided 기사는 Russett가 점점 강한 피의 갈증과 혈청 의존을 갖게 된다고 설명한다.",
+        "statement": "Guided 기사는 Russett가 점점 강한 피의 갈증과 혈청 의존을 갖게 된다고 설명한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Russett subsequently develops an increasingly powerful thirst for blood and becomes dependent on the serum."
+          }
+        ]
+      },
+      {
+        "key": "g-identity-unconfirmed",
+        "subject": "g-bloodskin",
+        "aspect": "Warren Russett와의 동일성 미확인",
+        "value": "Guided 기사는 Bloodskin이 공식적으로 Warren Russett인지 Crytek의 명시적 확인 전까지 신중히 다뤄야 한다고 밝힌다. 둘을 같은 개체로 통합하지 않는다.",
+        "statement": "Guided 기사는 Bloodskin이 공식적으로 Warren Russett인지 Crytek의 명시적 확인 전까지 신중히 다뤄야 한다고 밝힌다. 둘을 같은 개체로 통합하지 않는다.",
+        "applicability": "unknown",
+        "certainty": "unconfirmed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Whether Bloodskin officially is Warren Russett, however, should still be treated cautiously until Crytek explicitly confirms the connection."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "key": "g-boss-rewards-siphon",
+        "from": "g-bloodskin",
+        "to": "g-siphon",
+        "type": "rewards",
+        "statement": "Guided 기사는 Bloodskin 처치 시 Siphon Burn Trait가 보상으로 주어진다고 설명한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Defeating Bloodskin also rewards you with the Siphon Burn Trait, which you may already know from the Blood Wells introduced with the current event. Siphon allows you to steal a Scarce Trait when looting an enemy Hunter."
+          }
+        ]
+      },
+      {
+        "key": "g-event-challenge",
+        "from": "g-challenge",
+        "to": "g-event",
+        "type": "related_to",
+        "statement": "Guided 기사는 2026년 Make Them Bleed 공동 도전과 Blood Testament가 함께 시작됐다고 보도한다.",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "evidence": [
+          {
+            "sourceId": "source-0059268294dffbbd3b8215c3",
+            "quote": "Blood Testament only launched in Hunt: Showdown 1896 on September 8, 2026, together with the large Make Them Bleed Community Challenge."
+          }
+        ]
+      }
+    ]
+  }
+}

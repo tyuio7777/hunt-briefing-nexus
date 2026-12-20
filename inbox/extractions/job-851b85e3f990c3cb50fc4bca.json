@@ -1,0 +1,1762 @@
+{
+  "jobId": "job-851b85e3f990c3cb50fc4bca",
+  "sourceHash": "3c94c93c1c0529906b1212fbf3806d1025687614ea87cb2fb75bf0d29d883e61",
+  "extraction": {
+    "entities": [
+      {
+        "aliases": [],
+        "entityId": "entity-05c8cd7a68b1441f1d5248fd",
+        "evidence": [
+          {
+            "quote": "The CryID Friends List introduces new ways to establish and manage friendships directly within Hunt, without relying solely on your platform's social functionality.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "updates",
+        "key": "t6-cryid",
+        "kind": "system",
+        "label": "CryID",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-4d5b83328997a324839b3781",
+        "evidence": [
+          {
+            "quote": "Improved MMR Star Rating Display",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "updates",
+        "key": "t6-mmr",
+        "kind": "system",
+        "label": "MMR",
+        "scope": "별 표시 · Update 2.10"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where hitting an ignited barrel directly with a Water Bottle could cause it to explode.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-water",
+        "kind": "topic",
+        "label": "Water Bottle",
+        "scope": "장비"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Grunts did not properly surround the player.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-grunts",
+        "kind": "monster",
+        "label": "Grunts",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "topic-6660065f355ab190f2b1340d",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-bloodskin",
+        "kind": "monster",
+        "label": "Bloodskin",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-27e84c3af7841441460be7ab",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-bileweaver",
+        "kind": "monster",
+        "label": "Bileweaver",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Immolators did not knock down other monsters.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-immolators",
+        "kind": "monster",
+        "label": "Immolators",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bats could not be killed using Concertina Bombs.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-bats",
+        "kind": "monster",
+        "label": "Bats",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-meatheads",
+        "kind": "monster",
+        "label": "Meatheads",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed an issue where Scrapbeak's feather effects could appear excessively dense depending on system specifications.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-scrapbeak",
+        "kind": "monster",
+        "label": "Scrapbeak",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-66f04fc683aa1b3bdae671d2",
+        "evidence": [
+          {
+            "quote": "Fixed several issues where Hunter bots could switch weapons without an animation or delay, shoot through walls without a clear line of sight, or kill other Hunter bots far away from the player.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-bots",
+        "kind": "system",
+        "label": "Hunter bot",
+        "scope": "신규 플레이어 미션"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-41c6b69c31519456d755bbab",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-drilling",
+        "kind": "weapon",
+        "label": "Drilling",
+        "scope": "기본형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-428b79829e9e9039878a72bd",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-lemat-marksman",
+        "kind": "weapon",
+        "label": "LeMat Carbine Marksman",
+        "scope": "Marksman 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-140bc9e3f7c4948aa88d7138",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-bomb-lance",
+        "kind": "weapon",
+        "label": "Bomb Lance",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Frag Arrows did not detonate upon contact with fire.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-frag-arrows",
+        "kind": "topic",
+        "label": "Frag Arrows",
+        "scope": "탄약"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-18e406643f22693585804036",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-krag-silencer",
+        "kind": "weapon",
+        "label": "Krag Silencer",
+        "scope": "Silencer 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-fc621c89758737818dfd7854",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-tarot",
+        "kind": "topic",
+        "label": "Tarot Cards",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-firstaid",
+        "kind": "topic",
+        "label": "First Aid Kits",
+        "scope": "치료 도구"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-05abd700020b0a483fad246d",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-fidget",
+        "kind": "topic",
+        "label": "Fidget Blade",
+        "scope": "Throwing Knives Equipment Animation"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-b71011257b6aa85db31e0f98",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where parts of certain Skins for the Hunting Bow could remain visible in first person after throwing a Throwing Spear.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-bow",
+        "kind": "weapon",
+        "label": "Hunting Bow",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-d8d6a0f1d2b6372a93616c67",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues affecting Sticky Bombs, including missing geometry when placed on the ground or on Supply Point crates.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-sticky",
+        "kind": "weapon",
+        "label": "Sticky Bomb",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue where Subsonic Ammo textures were missing during the Ranger 73 Swift's speed-loading animation.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-ranger-swift",
+        "kind": "weapon",
+        "label": "Ranger 73 Swift",
+        "scope": "Swift 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue where Fusees appeared excessively bright during darker Times of Day.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-fusees",
+        "kind": "topic",
+        "label": "Fusees",
+        "scope": "도구"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-73324c250101e03db0018f90",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-necrosis",
+        "kind": "topic",
+        "label": "Necrosis",
+        "scope": "Hive Bomb Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-c7d6e08731d01f0648ab6457",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-bone-broth",
+        "kind": "topic",
+        "label": "Bone Broth",
+        "scope": "Hive Bomb Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-springfield",
+        "kind": "weapon",
+        "label": "Springfield 1866",
+        "scope": "기본형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-officer-deadeye",
+        "kind": "weapon",
+        "label": "Officer Carbine Deadeye",
+        "scope": "Deadeye 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-pennyshot",
+        "kind": "weapon",
+        "label": "Derringer Pennyshot",
+        "scope": "Pennyshot 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-dolch-precision",
+        "kind": "weapon",
+        "label": "Dolch 96 Precision",
+        "scope": "Precision 변형"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-f713ae1691696d6d1f9abee8",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "equipment",
+        "key": "t6-divine",
+        "kind": "topic",
+        "label": "Divine Submission",
+        "scope": "Railroad Hammer Skin"
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-2d3c09e4fa4b8bf7e562bafd",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t6-archaeologist",
+        "kind": "character",
+        "label": "The Archaeologist",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-cadade8624fff945ce4a20ed",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-highwayman",
+        "kind": "character",
+        "label": "The Highwayman",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-romanov",
+        "kind": "character",
+        "label": "Sascha Romanov",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-antonia-survivor",
+        "kind": "character",
+        "label": "Antonia Higuera: Survivor",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-antonia-veteran",
+        "kind": "character",
+        "label": "Antonia Higuera: Veteran",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "entity-a25b30c928f11fb20595d85b",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-tabitha",
+        "kind": "character",
+        "label": "Sister Tabitha",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-riggins",
+        "kind": "character",
+        "label": "Sgt. Riggins",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-ronin",
+        "kind": "character",
+        "label": "The Ronin",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-rat",
+        "kind": "character",
+        "label": "The Drowned Rat",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-morgan-survivor",
+        "kind": "character",
+        "label": "Tennessee Morgan: Survivor",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-morgan-veteran",
+        "kind": "character",
+        "label": "Tennessee Morgan: Veteran",
+        "scope": ""
+      },
+      {
+        "aliases": [],
+        "entityId": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where secondary weapons could appear to float in the air, including the Cavalry Saber while using The Fool: Outlaw.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "group": "world",
+        "key": "t7-fool",
+        "kind": "character",
+        "label": "The Fool: Outlaw",
+        "scope": ""
+      }
+    ],
+    "assertions": [
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 계정 등록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "No separate account registration is required.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-registration",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 별도 계정 등록이 필요하지 않다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 별도 계정 등록이 필요하지 않다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: Alpha 변경 제한",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "During the Alpha release, you will not be able to change your CryID yourself. Any changes will require assistance from our internal team.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-change",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 Alpha 기간에는 사용자가 직접 CryID를 변경할 수 없고 내부 팀의 지원이 필요하다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 Alpha 기간에는 사용자가 직접 CryID를 변경할 수 없고 내부 팀의 지원이 필요하다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 플랫폼 친구 표시",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Your existing platform friends will automatically appear in your CryID Friends List.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-platform-friends",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 기존 플랫폼 친구가 CryID 친구 목록에 자동으로 나타난다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 기존 플랫폼 친구가 CryID 친구 목록에 자동으로 나타난다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 플랫폼 간 친구 검색",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Find and add other Hunt players, including those on different platforms, by searching for their CryID.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-social-crossplatform",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 다른 플랫폼의 Hunt 플레이어도 CryID 검색으로 찾아 친구로 추가할 수 있다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 다른 플랫폼의 Hunt 플레이어도 CryID 검색으로 찾아 친구로 추가할 수 있다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 친구 관계 구분",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Platform friendships and CryID friendships are separate relationships, with certain social actions remaining subject to your platform's functionality, permissions, and privacy settings.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-separate-friendships",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플랫폼 친구 관계와 CryID 친구 관계는 별개이며 일부 동작은 플랫폼 기능·권한·개인정보 설정의 적용을 받는다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플랫폼 친구 관계와 CryID 친구 관계는 별개이며 일부 동작은 플랫폼 기능·권한·개인정보 설정의 적용을 받는다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 최근 플레이어 목록",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Your 30 most recent player encounters are stored, with older entries automatically replaced as you encounter new players.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-recent-count",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 만난 플레이어 30명을 저장하고 새로운 만남이 생기면 오래된 항목을 대체한다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 만난 플레이어 30명을 저장하고 새로운 만남이 생기면 오래된 항목을 대체한다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 최근 플레이어 보존",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "There is no time-based expiration for players within your Recently Played list.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-recent-expiry",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 플레이어 목록에는 시간에 따른 만료가 없다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 최근 플레이어 목록에는 시간에 따른 만료가 없다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 동시 초대",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Send multiple game invitations in parallel, without needing to wait for individual players to respond before inviting another Hunter.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-parallel-invites",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 응답을 기다리지 않고 여러 게임 초대를 동시에 보낼 수 있다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 응답을 기다리지 않고 여러 게임 초대를 동시에 보낼 수 있다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 로비 코드",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Lobby Codes remain available, allowing you to invite other Hunters to your lobby without adding them as friends.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-lobbycodes",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 추가 없이 로비로 초대하는 Lobby Codes가 계속 제공된다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 추가 없이 로비로 초대하는 Lobby Codes가 계속 제공된다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 크로스플레이 제한",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "CryID Friends List does not introduce crossplay between PC and console. Existing crossplay compatibility and team size restrictions remain unchanged.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-crossplay",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 CryID 친구 목록은 PC와 콘솔 사이의 크로스플레이를 도입하지 않으며 기존 호환성과 팀 크기 제한은 유지된다고 명시한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 CryID 친구 목록은 PC와 콘솔 사이의 크로스플레이를 도입하지 않으며 기존 호환성과 팀 크기 제한은 유지된다고 명시한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 목록 분류",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Your Friends List is organized into three categories: Online, Offline, and Blocked.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-categories",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 목록은 Online·Offline·Blocked로 나뉜다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 친구 목록은 Online·Offline·Blocked로 나뉜다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 오프라인 표시",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Prefer to keep your in-game online status private? You can select Appear Offline from your player profile.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-appear-offline",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 프로필에서 Appear Offline을 선택할 수 있다고 설명한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 프로필에서 Appear Offline을 선택할 수 있다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 차단 제한",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Please note: Blocking a player does not prevent you from being matched with them through random matchmaking.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-block-matchmaking",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 차단은 무작위 매치메이킹에서 그 플레이어와 만나는 것을 막지 않는다고 명시한다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 플레이어 차단은 무작위 매치메이킹에서 그 플레이어와 만나는 것을 막지 않는다고 명시한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "Alpha 안내: 향후 기능 계획",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Future updates will include dedicated CryID account management functionality, giving players greater control over their in-game identity.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-cryid-future-management",
+        "statement": "이 Steam 패치 노트의 CryID Alpha 안내는 향후 업데이트에 CryID 계정 관리 기능을 포함할 계획이라고 설명한다. 구현 완료 여부는 확정하지 않는다.",
+        "subject": "t6-cryid",
+        "supersedes": [],
+        "value": "이 Steam 패치 노트의 CryID Alpha 안내는 향후 업데이트에 CryID 계정 관리 기능을 포함할 계획이라고 설명한다. 구현 완료 여부는 확정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 표시 간격",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Personal star rating shown in post-Mission team details screen are now shown as half stars.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-mmr-half",
+        "statement": "2.10 패치 노트는 미션 후 팀 상세 화면의 개인 별 등급을 반 별 단위로 표시한다고 설명한다.",
+        "subject": "t6-mmr",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 미션 후 팀 상세 화면의 개인 별 등급을 반 별 단위로 표시한다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 구간 정의",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Star rating brackets are now defined as a percentage of the active player base.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-mmr-percent",
+        "statement": "2.10 패치 노트는 별 등급 구간을 활동 플레이어 인구의 백분율로 정의한다고 설명한다.",
+        "subject": "t6-mmr",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 별 등급 구간을 활동 플레이어 인구의 백분율로 정의한다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 구간 예시",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "As an example, the 6-star bracket is the top 3% of the active population, and the 5.5-star bracket is the top 3-7% of the population.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-mmr-example",
+        "statement": "2.10 패치 노트는 6성은 활동 인구 상위 3%, 5.5성은 상위 3~7%라는 예시를 제시한다.",
+        "subject": "t6-mmr",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 6성은 활동 인구 상위 3%, 5.5성은 상위 3~7%라는 예시를 제시한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 실제 MMR",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "This will result in star-rating adjustments, so visual changes in what star rating a player falls in is expected. Player's actual MMR is untouched.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-mmr-unchanged",
+        "statement": "2.10 패치 노트는 별 등급 표시가 조정되더라도 실제 플레이어 MMR은 변경하지 않는다고 명시한다.",
+        "subject": "t6-mmr",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 별 등급 표시가 조정되더라도 실제 플레이어 MMR은 변경하지 않는다고 명시한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where hitting an ignited barrel directly with a Water Bottle could cause it to explode.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-water-fix",
+        "statement": "2.10 패치 노트는 점화된 통을 Water Bottle로 직접 맞히면 폭발하던 문제를 수정했다고 설명한다.",
+        "subject": "t6-water",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 점화된 통을 Water Bottle로 직접 맞히면 폭발하던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Grunts did not properly surround the player.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-grunts-fix",
+        "statement": "2.10 패치 노트는 Grunt가 플레이어를 적절히 둘러싸지 않던 문제를 수정했다고 설명한다.",
+        "subject": "t6-grunts",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Grunt가 플레이어를 적절히 둘러싸지 않던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed an exploit where damaging a dead Bloodskin tentacle could count toward challenge progress.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bloodskin-fix",
+        "statement": "2.10 패치 노트는 죽은 Bloodskin 촉수에 가한 피해가 도전 진행도로 계산되던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bloodskin",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 죽은 Bloodskin 촉수에 가한 피해가 도전 진행도로 계산되던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bileweavers could pass through solid obstacles.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bileweaver-fix",
+        "statement": "2.10 패치 노트는 Bileweaver가 고체 장애물을 통과하던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bileweaver",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Bileweaver가 고체 장애물을 통과하던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Immolators did not knock down other monsters.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-immolators-fix",
+        "statement": "2.10 패치 노트는 Immolator가 다른 몬스터를 넘어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "subject": "t6-immolators",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Immolator가 다른 몬스터를 넘어뜨리지 않던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Bats could not be killed using Concertina Bombs.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bats-fix",
+        "statement": "2.10 패치 노트는 Concertina Bomb으로 박쥐를 죽일 수 없던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bats",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Concertina Bomb으로 박쥐를 죽일 수 없던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Meatheads did not drop Traits when killed in Soul Survivor.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-meatheads-fix",
+        "statement": "2.10 패치 노트는 Soul Survivor에서 처치된 Meathead가 Trait를 떨어뜨리지 않던 문제를 수정했다고 설명한다.",
+        "subject": "t6-meatheads",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Soul Survivor에서 처치된 Meathead가 Trait를 떨어뜨리지 않던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed an issue where Scrapbeak's feather effects could appear excessively dense depending on system specifications.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-scrapbeak-fix",
+        "statement": "2.10 패치 노트는 시스템 사양에 따라 Scrapbeak 깃털 효과가 지나치게 조밀하게 보이던 문제를 수정했다고 설명한다.",
+        "subject": "t6-scrapbeak",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 시스템 사양에 따라 Scrapbeak 깃털 효과가 지나치게 조밀하게 보이던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several issues where Hunter bots could switch weapons without an animation or delay, shoot through walls without a clear line of sight, or kill other Hunter bots far away from the player.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bots-fix",
+        "statement": "2.10 패치 노트는 헌터 봇이 애니메이션·지연 없이 무기를 바꾸거나 명확한 시야 없이 벽 너머로 사격하거나 플레이어에서 먼 다른 봇을 죽이던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bots",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 헌터 봇이 애니메이션·지연 없이 무기를 바꾸거나 명확한 시야 없이 벽 너머로 사격하거나 플레이어에서 먼 다른 봇을 죽이던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Drilling had 100% accuracy while jump-shooting.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-drilling-fix",
+        "statement": "2.10 패치 노트는 Drilling의 점프 사격 명중률이 100%였던 문제를 수정했다고 설명한다.",
+        "subject": "t6-drilling",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Drilling의 점프 사격 명중률이 100%였던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where High Velocity Ammo for the LeMat Carbine Marksman had FMJ Ammo properties.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-lemat-marksman-fix",
+        "statement": "2.10 패치 노트는 LeMat Carbine Marksman의 High Velocity 탄약에 FMJ 속성이 적용되던 문제를 수정했다고 설명한다.",
+        "subject": "t6-lemat-marksman",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 LeMat Carbine Marksman의 High Velocity 탄약에 FMJ 속성이 적용되던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Choke Clouds could immediately detonate Bomb Lance projectiles.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bomb-lance-fix",
+        "statement": "2.10 패치 노트는 Choke Cloud가 Bomb Lance 투사체를 즉시 폭발시키던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bomb-lance",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Choke Cloud가 Bomb Lance 투사체를 즉시 폭발시키던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Frag Arrows did not detonate upon contact with fire.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-frag-arrows-fix",
+        "statement": "2.10 패치 노트는 Frag Arrow가 불에 닿아도 폭발하지 않던 문제를 수정했다고 설명한다.",
+        "subject": "t6-frag-arrows",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Frag Arrow가 불에 닿아도 폭발하지 않던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the Krag Silencer equipped with Subsonic Ammo could be detected using the “Blast Sense” Trait.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-krag-silencer-fix",
+        "statement": "2.10 패치 노트는 Subsonic 탄약을 사용하는 Krag Silencer가 Blast Sense로 감지되던 문제를 수정했다고 설명한다.",
+        "subject": "t6-krag-silencer",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Subsonic 탄약을 사용하는 Krag Silencer가 Blast Sense로 감지되던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where Tarot Cards could be consumed without applying their effects after performing certain actions.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-tarot-fix",
+        "statement": "2.10 패치 노트는 특정 동작 뒤 Tarot Card가 효과 없이 소모되던 문제를 수정했다고 설명한다.",
+        "subject": "t6-tarot",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 특정 동작 뒤 Tarot Card가 효과 없이 소모되던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where First Aid Kits could not be used to heal teammates standing in deep water.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-firstaid-fix",
+        "statement": "2.10 패치 노트는 깊은 물에 선 팀원을 First Aid Kit로 치료할 수 없던 문제를 수정했다고 설명한다.",
+        "subject": "t6-firstaid",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 깊은 물에 선 팀원을 First Aid Kit로 치료할 수 없던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where the “Fidget Blade” Equipment Animation did not work with certain Skins for Throwing Knives.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-fidget-fix",
+        "statement": "2.10 패치 노트는 일부 Throwing Knives 스킨에서 Fidget Blade 장비 애니메이션이 작동하지 않던 문제를 수정했다고 설명한다.",
+        "subject": "t6-fidget",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 일부 Throwing Knives 스킨에서 Fidget Blade 장비 애니메이션이 작동하지 않던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where parts of certain Skins for the Hunting Bow could remain visible in first person after throwing a Throwing Spear.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bow-fix",
+        "statement": "2.10 패치 노트는 Throwing Spear를 던진 뒤 일부 Hunting Bow 스킨이 1인칭 화면에 남던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bow",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Throwing Spear를 던진 뒤 일부 Hunting Bow 스킨이 1인칭 화면에 남던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues affecting Sticky Bombs, including missing geometry when placed on the ground or on Supply Point crates.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-sticky-fix",
+        "statement": "2.10 패치 노트는 바닥이나 Supply Point 상자에 놓인 Sticky Bomb의 형상 누락 등 시각 문제를 수정했다고 설명한다.",
+        "subject": "t6-sticky",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 바닥이나 Supply Point 상자에 놓인 Sticky Bomb의 형상 누락 등 시각 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue where Subsonic Ammo textures were missing during the Ranger 73 Swift's speed-loading animation.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-ranger-swift-fix",
+        "statement": "2.10 패치 노트는 Ranger 73 Swift 고속 장전 애니메이션에서 Subsonic 탄약 텍스처가 빠지던 문제를 수정했다고 설명한다.",
+        "subject": "t6-ranger-swift",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Ranger 73 Swift 고속 장전 애니메이션에서 Subsonic 탄약 텍스처가 빠지던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue where Fusees appeared excessively bright during darker Times of Day.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-fusees-fix",
+        "statement": "2.10 패치 노트는 어두운 시간대에 Fusee가 지나치게 밝게 보이던 문제를 수정했다고 설명한다.",
+        "subject": "t6-fusees",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 어두운 시간대에 Fusee가 지나치게 밝게 보이던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 시각 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-necrosis-fix",
+        "statement": "2.10 패치 노트는 Necrosis Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "subject": "t6-necrosis",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Necrosis Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 시각 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several visual issues where insects could clip through the glass of the “Necrosis” and “Bone Broth” Skins for the Hive Bomb.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-bone-broth-fix",
+        "statement": "2.10 패치 노트는 Bone Broth Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다.",
+        "subject": "t6-bone-broth",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Bone Broth Hive Bomb 스킨에서 곤충이 유리를 뚫고 보이던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 애니메이션 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-springfield-animation",
+        "statement": "2.10 패치 노트는 Springfield 1866의 Fast Fingers 조합에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "subject": "t6-springfield",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Springfield 1866의 Fast Fingers 조합에 영향을 주는 애니메이션 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 애니메이션 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-officer-deadeye-animation",
+        "statement": "2.10 패치 노트는 Officer Carbine Deadeye에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "subject": "t6-officer-deadeye",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Officer Carbine Deadeye에 영향을 주는 애니메이션 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 애니메이션 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-pennyshot-animation",
+        "statement": "2.10 패치 노트는 Derringer Pennyshot에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "subject": "t6-pennyshot",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Derringer Pennyshot에 영향을 주는 애니메이션 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 애니메이션 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several animation issues affecting the Springfield 1866 with the “Fast Fingers” Trait, the Officer Carbine Deadeye, the Derringer Pennyshot, and the Dolch 96 Precision.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-dolch-precision-animation",
+        "statement": "2.10 패치 노트는 Dolch 96 Precision에 영향을 주는 애니메이션 문제를 수정했다고 설명한다.",
+        "subject": "t6-dolch-precision",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Dolch 96 Precision에 영향을 주는 애니메이션 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping issues affecting Charms attached to the “Divine Submission” Skin for the Railroad Hammer.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-divine-fix",
+        "statement": "2.10 패치 노트는 Railroad Hammer의 Divine Submission 스킨에 부착한 Charm의 겹침 문제를 수정했다고 설명한다.",
+        "subject": "t6-divine",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Railroad Hammer의 Divine Submission 스킨에 부착한 Charm의 겹침 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t6-archaeologist-fix",
+        "statement": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "subject": "t6-archaeologist",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-highwayman-outfit",
+        "statement": "2.10 패치 노트는 The Highwayman를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-highwayman",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Highwayman를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-romanov-outfit",
+        "statement": "2.10 패치 노트는 Sascha Romanov를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-romanov",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Sascha Romanov를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-antonia-survivor-outfit",
+        "statement": "2.10 패치 노트는 Antonia Higuera: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-antonia-survivor",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Antonia Higuera: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-antonia-veteran-outfit",
+        "statement": "2.10 패치 노트는 Antonia Higuera: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-antonia-veteran",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Antonia Higuera: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-tabitha-outfit",
+        "statement": "2.10 패치 노트는 Sister Tabitha를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-tabitha",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Sister Tabitha를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-riggins-outfit",
+        "statement": "2.10 패치 노트는 Sgt. Riggins를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-riggins",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Sgt. Riggins를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-ronin-outfit",
+        "statement": "2.10 패치 노트는 The Ronin를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-ronin",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Ronin를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-rat-outfit",
+        "statement": "2.10 패치 노트는 The Drowned Rat를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-rat",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Drowned Rat를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-morgan-survivor-outfit",
+        "statement": "2.10 패치 노트는 Tennessee Morgan: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-morgan-survivor",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Tennessee Morgan: Survivor를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 외형 수정",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed several clipping, deformation, and missing-geometry issues affecting Hunter outfits and hands, including The Highwayman, Sascha Romanov, Antonia Higuera: Survivor, Antonia Higuera: Veteran, Sister Tabitha, Sgt. Riggins, The Ronin, The Drowned Rat, Tennessee Morgan: Survivor, and Tennessee Morgan: Veteran.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-morgan-veteran-outfit",
+        "statement": "2.10 패치 노트는 Tennessee Morgan: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다.",
+        "subject": "t7-morgan-veteran",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 Tennessee Morgan: Veteran를 복장·손의 겹침, 변형, 형상 누락 수정 대상에 포함한다. 개별 헌터별 세부 오류 종류는 이 목록만으로 특정하지 않는다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a bug where secondary weapons could appear to float in the air, including the Cavalry Saber while using The Fool: Outlaw.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-fool-fix",
+        "statement": "2.10 패치 노트는 The Fool: Outlaw를 사용할 때 Cavalry Saber를 비롯한 보조 무기가 공중에 뜨던 문제를 수정했다고 설명한다.",
+        "subject": "t7-fool",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Fool: Outlaw를 사용할 때 Cavalry Saber를 비롯한 보조 무기가 공중에 뜨던 문제를 수정했다고 설명한다."
+      },
+      {
+        "applicability": "historical",
+        "aspect": "2.10 수정 공지",
+        "certainty": "attributed",
+        "dateEvidence": [],
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "evidence": [
+          {
+            "quote": "Fixed a visual issue affecting the ring texture of The Archaeologist.",
+            "sourceId": "source-573a0265b2969cf706c994a6"
+          }
+        ],
+        "key": "t7-archaeologist-fix",
+        "statement": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다.",
+        "subject": "t6-archaeologist",
+        "supersedes": [],
+        "value": "2.10 패치 노트는 The Archaeologist의 반지 텍스처 문제를 수정했다고 설명한다."
+      }
+    ],
+    "relations": []
+  }
+}
