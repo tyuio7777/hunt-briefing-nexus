@@ -1,0 +1,25 @@
+{
+  "jobId": "job-ac4c1702e6c64b57c6cf5198",
+  "sourceHash": "4c9bc161cb689195015b0162402465adfca8995fe76f7b1f0c28ebc66e6603ea",
+  "reviewedExtractionHash": "a91e5a53972fbc4114f06b97b12813970e26307c92832cff020df1231585f1ae",
+  "review": {
+    "decisions": [
+      {
+        "key": "cosmetic-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 설명은 '상점 개발자 설명'에 관한 후보 진술을 뒷받침한다. 당시 출처에 귀속된 설명으로 한정되며 현재 유효성·적용일을 추가로 단정하지 않는다. AI 원문 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Sage of Joseon 명칭과 DLC 범위를 대조했다. 다른 변형·회차와의 병합이나 현재 이용 가능 주장은 없다. AI 원문 대조이며 독립적인 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

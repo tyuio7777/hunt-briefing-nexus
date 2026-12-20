@@ -1,0 +1,83 @@
+{
+  "jobId": "job-0c37366ee29971187bb2870b",
+  "sourceHash": "1a348cc81109e50700aedb93d0daa1aa70b5125bad2d104dea6979d979a5f468",
+  "extraction": {
+    "entities": [
+      {
+        "key": "post",
+        "label": "랭케스터 도저히 못쓸정도",
+        "kind": "topic",
+        "scope": "DCInside 공개 게시물 58107",
+        "group": "sources",
+        "entityId": "entity-c1b758d600cd30ef15ad7ba9",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-10310dbf1f797ceed2ebce53",
+            "quote": "랭케스터 도저히 못쓸정도"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "capacity-opinion",
+        "subject": "post",
+        "aspect": "작성자의 장탄수 평가",
+        "value": "작성자는 글에서 다루는 랭케스터의 장탄수를 싱글 4·페어 8이라고 표현하며 애매하다고 평가한다. 작성자 진술이며 검증된 무기 수치나 특정 변형의 확정 사양으로 취급하지 않는다.",
+        "statement": "작성자는 글에서 다루는 랭케스터의 장탄수를 싱글 4·페어 8이라고 표현하며 애매하다고 평가한다. 작성자 진술이며 검증된 무기 수치나 특정 변형의 확정 사양으로 취급하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-10310dbf1f797ceed2ebce53",
+            "quote": "장탄수가 싱글4 페어8인게 굉장히 애매함"
+          }
+        ]
+      },
+      {
+        "key": "reload-opinion",
+        "subject": "post",
+        "aspect": "작성자의 재장전 평가",
+        "value": "작성자는 탄창을 모두 비운 뒤 장전이 느리다는 점을 불편하게 평가한다.",
+        "statement": "작성자는 탄창을 모두 비운 뒤 장전이 느리다는 점을 불편하게 평가한다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-10310dbf1f797ceed2ebce53",
+            "quote": "탄창 다 비우면 장전이 느린것도 걸리고 이거 쓰느니"
+          }
+        ]
+      },
+      {
+        "key": "alternative-preference",
+        "subject": "post",
+        "aspect": "작성자의 대안 선호",
+        "value": "작성자는 싱글 사용에는 스핏파이어, 페어 사용에는 FMJ를 장착한 체인피스톨 난사가 더 좋겠다는 개인적 결론을 제시한다. 일반적인 무기 우열로 확정하지 않는다.",
+        "statement": "작성자는 싱글 사용에는 스핏파이어, 페어 사용에는 FMJ를 장착한 체인피스톨 난사가 더 좋겠다는 개인적 결론을 제시한다. 일반적인 무기 우열로 확정하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-10310dbf1f797ceed2ebce53",
+            "quote": "싱글로 쓸거면 스핏파이어, 페어로 쓸거면 fmj끼고 체인피스톨 난사\n하는게 더 좋겠다는 결론"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "jobId": "job-912aa9a59a6acb2e052dcbb2",
+  "sourceHash": "b057beb1b4ad31c8671186e39863c7e2accaaaeeeae34db2da6d64b93f1d05e7",
+  "extraction": {
+    "entities": [
+      {
+        "key": "game",
+        "label": "Hunt: Showdown 1896",
+        "kind": "topic",
+        "scope": "Steam 기본 게임",
+        "group": "sources",
+        "entityId": "entity-063075663690d1c7666cdab8",
+        "aliases": [],
+        "evidence": [
+          {
+            "sourceId": "source-ba941b6fb055774185eae4bf",
+            "quote": "Hunt: Showdown 1896"
+          }
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "key": "age-warning",
+        "subject": "game",
+        "aspect": "상점 콘텐츠 경고",
+        "value": "수집된 Steam 기본 게임 연령 확인 화면은 Gore를 표시하고 연령에 부적절할 수 있는 콘텐츠를 경고한다. 이 화면만으로 출시일·가격·현재 판매 상태를 판단하지 않는다.",
+        "statement": "수집된 Steam 기본 게임 연령 확인 화면은 Gore를 표시하고 연령에 부적절할 수 있는 콘텐츠를 경고한다. 이 화면만으로 출시일·가격·현재 판매 상태를 판단하지 않는다.",
+        "applicability": "historical",
+        "certainty": "attributed",
+        "effectiveFrom": "",
+        "effectiveTo": "",
+        "dateEvidence": [],
+        "supersedes": [],
+        "evidence": [
+          {
+            "sourceId": "source-ba941b6fb055774185eae4bf",
+            "quote": "This game may contain content not appropriate for all ages,\nor may not be appropriate for viewing at work.\nGore"
+          }
+        ]
+      }
+    ],
+    "relations": []
+  }
+}

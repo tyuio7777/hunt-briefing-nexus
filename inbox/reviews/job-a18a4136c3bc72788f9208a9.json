@@ -1,0 +1,25 @@
+{
+  "jobId": "job-a18a4136c3bc72788f9208a9",
+  "sourceHash": "61a9f85111a2d8ee456e7f034197b7cd2889f0f254553c5e2f8322a0f6e30721",
+  "reviewedExtractionHash": "cec02c179e6b12f4cd3a6a2fef01e6e8183e87e226035daac8c6ac99ddd2d7de",
+  "review": {
+    "decisions": [
+      {
+        "key": "cosmetic-description",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 설명은 '상점 개발자 설명'에 관한 후보 진술을 뒷받침한다. 당시 출처에 귀속된 설명으로 한정되며 현재 유효성·적용일을 추가로 단정하지 않는다. AI 원문 대조이며 독립적인 사실 확인은 아니다."
+      },
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문의 Bound by Blood 명칭과 DLC 범위를 대조했다. 다른 변형·회차와의 병합이나 현재 이용 가능 주장은 없다. AI 원문 대조이며 독립적인 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
