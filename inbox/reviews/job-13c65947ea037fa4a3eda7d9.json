@@ -1,0 +1,550 @@
+{
+  "jobId": "job-13c65947ea037fa4a3eda7d9",
+  "sourceHash": "ea94317260b539a4c19df4bf529ea7829579fe25ce7e63ee3fcfa780f977faa7",
+  "reviewedExtractionHash": "601943d5e20b6dd73ab70f402dfbd43b7f6866e587adc77dc61ed0bc72ea53a8",
+  "review": {
+    "decisions": [
+      {
+        "key": "t6-archaeologist",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Archaeologist의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-highwayman",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Highwayman의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-romanov",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Sascha Romanov의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-antonia-survivor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Antonia Higuera: Survivor의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-antonia-veteran",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Antonia Higuera: Veteran의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-tabitha",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Sister Tabitha의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-riggins",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Sgt. Riggins의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-ronin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Ronin의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-rat",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Drowned Rat의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-morgan-survivor",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Tennessee Morgan: Survivor의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-morgan-veteran",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Tennessee Morgan: Veteran의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-fool",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Fool: Outlaw의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-burgess",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Burgess의 명칭과 weapon 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-desperado",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Desperado's Dance의 명칭과 Equipment Animation 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-assassin",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Assassin의 명칭과 monster 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-immolators",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Immolators의 명칭과 monster 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-sea-wolf",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Sea Wolf의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-traitorous",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Traitorous Moon의 명칭과 Chapter III Challenge · 2.10 수정 기록 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-bloodmoon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Blood Moon의 명칭과 system 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-bots",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "원문 TUTORIAL 절의 헌터 봇 및 시체 수정은 확인되지만, 후보가 연결한 '신규 플레이어 미션' 범위의 봇 체계와 동일한 개체인지는 이 원문으로 확정할 수 없어 동일성 승인을 보류한다. 수정 주장은 당시 기록으로 유지된다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-acquired",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 An Acquired Taste의 명칭과 Story Challenge 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-beetle",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Stalker Beetle의 명칭과 topic 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-cryid",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 CryID의 명칭과 system 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-hellborn",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Hellborn의 명칭과 monster 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-hanged",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Hanged Man의 명칭과 Tarot Card 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-devil",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Devil의 명칭과 Tarot Card 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-lancaster",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Lancaster의 명칭과 기본형 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-demon",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Demon’s Bane의 명칭과 character 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-crimson",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Among Crimson Shadows의 명칭과 Starter Pack 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-crow-pack",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Crow's Calling의 명칭과 Starter Pack 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update210",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.10의 명칭과 update 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-carrion",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Carrion's Call의 명칭과 12월 8일 시작 예고 회차 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update27",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.7의 명칭과 update 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update28",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.8의 명칭과 update 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update29",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Update 2.9의 명칭과 update 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t6-divine",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Divine Submission의 명칭과 Railroad Hammer Skin 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "maintenance",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Ongoing emergency backend maintenance의 명칭과 Steam 공지 목록 · Nov 20 표기 · 연도 미상 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t6-archaeologist-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-highwayman-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-romanov-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-antonia-survivor-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-antonia-veteran-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-tabitha-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-riggins-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-ronin-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-rat-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-morgan-survivor-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-morgan-veteran-outfit",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 외형 수정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-fool-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-burgess-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-desperado-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-assassin-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-immolators-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-sea-wolf-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-traitorous-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-bloodmoon-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-bots-fix",
+        "supported": true,
+        "identityCorrect": false,
+        "temporalCorrect": true,
+        "reason": "원문 TUTORIAL 절의 헌터 봇 및 시체 수정은 확인되지만, 후보가 연결한 '신규 플레이어 미션' 범위의 봇 체계와 동일한 개체인지는 이 원문으로 확정할 수 없어 동일성 승인을 보류한다. 수정 주장은 당시 기록으로 유지된다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-acquired-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-beetle-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-cryid-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-hellborn-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-hanged-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-devil-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-lancaster-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-demon-unresolved",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-cryid-xbox-freeze",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제: XBOX' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-cryid-store-invites",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 미해결 문제: Microsoft Store' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-crimson-removal-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '판매 중단 예고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-crow-pack-removal-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '판매 중단 예고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-downtime-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '서버 점검 예고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-carrion-start-plan",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '시작 예고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update27-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2026년 도입 회고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update28-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2026년 도입 회고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t7-update29-recap",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2026년 도입 회고' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "t6-divine-fix",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '2.10 수정 공지' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "maintenance-cause",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '당시 장애 원인 설명' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "maintenance-outlook",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '당시 복구 전망' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

@@ -1,0 +1,186 @@
+{
+  "jobId": "job-2d96600cf4560ae4852d869f",
+  "sourceHash": "555583a0e7e8a96483bd7a01a2498955c01393aec83fcb1238e068b99db57dce",
+  "reviewedExtractionHash": "d8d93a60e03ae2654c525aa4abfe2785fbb7252b2ab8e513f2c2dfcf9c63f622",
+  "review": {
+    "decisions": [
+      {
+        "key": "dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Pearl of the Bayou의 명칭과 DLC 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "game",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Hunt: Showdown 1896의 명칭과 Steam 기본 게임 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hunter",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Mourning Pearl의 명칭과 Legendary Hunter 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 The Keystone의 명칭과 Marathon Skin 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Plantation Rose의 명칭과 New Army Skin 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "swift",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Plantation Rose: Swift의 명칭과 New Army Swift Skin 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Noxious Emerald의 명칭과 Poison Bomb Skin 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "avatar",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Mourning Pearl의 명칭과 Player Profile Avatar 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "frame",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Mourning Pearl의 명칭과 Player Profile Frame 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "plantation",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 Pearl Plantation의 명칭과 Mourning Pearl 배경 설정 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "release-date",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '상점 출시일 표기' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "cosmetic",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '개발자 콘텐츠 설명' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "composition",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '구성 안내' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "lore-widow",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '배경 설정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald-inspiration",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '외형 배경 설정' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "plantation-marriage",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '배경 설정의 혼인' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "return-lore",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '배경 설정의 귀환' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "hunter-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "keystone-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "rose-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "swift-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "emerald-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "avatar-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "frame-in-dlc",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "상점의 DLC 구성 목록이 해당 개별 구성품의 포함 관계를 명시한다. 헌터·아바타·프레임과 기본형·Swift 외형을 구별했고 날짜를 추정하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "requires-game",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "기본 게임이 필요하다는 상점 문장이 requires 방향과 대상을 명시한다. 현재 판매 상태나 적용일로 확장하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}

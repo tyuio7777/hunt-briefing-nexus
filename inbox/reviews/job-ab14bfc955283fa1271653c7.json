@@ -1,0 +1,25 @@
+{
+  "jobId": "job-ab14bfc955283fa1271653c7",
+  "sourceHash": "be0e77328867cf69cf879e0eea2e93af8090e68d08c648f26fc6470853642ea7",
+  "reviewedExtractionHash": "916ac168c3d05e43f48bc24d620f791e89f0f3a1845b82efb875e31d201d6fa5",
+  "review": {
+    "decisions": [
+      {
+        "key": "post",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문에서 겜 끝나고 봇인지는 알수있음?의 명칭과 DCInside 공개 게시물 58401 대상을 대조했다. 다른 변형·동명 항목을 합치지 않았고 적용일을 추가하지 않았다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      },
+      {
+        "key": "bot-question",
+        "supported": true,
+        "identityCorrect": true,
+        "temporalCorrect": true,
+        "reason": "원문 문맥과 인용이 '작성자의 봇 식별 질문' 설명을 뒷받침하며 주어가 일치한다. historical·attributed로 출처 당시 설명에 한정하고 현재 상태나 적용일을 새로 단정하지 않는다. AI 의미 검토이며 독립적 사실 확인은 아니다."
+      }
+    ]
+  },
+  "provider": "chatgpt-scheduled",
+  "model": "unspecified"
+}
